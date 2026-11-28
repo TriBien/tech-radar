@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T15:07:13.793Z",
+  "generatedAt": "2026-11-28T14:14:24.986Z",
   "periodDays": 60,
   "items": [
     {
@@ -38,22 +38,22 @@
       "name": "AI agents",
       "quadrant": "Techniques",
       "ring": "Assess",
-      "description": "Context Engineering Needs a Way to Measure Itself \"Context engineering\" is the phrase doing the most work in agentic-AI discourse right now. The idea is that what you inject into a model's context…",
-      "articleCount": 197,
-      "recentCount": 143,
-      "previousCount": 24,
+      "description": "I ran into many problems when I started running lots of Claude Code sessions in parallel.",
+      "articleCount": 199,
+      "recentCount": 141,
+      "previousCount": 28,
       "trend": "up",
       "firstSeen": "2024-01-29T18:28:18.000Z",
-      "lastSeen": "2026-11-27T13:00:01.000Z",
+      "lastSeen": "2026-11-28T08:37:09.000Z",
       "articleIds": [
+        "353a978363de204e",
+        "ade01cb2e1b68c1c",
         "c44dc908a1b48b12",
         "846c23c6bfa9a1b3",
         "4e3c111a2338588e",
         "b39deae67d9b7df3",
         "6f6a6b07f17a726f",
-        "a10a98326409d792",
-        "8bc07deb0c8ad96d",
-        "f1733f7780263afb"
+        "a10a98326409d792"
       ],
       "tags": [
         "reading-list",
@@ -62,91 +62,91 @@
         "architecture",
         "archive"
       ],
-      "score": 2482.6
+      "score": 2476.6
     },
     {
       "id": "anthropic-claude-cc3f96",
       "name": "Anthropic Claude",
       "quadrant": "Tools",
       "ring": "Trial",
-      "description": "PyTorch now lets an AI reviewer approve pull requests from its own maintainers. GreenLight is an open-source take on RADAR, the system Meta uses to auto-land low-risk diffs after safety checks, a…",
-      "articleCount": 158,
-      "recentCount": 110,
-      "previousCount": 12,
+      "description": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans.",
+      "articleCount": 165,
+      "recentCount": 114,
+      "previousCount": 15,
       "trend": "up",
       "firstSeen": "2023-08-12T00:08:13.000Z",
-      "lastSeen": "2026-11-27T14:36:00.000Z",
+      "lastSeen": "2026-11-28T10:37:40.000Z",
       "articleIds": [
+        "00b58e4385b88b96",
+        "c92d8637d9753361",
+        "353a978363de204e",
+        "68cfb35a007a7c13",
+        "c47c8cdf26e69162",
         "b1ec92720abc085f",
         "31b1701307a68ccd",
-        "f1ecf99208c8b0b7",
-        "069f94445fa0f593",
-        "f63f4cad14680799",
-        "aa6ee1735a4740ca",
-        "8bc07deb0c8ad96d",
-        "fa9827167eadcd05"
+        "138e1e18872d9e9b"
       ],
       "tags": [
         "hackernews",
         "ai",
-        "archive",
         "reading-list",
+        "archive",
         "python"
       ],
-      "score": 1957.5
+      "score": 2035.5
     },
     {
       "id": "aws-1a683c",
       "name": "AWS",
       "quadrant": "Platforms",
       "ring": "Adopt",
-      "description": "A Well-Architected review used to be a multi-day effort when I was a solutions architect. The Agent Toolkit for AWS ships a real Well-Architected skill that reads your code, pulls the live framework…",
-      "articleCount": 91,
-      "recentCount": 43,
-      "previousCount": 5,
+      "description": "AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust policies and ABAC configurations…",
+      "articleCount": 95,
+      "recentCount": 45,
+      "previousCount": 7,
       "trend": "up",
       "firstSeen": "2020-01-28T20:05:18.000Z",
-      "lastSeen": "2026-11-25T20:32:18.000Z",
+      "lastSeen": "2026-11-28T07:57:00.000Z",
       "articleIds": [
+        "a705616266692393",
+        "887fd18aece78017",
+        "ade01cb2e1b68c1c",
+        "718fe3cf2b708fa9",
         "61fafb4405c5d6bb",
         "f1733f7780263afb",
         "1a004b15b67c8dbf",
-        "ebaf1c30665d630c",
-        "324bb84981455e0a",
-        "432a9d3342893c68",
-        "3d744c53a5f1d34b",
-        "9e93bc8cda8321d2"
+        "ebaf1c30665d630c"
       ],
       "tags": [
         "hackernews",
         "archive",
         "reading-list",
         "cloud",
-        "aws"
+        "architecture"
       ],
-      "score": 955.4
+      "score": 997.4
     },
     {
       "id": "kubernetes-74afb9",
       "name": "Kubernetes",
       "quadrant": "Platforms",
       "ring": "Adopt",
-      "description": "The next challenge is to turn those concepts into a working implementation that can be developed, validated, queried, deployed, and maintained as part of an enterprise technology ecosystem.",
-      "articleCount": 102,
+      "description": "Every new cluster brings the same chore: copy the registry password into every namespace that pulls private images, and repeat it when the password rotates. Clusters are created dynamically, so the…",
+      "articleCount": 104,
       "recentCount": 33,
-      "previousCount": 6,
+      "previousCount": 8,
       "trend": "up",
       "firstSeen": "2020-01-11T13:41:19.000Z",
-      "lastSeen": "2026-11-25T15:00:11.000Z",
+      "lastSeen": "2026-11-27T23:00:30.000Z",
       "articleIds": [
+        "edf4fd492324b502",
+        "fe020f41665b0044",
         "c08ce9e52e121c1b",
         "0a467b8ceadddd0b",
         "c93d375c0b743342",
         "db193f2836584f6b",
         "21bd1d482ae20679",
-        "667b97f6158615df",
-        "f04a0a78fd9db686",
-        "d5d4a69a615cdf63"
+        "667b97f6158615df"
       ],
       "tags": [
         "hackernews",
@@ -155,7 +155,7 @@
         "cloud-native",
         "cloud"
       ],
-      "score": 930.6
+      "score": 942.6
     },
     {
       "id": "rust-1d3fbd",
@@ -164,8 +164,8 @@
       "ring": "Trial",
       "description": "Katelyn Lesse explains how Anthropic rewrote Claude’s API in Rust and how AI agents are changing engineering at the company.",
       "articleCount": 94,
-      "recentCount": 38,
-      "previousCount": 5,
+      "recentCount": 37,
+      "previousCount": 6,
       "trend": "up",
       "firstSeen": "2020-01-15T00:22:16.000Z",
       "lastSeen": "2026-11-26T19:18:09.000Z",
@@ -186,7 +186,7 @@
         "architecture",
         "devto"
       ],
-      "score": 924.4
+      "score": 915.4
     },
     {
       "id": "gemini-90e14d",
@@ -224,22 +224,22 @@
       "name": "Google Cloud",
       "quadrant": "Platforms",
       "ring": "Adopt",
-      "description": "For over 20 years, we have protected 4 billion users and 13 million organizations in Workspace, and critical enterprise and government systems on Google Cloud. From personal and financial records to…",
-      "articleCount": 70,
-      "recentCount": 48,
-      "previousCount": 10,
+      "description": "Almost every distributed system ends up with an asynchronous messaging layer. One service publishes an event, several others consume it at their own pace, and the publisher doesn't wait for them. On…",
+      "articleCount": 71,
+      "recentCount": 46,
+      "previousCount": 13,
       "trend": "up",
       "firstSeen": "2020-02-23T15:07:24.000Z",
-      "lastSeen": "2026-11-24T17:00:00.000Z",
+      "lastSeen": "2026-11-27T20:00:00.000Z",
       "articleIds": [
+        "887fd18aece78017",
         "a93033a09017c83d",
         "d1d3915e5322fdb3",
         "9b4505a618ed441c",
         "e3eb2d7caf38168c",
         "6179dfa0a4920dc6",
         "a7c069141e9e2a8d",
-        "6b472cab2be32dc6",
-        "86db41def98691de"
+        "6b472cab2be32dc6"
       ],
       "tags": [
         "cloud",
@@ -248,7 +248,7 @@
         "ai & machine learning",
         "security & identity"
       ],
-      "score": 872.5
+      "score": 860.5
     },
     {
       "id": "python-0fceff",
@@ -257,8 +257,8 @@
       "ring": "Adopt",
       "description": "The next challenge is to turn those concepts into a working implementation that can be developed, validated, queried, deployed, and maintained as part of an enterprise technology ecosystem.",
       "articleCount": 96,
-      "recentCount": 27,
-      "previousCount": 4,
+      "recentCount": 24,
+      "previousCount": 7,
       "trend": "up",
       "firstSeen": "2020-01-13T16:40:35.000Z",
       "lastSeen": "2026-11-25T15:00:11.000Z",
@@ -279,38 +279,38 @@
         "devto",
         "ai"
       ],
-      "score": 841.5
+      "score": 814.5
     },
     {
       "id": "go-422077",
       "name": "Go",
       "quadrant": "Languages & Frameworks",
       "ring": "Adopt",
-      "description": "What if you could use GoLand’s language intelligence outside the IDE, across multiple development environments? Today, we’re taking the first step toward making this possible by releasing a public…",
-      "articleCount": 110,
-      "recentCount": 9,
+      "description": "The thought of granting AI agent permissions to work on your AWS setup might seem scary and dangerous to some and very alluring to others. Traditionally, scripts or predefined sets of actions were…",
+      "articleCount": 111,
+      "recentCount": 10,
       "previousCount": 3,
       "trend": "up",
       "firstSeen": "2020-01-02T21:19:39.000Z",
-      "lastSeen": "2026-11-27T12:43:40.000Z",
+      "lastSeen": "2026-11-27T17:00:11.000Z",
       "articleIds": [
+        "718fe3cf2b708fa9",
         "3575fe1f68c2a9c9",
         "3b82626aa8a02a5e",
         "53b7c5876e2bcd25",
         "1c83a91ee04f5665",
         "ecf7e2fdadafc569",
         "a2b872517bf63b28",
-        "ae3ee0f483ed9177",
-        "564eb3e6002e7dc8"
+        "ae3ee0f483ed9177"
       ],
       "tags": [
         "hackernews",
         "archive",
         "devtools",
         "goland",
-        "jetbrains-air"
+        "engineering"
       ],
-      "score": 762.8
+      "score": 777.8
     },
     {
       "id": "event-driven-architecture-e0d623",
@@ -350,8 +350,8 @@
       "ring": "Adopt",
       "description": "Open models like Gemma 4 from Google DeepMind are a great option to keep your data local. But how can a local AI model integrate with on-premises data? AlloyDB Omni, Google’s 100%…",
       "articleCount": 84,
-      "recentCount": 19,
-      "previousCount": 5,
+      "recentCount": 17,
+      "previousCount": 7,
       "trend": "up",
       "firstSeen": "2020-01-31T06:42:05.000Z",
       "lastSeen": "2026-11-26T03:00:48.000Z",
@@ -372,29 +372,29 @@
         "databases",
         "database"
       ],
-      "score": 696.3
+      "score": 678.3
     },
     {
       "id": "openai-api-a8a7c5",
       "name": "OpenAI API",
       "quadrant": "Tools",
       "ring": "Trial",
-      "description": "PyTorch now lets an AI reviewer approve pull requests from its own maintainers. GreenLight is an open-source take on RADAR, the system Meta uses to auto-land low-risk diffs after safety checks, a…",
-      "articleCount": 60,
-      "recentCount": 30,
-      "previousCount": 5,
+      "description": "Disclosure: I build Grokified, an independent OpenAI-compatible gateway for Grok models. I use it below as one example of a provider that sets cache routing for you. It is not affiliated with xAI.…",
+      "articleCount": 61,
+      "recentCount": 31,
+      "previousCount": 4,
       "trend": "up",
       "firstSeen": "2023-01-10T11:25:15.000Z",
-      "lastSeen": "2026-11-27T14:36:00.000Z",
+      "lastSeen": "2026-11-27T19:00:01.000Z",
       "articleIds": [
+        "c47c8cdf26e69162",
         "b1ec92720abc085f",
         "31b1701307a68ccd",
         "82a13b62ffcbeb2a",
         "244a3e8cb4f170fa",
         "b98a3d2f0d3014ce",
         "7a08476a81c88b16",
-        "539b42e70a3ff8dc",
-        "acf5eb5c5192ee27"
+        "539b42e70a3ff8dc"
       ],
       "tags": [
         "hackernews",
@@ -403,29 +403,29 @@
         "ai",
         "cloud-native"
       ],
-      "score": 648.3
+      "score": 663.3
     },
     {
       "id": "claude-code-dfaa85",
       "name": "Claude Code",
       "quadrant": "Tools",
       "ring": "Assess",
-      "description": "AI coding agents consume tokens in ways that are difficult to see.",
-      "articleCount": 49,
-      "recentCount": 32,
-      "previousCount": 4,
+      "description": "I ran into many problems when I started running lots of Claude Code sessions in parallel.",
+      "articleCount": 53,
+      "recentCount": 35,
+      "previousCount": 5,
       "trend": "up",
       "firstSeen": "2025-12-21T12:57:10.000Z",
-      "lastSeen": "2026-11-26T18:00:01.000Z",
+      "lastSeen": "2026-11-28T10:37:40.000Z",
       "articleIds": [
+        "00b58e4385b88b96",
+        "353a978363de204e",
+        "c47c8cdf26e69162",
         "f1ecf99208c8b0b7",
         "6ff348e652c905f1",
+        "dd0fc7b8869c2a5e",
         "ff5d47817cfbff41",
-        "324bb84981455e0a",
-        "d67fad0acca14a59",
-        "694104882b280795",
-        "4506b9f639370308",
-        "87ef0774c1e38e16"
+        "324bb84981455e0a"
       ],
       "tags": [
         "hackernews",
@@ -434,29 +434,29 @@
         "reading-list",
         "python"
       ],
-      "score": 595.8
+      "score": 646.8
     },
     {
       "id": "java-081fb5",
       "name": "Java",
       "quadrant": "Languages & Frameworks",
       "ring": "Adopt",
-      "description": "Integration testing is the backbone of reliable data-driven Java applications. When working with relational databases in the Spring ecosystem, setting up test data per test method is effortless…",
-      "articleCount": 53,
-      "recentCount": 18,
+      "description": "Almost every distributed system ends up with an asynchronous messaging layer. One service publishes an event, several others consume it at their own pace, and the publisher doesn't wait for them. On…",
+      "articleCount": 54,
+      "recentCount": 19,
       "previousCount": 1,
       "trend": "up",
       "firstSeen": "2020-01-13T20:39:08.000Z",
-      "lastSeen": "2026-11-26T20:00:01.000Z",
+      "lastSeen": "2026-11-27T20:00:00.000Z",
       "articleIds": [
+        "887fd18aece78017",
         "ebf151d95686efb1",
         "d5cfb6e1424d30d7",
         "9016cb1b7322bac8",
         "9d616b4312060309",
         "88235a1b0b18c897",
         "d16f37079e281934",
-        "32cb4267a7382c38",
-        "a2e5c7c91dc5a062"
+        "32cb4267a7382c38"
       ],
       "tags": [
         "hackernews",
@@ -465,7 +465,7 @@
         "engineering",
         "architecture"
       ],
-      "score": 501.2
+      "score": 516.2
     },
     {
       "id": "docker-0be35d",
@@ -499,37 +499,6 @@
       "score": 474.6
     },
     {
-      "id": "observability-3f4219",
-      "name": "Observability",
-      "quadrant": "Techniques",
-      "ring": "Adopt",
-      "description": "Grafana Labs has introduced the first phase of its biggest visual refresh since Grafana 7, bringing updated themes, more consistent interface components, and improved visual hierarchy to its…",
-      "articleCount": 40,
-      "recentCount": 22,
-      "previousCount": 2,
-      "trend": "up",
-      "firstSeen": "2020-10-08T12:32:56.000Z",
-      "lastSeen": "2026-11-27T12:00:00.000Z",
-      "articleIds": [
-        "288a23b0e2f747e8",
-        "f1ecf99208c8b0b7",
-        "4a0d6c5deb1a58a7",
-        "88235a1b0b18c897",
-        "e48a8462c2e58f81",
-        "1b4cbeed06e09091",
-        "199f1e3927ae3562",
-        "72629c5f62e8758d"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "reading-list",
-        "observability",
-        "cloud-native"
-      ],
-      "score": 457.5
-    },
-    {
       "id": "sre-d53ce4",
       "name": "SRE",
       "quadrant": "Techniques",
@@ -559,6 +528,37 @@
         "architecture"
       ],
       "score": 440.9
+    },
+    {
+      "id": "observability-3f4219",
+      "name": "Observability",
+      "quadrant": "Techniques",
+      "ring": "Adopt",
+      "description": "Grafana Labs has introduced the first phase of its biggest visual refresh since Grafana 7, bringing updated themes, more consistent interface components, and improved visual hierarchy to its…",
+      "articleCount": 40,
+      "recentCount": 20,
+      "previousCount": 4,
+      "trend": "up",
+      "firstSeen": "2020-10-08T12:32:56.000Z",
+      "lastSeen": "2026-11-27T12:00:00.000Z",
+      "articleIds": [
+        "288a23b0e2f747e8",
+        "f1ecf99208c8b0b7",
+        "4a0d6c5deb1a58a7",
+        "88235a1b0b18c897",
+        "e48a8462c2e58f81",
+        "1b4cbeed06e09091",
+        "199f1e3927ae3562",
+        "72629c5f62e8758d"
+      ],
+      "tags": [
+        "hackernews",
+        "archive",
+        "reading-list",
+        "observability",
+        "cloud-native"
+      ],
+      "score": 439.5
     },
     {
       "id": "redis-b60889",
@@ -623,37 +623,6 @@
       "score": 345.7
     },
     {
-      "id": "cloudflare-a187f4",
-      "name": "Cloudflare",
-      "quadrant": "Platforms",
-      "ring": "Trial",
-      "description": "Cloudflare has announced a new feature that makes it easier for AI agents to find and retrieve relevant information from The post Cloudflare now lets websites add search for AI agents with a single…",
-      "articleCount": 28,
-      "recentCount": 17,
-      "previousCount": 2,
-      "trend": "up",
-      "firstSeen": "2020-09-17T13:10:26.000Z",
-      "lastSeen": "2026-11-26T18:46:47.000Z",
-      "articleIds": [
-        "4e3c111a2338588e",
-        "9f50a7fbeba1dd18",
-        "f93ea93941f60201",
-        "7066f202a884aec0",
-        "ff4da9032d2d0257",
-        "a67e4808fe94719f",
-        "af17318c693b84ad",
-        "aa6457d959ee12ae"
-      ],
-      "tags": [
-        "security",
-        "reading-list",
-        "infra",
-        "hackernews",
-        "archive"
-      ],
-      "score": 339.6
-    },
-    {
       "id": "apache-kafka-0d516b",
       "name": "Apache Kafka",
       "quadrant": "Platforms",
@@ -685,6 +654,99 @@
       "score": 338.2
     },
     {
+      "id": "cloudflare-a187f4",
+      "name": "Cloudflare",
+      "quadrant": "Platforms",
+      "ring": "Trial",
+      "description": "Cloudflare has announced a new feature that makes it easier for AI agents to find and retrieve relevant information from The post Cloudflare now lets websites add search for AI agents with a single…",
+      "articleCount": 28,
+      "recentCount": 16,
+      "previousCount": 3,
+      "trend": "up",
+      "firstSeen": "2020-09-17T13:10:26.000Z",
+      "lastSeen": "2026-11-26T18:46:47.000Z",
+      "articleIds": [
+        "4e3c111a2338588e",
+        "9f50a7fbeba1dd18",
+        "f93ea93941f60201",
+        "7066f202a884aec0",
+        "ff4da9032d2d0257",
+        "a67e4808fe94719f",
+        "af17318c693b84ad",
+        "aa6457d959ee12ae"
+      ],
+      "tags": [
+        "security",
+        "reading-list",
+        "infra",
+        "hackernews",
+        "archive"
+      ],
+      "score": 330.6
+    },
+    {
+      "id": "azure-3758c2",
+      "name": "Azure",
+      "quadrant": "Platforms",
+      "ring": "Trial",
+      "description": "Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway…",
+      "articleCount": 29,
+      "recentCount": 15,
+      "previousCount": 1,
+      "trend": "up",
+      "firstSeen": "2020-02-21T06:36:14.000Z",
+      "lastSeen": "2026-11-28T06:47:00.000Z",
+      "articleIds": [
+        "812ff83c7362f9db",
+        "d3e1af81492d6466",
+        "9b4505a618ed441c",
+        "6e677f8a25652b06",
+        "667491932bff3f7f",
+        "f131cae5753ca721",
+        "2dee71714c03f68c",
+        "63a8162b8a509f5b"
+      ],
+      "tags": [
+        "hackernews",
+        "archive",
+        "azure",
+        "devto",
+        "devops"
+      ],
+      "score": 326.2
+    },
+    {
+      "id": "typescript-19862f",
+      "name": "TypeScript",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Adopt",
+      "description": "Hoi hoi! I'm @nyaomaru, a frontend engineer who loves TypeScript, OSS, and getting lost in forests...",
+      "articleCount": 31,
+      "recentCount": 12,
+      "previousCount": 4,
+      "trend": "up",
+      "firstSeen": "2021-05-07T12:42:22.000Z",
+      "lastSeen": "2026-11-26T10:07:07.000Z",
+      "articleIds": [
+        "a40e027e20f1b329",
+        "1826d8c858591e71",
+        "7421f918d6a1f827",
+        "7925d53e7e824e0d",
+        "e6b61badd188738a",
+        "a26f08e053aa1f16",
+        "af1718a415eac7ae",
+        "65f8a2e3eddbdfe5"
+      ],
+      "tags": [
+        "hackernews",
+        "archive",
+        "typescript",
+        "architecture",
+        "devto"
+      ],
+      "score": 316.6
+    },
+    {
       "id": "serverless-d08ae9",
       "name": "Serverless",
       "quadrant": "Techniques",
@@ -714,68 +776,6 @@
         "data analytics"
       ],
       "score": 313
-    },
-    {
-      "id": "azure-3758c2",
-      "name": "Azure",
-      "quadrant": "Platforms",
-      "ring": "Trial",
-      "description": "At Ignite 2026, Microsoft positioned Copilot as the operating system for work and extended agent identity, governance, and cost controls across Azure, Foundry, Entra, and Defender. Highlights include…",
-      "articleCount": 28,
-      "recentCount": 14,
-      "previousCount": 1,
-      "trend": "up",
-      "firstSeen": "2020-02-21T06:36:14.000Z",
-      "lastSeen": "2026-11-26T06:45:00.000Z",
-      "articleIds": [
-        "d3e1af81492d6466",
-        "9b4505a618ed441c",
-        "6e677f8a25652b06",
-        "667491932bff3f7f",
-        "f131cae5753ca721",
-        "2dee71714c03f68c",
-        "63a8162b8a509f5b",
-        "82aaae6fc61f1aed"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "devto",
-        "azure",
-        "devops"
-      ],
-      "score": 311.2
-    },
-    {
-      "id": "typescript-19862f",
-      "name": "TypeScript",
-      "quadrant": "Languages & Frameworks",
-      "ring": "Adopt",
-      "description": "Hoi hoi! I'm @nyaomaru, a frontend engineer who loves TypeScript, OSS, and getting lost in forests...",
-      "articleCount": 30,
-      "recentCount": 12,
-      "previousCount": 3,
-      "trend": "up",
-      "firstSeen": "2021-05-07T12:42:22.000Z",
-      "lastSeen": "2026-11-25T17:15:25.000Z",
-      "articleIds": [
-        "1826d8c858591e71",
-        "7421f918d6a1f827",
-        "7925d53e7e824e0d",
-        "e6b61badd188738a",
-        "a26f08e053aa1f16",
-        "af1718a415eac7ae",
-        "65f8a2e3eddbdfe5",
-        "95c23a9afeb3554e"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "typescript",
-        "architecture",
-        "devto"
-      ],
-      "score": 310.6
     },
     {
       "id": "graphql-c19cf2",
@@ -840,14 +840,45 @@
       "score": 251.8
     },
     {
+      "id": "rag-53ff2c",
+      "name": "RAG",
+      "quadrant": "Techniques",
+      "ring": "Trial",
+      "description": "An elegantly implemented design pattern can become an anti-pattern if used inappropriately.",
+      "articleCount": 22,
+      "recentCount": 9,
+      "previousCount": 2,
+      "trend": "up",
+      "firstSeen": "2024-02-29T22:43:10.000Z",
+      "lastSeen": "2026-11-26T19:00:01.000Z",
+      "articleIds": [
+        "d5cfb6e1424d30d7",
+        "b39deae67d9b7df3",
+        "f029415ef05fa0a1",
+        "7c22e7ef18846e01",
+        "1dd6b8938be0e465",
+        "aabbf376e884767c",
+        "d3baf30612c60a99",
+        "779cc035a7f6f6f3"
+      ],
+      "tags": [
+        "hackernews",
+        "archive",
+        "reading-list",
+        "engineering",
+        "architecture"
+      ],
+      "score": 230
+    },
+    {
       "id": "grafana-418c13",
       "name": "Grafana",
       "quadrant": "Tools",
       "ring": "Adopt",
       "description": "Grafana Labs has introduced the first phase of its biggest visual refresh since Grafana 7, bringing updated themes, more consistent interface components, and improved visual hierarchy to its…",
       "articleCount": 16,
-      "recentCount": 12,
-      "previousCount": 3,
+      "recentCount": 11,
+      "previousCount": 4,
       "trend": "up",
       "firstSeen": "2020-10-28T14:57:10.000Z",
       "lastSeen": "2026-11-27T12:00:00.000Z",
@@ -868,38 +899,7 @@
         "devops",
         "grafana"
       ],
-      "score": 225.1
-    },
-    {
-      "id": "rag-53ff2c",
-      "name": "RAG",
-      "quadrant": "Techniques",
-      "ring": "Trial",
-      "description": "An elegantly implemented design pattern can become an anti-pattern if used inappropriately.",
-      "articleCount": 21,
-      "recentCount": 8,
-      "previousCount": 2,
-      "trend": "up",
-      "firstSeen": "2024-02-29T22:43:10.000Z",
-      "lastSeen": "2026-11-26T19:00:01.000Z",
-      "articleIds": [
-        "d5cfb6e1424d30d7",
-        "b39deae67d9b7df3",
-        "7c22e7ef18846e01",
-        "1dd6b8938be0e465",
-        "aabbf376e884767c",
-        "d3baf30612c60a99",
-        "779cc035a7f6f6f3",
-        "7a69c1b89eda0814"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "reading-list",
-        "engineering",
-        "architecture"
-      ],
-      "score": 215
+      "score": 216.1
     },
     {
       "id": "webassembly-733ad6",
@@ -918,7 +918,7 @@
         "f25b9ef13637c8d3",
         "c60558e98558e0e7",
         "5b158888670aa71b",
-        "09f9438d13b924c1",
+        "7d5642ecb0f0f41e",
         "764198fc49a3e15f",
         "4b4d48f19f03e283",
         "ecf7a899a16f8d25"
@@ -930,7 +930,7 @@
         "python",
         "architecture"
       ],
-      "score": 206.5
+      "score": 207.7
     },
     {
       "id": "opentelemetry-31e074",
@@ -995,37 +995,6 @@
       "score": 200.4
     },
     {
-      "id": "cursor-e33632",
-      "name": "Cursor",
-      "quadrant": "Tools",
-      "ring": "Assess",
-      "description": "What if you could use GoLand’s language intelligence outside the IDE, across multiple development environments? Today, we’re taking the first step toward making this possible by releasing a public…",
-      "articleCount": 16,
-      "recentCount": 10,
-      "previousCount": 2,
-      "trend": "up",
-      "firstSeen": "2024-10-29T04:55:39.000Z",
-      "lastSeen": "2026-11-25T12:20:14.000Z",
-      "articleIds": [
-        "3b82626aa8a02a5e",
-        "14f321c495182c59",
-        "3429c7218e4f7d01",
-        "1fb256ce62b78d40",
-        "52adf762d4075bfa",
-        "45b453e349d12cc9",
-        "86932b5c72e9eeb7",
-        "2396c16836f4db23"
-      ],
-      "tags": [
-        "github-trending",
-        "open-source",
-        "hackernews",
-        "archive",
-        "reading-list"
-      ],
-      "score": 199.1
-    },
-    {
       "id": "continuous-delivery-9bbcb6",
       "name": "Continuous delivery",
       "quadrant": "Techniques",
@@ -1057,6 +1026,68 @@
       "score": 195.4
     },
     {
+      "id": "spring-boot-b43dbc",
+      "name": "Spring Boot",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Adopt",
+      "description": "Writing tests and reviewing pull requests both take time. A developer has to cover the normal path, the boundaries, and the exceptions. A reviewer has to understand the context of a change before…",
+      "articleCount": 23,
+      "recentCount": 3,
+      "previousCount": 0,
+      "trend": "up",
+      "firstSeen": "2020-01-20T20:22:24.000Z",
+      "lastSeen": "2026-11-27T16:00:11.000Z",
+      "articleIds": [
+        "6f4947a30310e341",
+        "ebf151d95686efb1",
+        "8c2af936a1ddae0c",
+        "3f8bdfeee5c476e0",
+        "454769281937e5ab",
+        "b539a2e1f6024234",
+        "a20d7d396e33e25b",
+        "d626cd7d97b0c293"
+      ],
+      "tags": [
+        "hackernews",
+        "archive",
+        "engineering",
+        "reading-list",
+        "architecture"
+      ],
+      "score": 185
+    },
+    {
+      "id": "cursor-e33632",
+      "name": "Cursor",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "description": "What if you could use GoLand’s language intelligence outside the IDE, across multiple development environments? Today, we’re taking the first step toward making this possible by releasing a public…",
+      "articleCount": 16,
+      "recentCount": 8,
+      "previousCount": 4,
+      "trend": "up",
+      "firstSeen": "2024-10-29T04:55:39.000Z",
+      "lastSeen": "2026-11-25T12:20:14.000Z",
+      "articleIds": [
+        "3b82626aa8a02a5e",
+        "14f321c495182c59",
+        "3429c7218e4f7d01",
+        "1fb256ce62b78d40",
+        "52adf762d4075bfa",
+        "45b453e349d12cc9",
+        "86932b5c72e9eeb7",
+        "2396c16836f4db23"
+      ],
+      "tags": [
+        "github-trending",
+        "open-source",
+        "hackernews",
+        "archive",
+        "reading-list"
+      ],
+      "score": 181.1
+    },
+    {
       "id": "github-actions-1c2ae8",
       "name": "GitHub Actions",
       "quadrant": "Tools",
@@ -1086,37 +1117,6 @@
         "github"
       ],
       "score": 177.4
-    },
-    {
-      "id": "spring-boot-b43dbc",
-      "name": "Spring Boot",
-      "quadrant": "Languages & Frameworks",
-      "ring": "Adopt",
-      "description": "Integration testing is the backbone of reliable data-driven Java applications. When working with relational databases in the Spring ecosystem, setting up test data per test method is effortless…",
-      "articleCount": 22,
-      "recentCount": 2,
-      "previousCount": 0,
-      "trend": "up",
-      "firstSeen": "2020-01-20T20:22:24.000Z",
-      "lastSeen": "2026-11-26T20:00:01.000Z",
-      "articleIds": [
-        "ebf151d95686efb1",
-        "8c2af936a1ddae0c",
-        "3f8bdfeee5c476e0",
-        "454769281937e5ab",
-        "b539a2e1f6024234",
-        "a20d7d396e33e25b",
-        "d626cd7d97b0c293",
-        "813a56690856824b"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "engineering",
-        "reading-list",
-        "architecture"
-      ],
-      "score": 170
     },
     {
       "id": "c-9629f5",
@@ -1184,8 +1184,8 @@
       "ring": "Trial",
       "description": "At Ignite 2026, Microsoft positioned Copilot as the operating system for work and extended agent identity, governance, and cost controls across Azure, Foundry, Entra, and Defender. Highlights include…",
       "articleCount": 12,
-      "recentCount": 8,
-      "previousCount": 2,
+      "recentCount": 7,
+      "previousCount": 3,
       "trend": "up",
       "firstSeen": "2024-10-29T04:55:39.000Z",
       "lastSeen": "2026-11-26T06:45:00.000Z",
@@ -1206,7 +1206,7 @@
         "reading-list",
         "web development"
       ],
-      "score": 162.1
+      "score": 153.1
     },
     {
       "id": "bigquery-ee620c",
@@ -1430,14 +1430,15 @@
       "name": "Vercel",
       "quadrant": "Platforms",
       "ring": "Trial",
-      "description": "Vercel's experimental Board is a headless message store where people and coding agents claim leased tasks, declare dependencies, and sync threads with Slack, GitHub, and Linear. By Daniel Dominguez",
-      "articleCount": 7,
+      "description": "Some of the biggest gains in AI performance over the past year have come from improvements to the harness, not The post Vercel’s CEO thinks the next big AI speedup won’t come from smarter models…",
+      "articleCount": 8,
       "recentCount": 5,
-      "previousCount": 1,
+      "previousCount": 2,
       "trend": "up",
       "firstSeen": "2024-02-13T16:51:42.000Z",
-      "lastSeen": "2026-11-25T13:57:00.000Z",
+      "lastSeen": "2026-11-27T16:50:06.000Z",
       "articleIds": [
+        "78f3a567f630c37b",
         "904cf8129833bc5d",
         "ce33390feaad5122",
         "87ef0774c1e38e16",
@@ -1447,13 +1448,13 @@
         "589d3e1cdecfd8ce"
       ],
       "tags": [
-        "reading-list",
         "cloud-native",
-        "architecture",
-        "agents",
-        "software development"
+        "reading-list",
+        "ai agents",
+        "ai infrastructure",
+        "developer tools"
       ],
-      "score": 104.9
+      "score": 110.9
     },
     {
       "id": "mongodb-260d17",
@@ -1485,37 +1486,6 @@
         "architecture"
       ],
       "score": 104.3
-    },
-    {
-      "id": "prometheus-6c7ac5",
-      "name": "Prometheus",
-      "quadrant": "Tools",
-      "ring": "Adopt",
-      "description": "A staged pipeline architecture for high-volume observability without runaway costs. Somewhere between \"we installed Prometheus\" and \"our platform emits a million data points every second,\"…",
-      "articleCount": 9,
-      "recentCount": 3,
-      "previousCount": 0,
-      "trend": "up",
-      "firstSeen": "2020-05-11T11:51:46.000Z",
-      "lastSeen": "2026-11-25T20:00:01.000Z",
-      "articleIds": [
-        "4a0d6c5deb1a58a7",
-        "72629c5f62e8758d",
-        "817a11c3933ae3cf",
-        "fc48b918699e18b0",
-        "15cc7391689554e7",
-        "c2b91a12d81c1077",
-        "feab8ece6f079a4c",
-        "220d12750128cbd6"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "engineering",
-        "reading-list",
-        "architecture"
-      ],
-      "score": 102.1
     },
     {
       "id": "domain-driven-design-da83b7",
@@ -1572,6 +1542,37 @@
         "archive"
       ],
       "score": 98.1
+    },
+    {
+      "id": "prometheus-6c7ac5",
+      "name": "Prometheus",
+      "quadrant": "Tools",
+      "ring": "Adopt",
+      "description": "A staged pipeline architecture for high-volume observability without runaway costs. Somewhere between \"we installed Prometheus\" and \"our platform emits a million data points every second,\"…",
+      "articleCount": 9,
+      "recentCount": 2,
+      "previousCount": 1,
+      "trend": "up",
+      "firstSeen": "2020-05-11T11:51:46.000Z",
+      "lastSeen": "2026-11-25T20:00:01.000Z",
+      "articleIds": [
+        "4a0d6c5deb1a58a7",
+        "72629c5f62e8758d",
+        "817a11c3933ae3cf",
+        "fc48b918699e18b0",
+        "15cc7391689554e7",
+        "c2b91a12d81c1077",
+        "feab8ece6f079a4c",
+        "220d12750128cbd6"
+      ],
+      "tags": [
+        "hackernews",
+        "archive",
+        "engineering",
+        "reading-list",
+        "architecture"
+      ],
+      "score": 93.1
     },
     {
       "id": "pytorch-7527fb",
@@ -1917,6 +1918,33 @@
       "score": 70.2
     },
     {
+      "id": "hugging-face-cb5e90",
+      "name": "Hugging Face",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Trial",
+      "description": "vLLM is an open-source inference engine that serves open-weight models, such as those on Hugging Face, on GPUs you control. It ships an HTTP server that implements the same routes as OpenAI's API,…",
+      "articleCount": 4,
+      "recentCount": 3,
+      "previousCount": 0,
+      "trend": "up",
+      "firstSeen": "2023-08-12T00:08:13.000Z",
+      "lastSeen": "2026-11-28T11:57:04.000Z",
+      "articleIds": [
+        "a47ff2eccf687aa7",
+        "31aaf02b3c96d409",
+        "6f1f534f50e217c1",
+        "503b4b2b3d1c2eee"
+      ],
+      "tags": [
+        "hackernews",
+        "reading-list",
+        "engineering",
+        "cloud-native",
+        "ai"
+      ],
+      "score": 67.7
+    },
+    {
       "id": "fine-tuning-3afd1a",
       "name": "Fine-tuning",
       "quadrant": "Techniques",
@@ -1971,33 +1999,6 @@
         "archive"
       ],
       "score": 66
-    },
-    {
-      "id": "swift-b13260",
-      "name": "Swift",
-      "quadrant": "Languages & Frameworks",
-      "ring": "Trial",
-      "description": "The problem is usually a race between the test and a task that the object under test creates on its own.",
-      "articleCount": 5,
-      "recentCount": 2,
-      "previousCount": 0,
-      "trend": "up",
-      "firstSeen": "2021-01-23T11:46:54.000Z",
-      "lastSeen": "2026-11-24T15:15:50.000Z",
-      "articleIds": [
-        "8085d6f4bfe35a87",
-        "d57746b503f5ad5f",
-        "a05088f6b79dc447",
-        "92fdcb607a7e00bf",
-        "f24e83ea98e14da4"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "engineering",
-        "reading-list"
-      ],
-      "score": 62.8
     },
     {
       "id": "cqrs-c7a9ee",
@@ -2080,34 +2081,6 @@
         "oauth"
       ],
       "score": 58.1
-    },
-    {
-      "id": "design-systems-aefcbd",
-      "name": "Design systems",
-      "quadrant": "Techniques",
-      "ring": "Trial",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "articleCount": 5,
-      "recentCount": 1,
-      "previousCount": 0,
-      "trend": "up",
-      "firstSeen": "2022-08-16T21:03:09.000Z",
-      "lastSeen": "2026-11-07T14:06:27.124Z",
-      "articleIds": [
-        "0d415288aaf69d6e",
-        "88aa4fee784901e8",
-        "80421401d011c0f3",
-        "48d95afaedd16884",
-        "6a8e72271a499cad"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "typescript",
-        "github-trending",
-        "open-source"
-      ],
-      "score": 58
     },
     {
       "id": "opensearch-6867f5",
@@ -2238,6 +2211,34 @@
       "score": 46.8
     },
     {
+      "id": "design-systems-aefcbd",
+      "name": "Design systems",
+      "quadrant": "Techniques",
+      "ring": "Trial",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "articleCount": 5,
+      "recentCount": 0,
+      "previousCount": 1,
+      "trend": "down",
+      "firstSeen": "2022-08-16T21:03:09.000Z",
+      "lastSeen": "2026-11-07T14:06:27.124Z",
+      "articleIds": [
+        "0d415288aaf69d6e",
+        "88aa4fee784901e8",
+        "80421401d011c0f3",
+        "48d95afaedd16884",
+        "6a8e72271a499cad"
+      ],
+      "tags": [
+        "hackernews",
+        "archive",
+        "typescript",
+        "github-trending",
+        "open-source"
+      ],
+      "score": 43
+    },
+    {
       "id": "helm-1d7179",
       "name": "Helm",
       "quadrant": "Tools",
@@ -2309,7 +2310,7 @@
     }
   ],
   "stats": {
-    "articles": 5664,
+    "articles": 5719,
     "sources": 38,
     "technologies": 78
   }
