@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:14:24.986Z",
+  "generatedAt": "2026-11-29T14:17:17.920Z",
   "periodDays": 60,
   "items": [
     {
@@ -39,52 +39,52 @@
       "quadrant": "Techniques",
       "ring": "Assess",
       "description": "I ran into many problems when I started running lots of Claude Code sessions in parallel.",
-      "articleCount": 199,
+      "articleCount": 201,
       "recentCount": 141,
-      "previousCount": 28,
+      "previousCount": 30,
       "trend": "up",
       "firstSeen": "2024-01-29T18:28:18.000Z",
-      "lastSeen": "2026-11-28T08:37:09.000Z",
+      "lastSeen": "2026-11-29T13:43:04.000Z",
       "articleIds": [
+        "e32c8892af81b0b5",
         "353a978363de204e",
         "ade01cb2e1b68c1c",
+        "8bb4ad61ad20a001",
         "c44dc908a1b48b12",
         "846c23c6bfa9a1b3",
         "4e3c111a2338588e",
-        "b39deae67d9b7df3",
-        "6f6a6b07f17a726f",
-        "a10a98326409d792"
+        "b39deae67d9b7df3"
       ],
       "tags": [
         "reading-list",
         "hackernews",
         "cloud",
         "architecture",
-        "archive"
+        "ai"
       ],
-      "score": 2476.6
+      "score": 2488.6
     },
     {
       "id": "anthropic-claude-cc3f96",
       "name": "Anthropic Claude",
       "quadrant": "Tools",
       "ring": "Trial",
-      "description": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans.",
-      "articleCount": 165,
+      "description": "Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data. Seven hours and approximately 45,000 The post Andrej Karpathy let Claude Code run for 7 hours. It…",
+      "articleCount": 167,
       "recentCount": 114,
-      "previousCount": 15,
+      "previousCount": 17,
       "trend": "up",
       "firstSeen": "2023-08-12T00:08:13.000Z",
-      "lastSeen": "2026-11-28T10:37:40.000Z",
+      "lastSeen": "2026-11-28T15:30:00.000Z",
       "articleIds": [
+        "3f8992d7879f55b8",
         "00b58e4385b88b96",
+        "80e2dc495d0a6b58",
         "c92d8637d9753361",
         "353a978363de204e",
         "68cfb35a007a7c13",
         "c47c8cdf26e69162",
-        "b1ec92720abc085f",
-        "31b1701307a68ccd",
-        "138e1e18872d9e9b"
+        "b1ec92720abc085f"
       ],
       "tags": [
         "hackernews",
@@ -93,7 +93,7 @@
         "archive",
         "python"
       ],
-      "score": 2035.5
+      "score": 2047.5
     },
     {
       "id": "aws-1a683c",
@@ -102,8 +102,8 @@
       "ring": "Adopt",
       "description": "AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust policies and ABAC configurations…",
       "articleCount": 95,
-      "recentCount": 45,
-      "previousCount": 7,
+      "recentCount": 43,
+      "previousCount": 9,
       "trend": "up",
       "firstSeen": "2020-01-28T20:05:18.000Z",
       "lastSeen": "2026-11-28T07:57:00.000Z",
@@ -124,38 +124,69 @@
         "cloud",
         "architecture"
       ],
-      "score": 997.4
+      "score": 979.4
     },
     {
       "id": "kubernetes-74afb9",
       "name": "Kubernetes",
       "quadrant": "Platforms",
       "ring": "Adopt",
-      "description": "Every new cluster brings the same chore: copy the registry password into every namespace that pulls private images, and repeat it when the password rotates. Clusters are created dynamically, so the…",
-      "articleCount": 104,
-      "recentCount": 33,
+      "description": "A cloud bill can tell you what you spent on GPUs. It’s less helpful when finance asks which workload drove The post CloudBolt wants to show which Kubernetes pods run up the GPU bill appeared first on…",
+      "articleCount": 105,
+      "recentCount": 34,
       "previousCount": 8,
       "trend": "up",
       "firstSeen": "2020-01-11T13:41:19.000Z",
-      "lastSeen": "2026-11-27T23:00:30.000Z",
+      "lastSeen": "2026-11-28T20:51:19.000Z",
       "articleIds": [
+        "978e83ee3de19acf",
         "edf4fd492324b502",
         "fe020f41665b0044",
         "c08ce9e52e121c1b",
         "0a467b8ceadddd0b",
         "c93d375c0b743342",
         "db193f2836584f6b",
-        "21bd1d482ae20679",
-        "667b97f6158615df"
+        "21bd1d482ae20679"
       ],
       "tags": [
         "hackernews",
         "archive",
         "reading-list",
         "cloud-native",
-        "cloud"
+        "kubernetes"
       ],
-      "score": 942.6
+      "score": 957.6
+    },
+    {
+      "id": "gemini-90e14d",
+      "name": "Gemini",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "description": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these…",
+      "articleCount": 71,
+      "recentCount": 53,
+      "previousCount": 9,
+      "trend": "up",
+      "firstSeen": "2024-12-05T07:03:29.000Z",
+      "lastSeen": "2026-11-29T14:01:07.000Z",
+      "articleIds": [
+        "df7354f9899b68fa",
+        "71c7aad5f1d4cec4",
+        "80e2dc495d0a6b58",
+        "7367080076de601a",
+        "fa9827167eadcd05",
+        "b326ddf5df202562",
+        "0703d1f701e4670d",
+        "9b4505a618ed441c"
+      ],
+      "tags": [
+        "cloud",
+        "hackernews",
+        "ai",
+        "devto",
+        "reading-list"
+      ],
+      "score": 921.8
     },
     {
       "id": "rust-1d3fbd",
@@ -164,8 +195,8 @@
       "ring": "Trial",
       "description": "Katelyn Lesse explains how Anthropic rewrote Claude’s API in Rust and how AI agents are changing engineering at the company.",
       "articleCount": 94,
-      "recentCount": 37,
-      "previousCount": 6,
+      "recentCount": 35,
+      "previousCount": 8,
       "trend": "up",
       "firstSeen": "2020-01-15T00:22:16.000Z",
       "lastSeen": "2026-11-26T19:18:09.000Z",
@@ -186,38 +217,7 @@
         "architecture",
         "devto"
       ],
-      "score": 915.4
-    },
-    {
-      "id": "gemini-90e14d",
-      "name": "Gemini",
-      "quadrant": "Tools",
-      "ring": "Trial",
-      "description": "Google DeepMind introduced Gemini Robotics 2.",
-      "articleCount": 68,
-      "recentCount": 51,
-      "previousCount": 8,
-      "trend": "up",
-      "firstSeen": "2024-12-05T07:03:29.000Z",
-      "lastSeen": "2026-11-25T17:00:00.000Z",
-      "articleIds": [
-        "7367080076de601a",
-        "fa9827167eadcd05",
-        "b326ddf5df202562",
-        "0703d1f701e4670d",
-        "9b4505a618ed441c",
-        "e3eb2d7caf38168c",
-        "a7c069141e9e2a8d",
-        "de342ea9ec0e41c5"
-      ],
-      "tags": [
-        "cloud",
-        "hackernews",
-        "ai",
-        "reading-list",
-        "ai & machine learning"
-      ],
-      "score": 885.8
+      "score": 897.4
     },
     {
       "id": "google-cloud-c47ea8",
@@ -226,8 +226,8 @@
       "ring": "Adopt",
       "description": "Almost every distributed system ends up with an asynchronous messaging layer. One service publishes an event, several others consume it at their own pace, and the publisher doesn't wait for them. On…",
       "articleCount": 71,
-      "recentCount": 46,
-      "previousCount": 13,
+      "recentCount": 45,
+      "previousCount": 14,
       "trend": "up",
       "firstSeen": "2020-02-23T15:07:24.000Z",
       "lastSeen": "2026-11-27T20:00:00.000Z",
@@ -248,38 +248,38 @@
         "ai & machine learning",
         "security & identity"
       ],
-      "score": 860.5
+      "score": 851.5
     },
     {
       "id": "python-0fceff",
       "name": "Python",
       "quadrant": "Languages & Frameworks",
       "ring": "Adopt",
-      "description": "The next challenge is to turn those concepts into a working implementation that can be developed, validated, queried, deployed, and maintained as part of an enterprise technology ecosystem.",
-      "articleCount": 96,
-      "recentCount": 24,
+      "description": "Why we don't code by majority vote, opening our 375-ticket empirical ledger (including what broke), Barry Boehm's $1 : $500 : $25,000 token defect curve, the 4-Layer Verification Stack that lets you…",
+      "articleCount": 97,
+      "recentCount": 25,
       "previousCount": 7,
       "trend": "up",
       "firstSeen": "2020-01-13T16:40:35.000Z",
-      "lastSeen": "2026-11-25T15:00:11.000Z",
+      "lastSeen": "2026-11-27T16:31:24.000Z",
       "articleIds": [
+        "8bb4ad61ad20a001",
         "c08ce9e52e121c1b",
         "7a08476a81c88b16",
         "ceb51e4511ec1395",
         "21bd1d482ae20679",
         "2d1a82a1d0bb5c24",
         "a2c05f8f369370e9",
-        "358ebcd58de33063",
-        "fa1fc755432b0137"
+        "358ebcd58de33063"
       ],
       "tags": [
         "hackernews",
         "archive",
-        "python",
         "devto",
+        "python",
         "ai"
       ],
-      "score": 814.5
+      "score": 829.5
     },
     {
       "id": "go-422077",
@@ -287,21 +287,21 @@
       "quadrant": "Languages & Frameworks",
       "ring": "Adopt",
       "description": "The thought of granting AI agent permissions to work on your AWS setup might seem scary and dangerous to some and very alluring to others. Traditionally, scripts or predefined sets of actions were…",
-      "articleCount": 111,
-      "recentCount": 10,
+      "articleCount": 112,
+      "recentCount": 11,
       "previousCount": 3,
       "trend": "up",
       "firstSeen": "2020-01-02T21:19:39.000Z",
-      "lastSeen": "2026-11-27T17:00:11.000Z",
+      "lastSeen": "2026-11-29T08:37:49.000Z",
       "articleIds": [
+        "aa5692e3e0c0ffad",
         "718fe3cf2b708fa9",
         "3575fe1f68c2a9c9",
         "3b82626aa8a02a5e",
         "53b7c5876e2bcd25",
         "1c83a91ee04f5665",
         "ecf7e2fdadafc569",
-        "a2b872517bf63b28",
-        "ae3ee0f483ed9177"
+        "a2b872517bf63b28"
       ],
       "tags": [
         "hackernews",
@@ -310,7 +310,7 @@
         "goland",
         "engineering"
       ],
-      "score": 777.8
+      "score": 792.8
     },
     {
       "id": "event-driven-architecture-e0d623",
@@ -348,31 +348,31 @@
       "name": "PostgreSQL",
       "quadrant": "Platforms",
       "ring": "Adopt",
-      "description": "Open models like Gemma 4 from Google DeepMind are a great option to keep your data local. But how can a local AI model integrate with on-premises data? AlloyDB Omni, Google’s 100%…",
-      "articleCount": 84,
-      "recentCount": 17,
+      "description": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index…",
+      "articleCount": 85,
+      "recentCount": 18,
       "previousCount": 7,
       "trend": "up",
       "firstSeen": "2020-01-31T06:42:05.000Z",
-      "lastSeen": "2026-11-26T03:00:48.000Z",
+      "lastSeen": "2026-11-29T08:08:00.000Z",
       "articleIds": [
+        "71397b627e571189",
         "23df49456422ef4c",
         "0703d1f701e4670d",
         "c35e61c5401c9755",
         "1c83a91ee04f5665",
         "f1056207286b09b5",
         "1975cf687ca4c6c8",
-        "29fc9a19e60fa1cc",
-        "4ba1303d2ee21d77"
+        "29fc9a19e60fa1cc"
       ],
       "tags": [
         "hackernews",
         "archive",
         "cloud",
         "databases",
-        "database"
+        "architecture"
       ],
-      "score": 678.3
+      "score": 693.3
     },
     {
       "id": "openai-api-a8a7c5",
@@ -410,31 +410,31 @@
       "name": "Claude Code",
       "quadrant": "Tools",
       "ring": "Assess",
-      "description": "I ran into many problems when I started running lots of Claude Code sessions in parallel.",
-      "articleCount": 53,
+      "description": "Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data. Seven hours and approximately 45,000 The post Andrej Karpathy let Claude Code run for 7 hours. It…",
+      "articleCount": 54,
       "recentCount": 35,
-      "previousCount": 5,
+      "previousCount": 6,
       "trend": "up",
       "firstSeen": "2025-12-21T12:57:10.000Z",
-      "lastSeen": "2026-11-28T10:37:40.000Z",
+      "lastSeen": "2026-11-28T15:30:00.000Z",
       "articleIds": [
+        "3f8992d7879f55b8",
         "00b58e4385b88b96",
         "353a978363de204e",
         "c47c8cdf26e69162",
         "f1ecf99208c8b0b7",
         "6ff348e652c905f1",
         "dd0fc7b8869c2a5e",
-        "ff5d47817cfbff41",
-        "324bb84981455e0a"
+        "ff5d47817cfbff41"
       ],
       "tags": [
         "hackernews",
         "archive",
-        "ai",
         "reading-list",
+        "ai",
         "python"
       ],
-      "score": 646.8
+      "score": 652.8
     },
     {
       "id": "java-081fb5",
@@ -654,37 +654,6 @@
       "score": 338.2
     },
     {
-      "id": "cloudflare-a187f4",
-      "name": "Cloudflare",
-      "quadrant": "Platforms",
-      "ring": "Trial",
-      "description": "Cloudflare has announced a new feature that makes it easier for AI agents to find and retrieve relevant information from The post Cloudflare now lets websites add search for AI agents with a single…",
-      "articleCount": 28,
-      "recentCount": 16,
-      "previousCount": 3,
-      "trend": "up",
-      "firstSeen": "2020-09-17T13:10:26.000Z",
-      "lastSeen": "2026-11-26T18:46:47.000Z",
-      "articleIds": [
-        "4e3c111a2338588e",
-        "9f50a7fbeba1dd18",
-        "f93ea93941f60201",
-        "7066f202a884aec0",
-        "ff4da9032d2d0257",
-        "a67e4808fe94719f",
-        "af17318c693b84ad",
-        "aa6457d959ee12ae"
-      ],
-      "tags": [
-        "security",
-        "reading-list",
-        "infra",
-        "hackernews",
-        "archive"
-      ],
-      "score": 330.6
-    },
-    {
       "id": "azure-3758c2",
       "name": "Azure",
       "quadrant": "Platforms",
@@ -714,6 +683,37 @@
         "devops"
       ],
       "score": 326.2
+    },
+    {
+      "id": "cloudflare-a187f4",
+      "name": "Cloudflare",
+      "quadrant": "Platforms",
+      "ring": "Trial",
+      "description": "Cloudflare has announced a new feature that makes it easier for AI agents to find and retrieve relevant information from The post Cloudflare now lets websites add search for AI agents with a single…",
+      "articleCount": 28,
+      "recentCount": 15,
+      "previousCount": 4,
+      "trend": "up",
+      "firstSeen": "2020-09-17T13:10:26.000Z",
+      "lastSeen": "2026-11-26T18:46:47.000Z",
+      "articleIds": [
+        "4e3c111a2338588e",
+        "9f50a7fbeba1dd18",
+        "f93ea93941f60201",
+        "7066f202a884aec0",
+        "ff4da9032d2d0257",
+        "a67e4808fe94719f",
+        "af17318c693b84ad",
+        "aa6457d959ee12ae"
+      ],
+      "tags": [
+        "security",
+        "reading-list",
+        "infra",
+        "hackernews",
+        "archive"
+      ],
+      "score": 321.6
     },
     {
       "id": "typescript-19862f",
@@ -753,8 +753,8 @@
       "ring": "Trial",
       "description": "As organizations move from reactive analytics to proactive systems of action powered by autonomous AI agents, data platforms face a new set of demands. Moving from human scale to agent scale changes…",
       "articleCount": 39,
-      "recentCount": 7,
-      "previousCount": 0,
+      "recentCount": 6,
+      "previousCount": 1,
       "trend": "up",
       "firstSeen": "2020-01-02T21:19:39.000Z",
       "lastSeen": "2026-11-20T17:00:00.000Z",
@@ -775,7 +775,7 @@
         "reading-list",
         "data analytics"
       ],
-      "score": 313
+      "score": 304
     },
     {
       "id": "graphql-c19cf2",
@@ -930,38 +930,7 @@
         "python",
         "architecture"
       ],
-      "score": 207.7
-    },
-    {
-      "id": "opentelemetry-31e074",
-      "name": "OpenTelemetry",
-      "quadrant": "Tools",
-      "ring": "Trial",
-      "description": "AI coding agents consume tokens in ways that are difficult to see.",
-      "articleCount": 22,
-      "recentCount": 6,
-      "previousCount": 3,
-      "trend": "up",
-      "firstSeen": "2022-02-24T16:43:59.000Z",
-      "lastSeen": "2026-11-26T18:00:01.000Z",
-      "articleIds": [
-        "f1ecf99208c8b0b7",
-        "7e1bc62efaf20692",
-        "2ac8ce26c4d37e50",
-        "e057b26766e0ae5c",
-        "51b69a0abc927c87",
-        "e4d02fd5d90b0b91",
-        "e11f6903b56d39d8",
-        "902b879b9c1341e7"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "reading-list",
-        "observability",
-        "blog"
-      ],
-      "score": 202.9
+      "score": 207.9
     },
     {
       "id": "react-58fd63",
@@ -1024,6 +993,37 @@
         "devtools"
       ],
       "score": 195.4
+    },
+    {
+      "id": "opentelemetry-31e074",
+      "name": "OpenTelemetry",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "description": "AI coding agents consume tokens in ways that are difficult to see.",
+      "articleCount": 22,
+      "recentCount": 5,
+      "previousCount": 4,
+      "trend": "steady",
+      "firstSeen": "2022-02-24T16:43:59.000Z",
+      "lastSeen": "2026-11-26T18:00:01.000Z",
+      "articleIds": [
+        "f1ecf99208c8b0b7",
+        "7e1bc62efaf20692",
+        "2ac8ce26c4d37e50",
+        "e057b26766e0ae5c",
+        "51b69a0abc927c87",
+        "e4d02fd5d90b0b91",
+        "e11f6903b56d39d8",
+        "902b879b9c1341e7"
+      ],
+      "tags": [
+        "hackernews",
+        "archive",
+        "reading-list",
+        "observability",
+        "blog"
+      ],
+      "score": 189.9
     },
     {
       "id": "spring-boot-b43dbc",
@@ -1271,6 +1271,37 @@
       "score": 146.2
     },
     {
+      "id": "php-5b44b8",
+      "name": "PHP",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Trial",
+      "description": "phpAfterShell is a critical flaw in PHP's default session handler that can lead to code execution. Cloudflare WAF blocks it for all customers, including Free plans, and adds new rules for other PHP…",
+      "articleCount": 11,
+      "recentCount": 7,
+      "previousCount": 2,
+      "trend": "up",
+      "firstSeen": "2021-01-22T09:03:06.000Z",
+      "lastSeen": "2026-11-29T01:14:32.000Z",
+      "articleIds": [
+        "f36e9dd68cfe9fa8",
+        "7066f202a884aec0",
+        "1b5f416ea2effcc2",
+        "8826e959b6dc424b",
+        "564eb3e6002e7dc8",
+        "ca61db4ce015f9bf",
+        "373429d3d655c6fb",
+        "0301e14693da4304"
+      ],
+      "tags": [
+        "hackernews",
+        "security",
+        "php",
+        "reading-list",
+        "devtools"
+      ],
+      "score": 146.1
+    },
+    {
       "id": "vllm-e33a0a",
       "name": "vLLM",
       "quadrant": "Tools",
@@ -1298,37 +1329,6 @@
         "gemma",
         "devto",
         "archive"
-      ],
-      "score": 140.1
-    },
-    {
-      "id": "php-5b44b8",
-      "name": "PHP",
-      "quadrant": "Languages & Frameworks",
-      "ring": "Trial",
-      "description": "phpAfterShell is a critical flaw in PHP's default session handler that can lead to code execution. Cloudflare WAF blocks it for all customers, including Free plans, and adds new rules for other PHP…",
-      "articleCount": 10,
-      "recentCount": 7,
-      "previousCount": 1,
-      "trend": "up",
-      "firstSeen": "2021-01-22T09:03:06.000Z",
-      "lastSeen": "2026-11-20T20:00:45.000Z",
-      "articleIds": [
-        "7066f202a884aec0",
-        "1b5f416ea2effcc2",
-        "8826e959b6dc424b",
-        "564eb3e6002e7dc8",
-        "ca61db4ce015f9bf",
-        "373429d3d655c6fb",
-        "0301e14693da4304",
-        "abe4459bf83dc714"
-      ],
-      "tags": [
-        "hackernews",
-        "security",
-        "php",
-        "reading-list",
-        "devtools"
       ],
       "score": 140.1
     },
@@ -1544,6 +1544,34 @@
       "score": 98.1
     },
     {
+      "id": "canary-releases-608ff5",
+      "name": "Canary releases",
+      "quadrant": "Techniques",
+      "ring": "Trial",
+      "description": "Part 2 of The Art of the Canary in the Age of AI. Still no new agent results. This one is...",
+      "articleCount": 5,
+      "recentCount": 5,
+      "previousCount": 0,
+      "trend": "up",
+      "firstSeen": "2026-11-17T20:24:27.000Z",
+      "lastSeen": "2026-11-26T18:02:26.000Z",
+      "articleIds": [
+        "03a21aeaefd4bd28",
+        "c6ea73864db2d9f2",
+        "e1d0ce5f168bd0b6",
+        "b9cc428b2b885722",
+        "340c2ff0827fd3fe"
+      ],
+      "tags": [
+        "reading-list",
+        "ai",
+        "testing",
+        "programming",
+        "devto"
+      ],
+      "score": 93.5
+    },
+    {
       "id": "prometheus-6c7ac5",
       "name": "Prometheus",
       "quadrant": "Tools",
@@ -1602,33 +1630,6 @@
         "open source"
       ],
       "score": 87.1
-    },
-    {
-      "id": "canary-releases-608ff5",
-      "name": "Canary releases",
-      "quadrant": "Techniques",
-      "ring": "Trial",
-      "description": "Companion repository: copyleftdev/canary-article — full experiment, source code, run artifacts,...",
-      "articleCount": 4,
-      "recentCount": 4,
-      "previousCount": 0,
-      "trend": "up",
-      "firstSeen": "2026-11-17T20:24:27.000Z",
-      "lastSeen": "2026-11-24T06:23:47.000Z",
-      "articleIds": [
-        "c6ea73864db2d9f2",
-        "e1d0ce5f168bd0b6",
-        "b9cc428b2b885722",
-        "340c2ff0827fd3fe"
-      ],
-      "tags": [
-        "reading-list",
-        "cloud-native",
-        "sponsored-post-contributed",
-        "ai",
-        "testing"
-      ],
-      "score": 78.5
     },
     {
       "id": "ruby-1c14db",
@@ -1889,35 +1890,6 @@
       "score": 70.3
     },
     {
-      "id": "flutter-175c54",
-      "name": "Flutter",
-      "quadrant": "Languages & Frameworks",
-      "ring": "Trial",
-      "description": "Qodana 2026.3 release brings Dart and Flutter projects into Qodana, so you can review code analysis findings together with your team. Baseline matching is now more accurate: In targeted validation…",
-      "articleCount": 6,
-      "recentCount": 2,
-      "previousCount": 0,
-      "trend": "up",
-      "firstSeen": "2021-12-20T13:01:27.000Z",
-      "lastSeen": "2026-11-25T12:02:33.000Z",
-      "articleIds": [
-        "33f3ae7ee28d9f06",
-        "9470477165cf8ee1",
-        "aeaa3247e3033495",
-        "3caa640ef13c56e6",
-        "57f91bf25258c5b4",
-        "cec0eb49acce6b0d"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "devtools",
-        "news",
-        "release"
-      ],
-      "score": 70.2
-    },
-    {
       "id": "hugging-face-cb5e90",
       "name": "Hugging Face",
       "quadrant": "Languages & Frameworks",
@@ -1942,7 +1914,7 @@
         "cloud-native",
         "ai"
       ],
-      "score": 67.7
+      "score": 68.4
     },
     {
       "id": "fine-tuning-3afd1a",
@@ -1999,6 +1971,33 @@
         "archive"
       ],
       "score": 66
+    },
+    {
+      "id": "swift-b13260",
+      "name": "Swift",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Trial",
+      "description": "The problem is usually a race between the test and a task that the object under test creates on its own.",
+      "articleCount": 5,
+      "recentCount": 2,
+      "previousCount": 0,
+      "trend": "up",
+      "firstSeen": "2021-01-23T11:46:54.000Z",
+      "lastSeen": "2026-11-24T15:15:50.000Z",
+      "articleIds": [
+        "8085d6f4bfe35a87",
+        "d57746b503f5ad5f",
+        "a05088f6b79dc447",
+        "92fdcb607a7e00bf",
+        "f24e83ea98e14da4"
+      ],
+      "tags": [
+        "hackernews",
+        "archive",
+        "engineering",
+        "reading-list"
+      ],
+      "score": 62.8
     },
     {
       "id": "cqrs-c7a9ee",
@@ -2264,6 +2263,31 @@
       "score": 40.8
     },
     {
+      "id": "firebase-8ccc31",
+      "name": "Firebase",
+      "quadrant": "Platforms",
+      "ring": "Trial",
+      "description": "A button labeled “Run on this device” makes a concrete promise about where its input will be...",
+      "articleCount": 2,
+      "recentCount": 1,
+      "previousCount": 1,
+      "trend": "steady",
+      "firstSeen": "2026-11-04T15:23:31.000Z",
+      "lastSeen": "2026-11-24T15:22:00.000Z",
+      "articleIds": [
+        "6f6f80ded2c7341d",
+        "a1e620a02a2b4a6c"
+      ],
+      "tags": [
+        "firebase",
+        "webdev",
+        "devto",
+        "ai",
+        "typescript"
+      ],
+      "score": 32.3
+    },
+    {
       "id": "elasticsearch-6e439c",
       "name": "Elasticsearch",
       "quadrant": "Platforms",
@@ -2284,33 +2308,10 @@
         "archive"
       ],
       "score": 22.2
-    },
-    {
-      "id": "firebase-8ccc31",
-      "name": "Firebase",
-      "quadrant": "Platforms",
-      "ring": "Trial",
-      "description": "We now have AuthService for authentication and SignInModalComponent for users to enter their email...",
-      "articleCount": 1,
-      "recentCount": 0,
-      "previousCount": 1,
-      "trend": "down",
-      "firstSeen": "2026-11-04T15:23:31.000Z",
-      "lastSeen": "2026-11-04T15:23:31.000Z",
-      "articleIds": [
-        "a1e620a02a2b4a6c"
-      ],
-      "tags": [
-        "angular",
-        "firebase",
-        "webdev",
-        "devto"
-      ],
-      "score": 14.6
     }
   ],
   "stats": {
-    "articles": 5719,
+    "articles": 5770,
     "sources": 38,
     "technologies": 78
   }
