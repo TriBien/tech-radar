@@ -1,5 +1,863 @@
 [
   {
+    "id": "2a1e3dadc98090a9",
+    "title": "RinDig/icm-architect",
+    "url": "https://github.com/RinDig/icm-architect",
+    "source": "github",
+    "sourceName": "GitHub Trending",
+    "publishedAt": "2026-12-06T14:26:00.205Z",
+    "fetchedAt": "2026-12-06T14:26:00.205Z",
+    "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "technologies": [],
+    "tags": [
+      "python",
+      "github-trending",
+      "open-source"
+    ],
+    "engagement": 2810,
+    "enriched": false,
+    "problem": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
+  },
+  {
+    "id": "1c9d47a9794512b7",
+    "title": "debpalash/VoiceStudio",
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "source": "github",
+    "sourceName": "GitHub Trending",
+    "publishedAt": "2026-12-06T14:26:00.205Z",
+    "fetchedAt": "2026-12-06T14:26:00.205Z",
+    "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+    "technologies": [],
+    "tags": [
+      "python",
+      "github-trending",
+      "open-source"
+    ],
+    "engagement": 756,
+    "enriched": false
+  },
+  {
+    "id": "5b71294a71c6eeff",
+    "title": "andrewyng/openworker",
+    "url": "https://github.com/andrewyng/openworker",
+    "source": "github",
+    "sourceName": "GitHub Trending",
+    "publishedAt": "2026-12-06T14:26:00.205Z",
+    "fetchedAt": "2026-12-06T14:26:00.205Z",
+    "summary": "Trending Python repository.",
+    "technologies": [
+      {
+        "name": "Python",
+        "quadrant": "Languages & Frameworks",
+        "ring": "Adopt"
+      }
+    ],
+    "tags": [
+      "python",
+      "github-trending",
+      "open-source"
+    ],
+    "engagement": 423,
+    "enriched": false
+  },
+  {
+    "id": "48e2323d9000979b",
+    "title": "BitterSecurity/Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "source": "github",
+    "sourceName": "GitHub Trending",
+    "publishedAt": "2026-12-06T14:26:00.205Z",
+    "fetchedAt": "2026-12-06T14:26:00.205Z",
+    "summary": "Autonomous Hacking Agent for Red Team",
+    "technologies": [],
+    "tags": [
+      "python",
+      "github-trending",
+      "open-source"
+    ],
+    "engagement": 73,
+    "enriched": false
+  },
+  {
+    "id": "3d4609b98c5a7080",
+    "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️",
+    "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la",
+    "source": "devto",
+    "sourceName": "DEV Community",
+    "author": "Hemapriya Kanagala",
+    "publishedAt": "2026-12-06T13:50:17.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
+    "summary": "🎉 Try DEV Wrapped 2026: DEV Wrapped 2026 TL;DR I built DEV Wrapped 2026, a little year-end recap...",
+    "technologies": [],
+    "tags": [
+      "discuss",
+      "community",
+      "showdev",
+      "devto"
+    ],
+    "engagement": 63,
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhe2gr4ype3wp8m7mc952.webp",
+    "enriched": false
+  },
+  {
+    "id": "ee15c5b8f713bdb5",
+    "title": "LLM UI Smells and How to Avoid Them",
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "supermatt",
+    "publishedAt": "2026-12-06T13:36:11.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 0 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 12,
+    "enriched": false
+  },
+  {
+    "id": "734b28b978bcde6c",
+    "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+    "url": "https://lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+    "source": "reading",
+    "sourceName": "Lennysnewsletter.com",
+    "author": "Lenny Rachitsky",
+    "publishedAt": "2026-12-06T13:31:28.000Z",
+    "fetchedAt": "2026-12-06T14:26:38.393Z",
+    "summary": "Listen now (94 mins) | Jack Gaul on why forward deployed engineering is the fastest-growing role in tech",
+    "technologies": [],
+    "tags": [
+      "reading-list"
+    ],
+    "engagement": 0,
+    "image": "https://api.substack.com/feed/podcast/225823589/5cb9fd1ac933980f1cf4159f7032adad.mp3",
+    "enriched": false
+  },
+  {
+    "id": "70da2683838be833",
+    "title": "An Antikythera Field Trip",
+    "url": "https://analogue.press/p/an-antikythera-field-trip",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "jkly",
+    "publishedAt": "2026-12-06T12:57:20.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 1 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 9,
+    "enriched": false
+  },
+  {
+    "id": "e7fba0029b55cf86",
+    "title": "Local models are good enough now",
+    "url": "https://potluria.com/blog/local-models-are-good-enough-now",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "potluri",
+    "publishedAt": "2026-12-06T12:32:50.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 11 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 47,
+    "enriched": false
+  },
+  {
+    "id": "98cd7671b794d7d9",
+    "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+    "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "lucamark",
+    "publishedAt": "2026-12-06T07:53:47.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 95 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 372,
+    "enriched": false
+  },
+  {
+    "id": "d375934fcf930d72",
+    "title": "Minisign 2 Is Here",
+    "url": "https://00f.net/2026/12/04/minisign2",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "chmaynard",
+    "publishedAt": "2026-12-06T06:49:14.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 14 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 156,
+    "enriched": false
+  },
+  {
+    "id": "a0ed7c740be10e6f",
+    "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+    "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "sucuri2",
+    "publishedAt": "2026-12-06T06:12:48.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 20 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 76,
+    "enriched": false
+  },
+  {
+    "id": "5995cf01a403c69e",
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "weeha",
+    "publishedAt": "2026-12-06T05:37:18.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.563Z",
+    "summary": "Hacker News discussion with 71 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 421,
+    "enriched": false
+  },
+  {
+    "id": "eb21175e43b5ccee",
+    "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
+    "url": "https://infoq.com/news/2026/12/azure-local-sovereign-ignite",
+    "source": "rss",
+    "sourceName": "InfoQ",
+    "author": "Steef-Jan Wiggers",
+    "publishedAt": "2026-12-06T05:30:00.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.978Z",
+    "summary": "At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its Sovereign Private Cloud, and put an agent service, a connected-to-disconnected transition, DocumentDB and Blob Storage into preview. Multitenancy is coming for qualified customers; NVIDIA HGX B300 systems are announced with no date. By Steef-Jan Wiggers",
+    "technologies": [
+      {
+        "name": "Azure",
+        "quadrant": "Platforms",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "architecture",
+      "azure",
+      "sovereignty",
+      "microsoft azure",
+      "microsoft",
+      "cloud",
+      "cloud computing",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "d65c8c5504ca0eae",
+    "title": "The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Problem Solving",
+    "url": "https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg",
+    "source": "devto",
+    "sourceName": "DEV Community",
+    "author": "Dhruv Jani",
+    "publishedAt": "2026-12-06T04:53:46.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
+    "summary": "Semester 7 just wrapped up, and it got me thinking back to some commute lore from Phase 1—about three...",
+    "technologies": [],
+    "tags": [
+      "watercooler",
+      "discuss",
+      "learning",
+      "productivity",
+      "devto"
+    ],
+    "engagement": 85,
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fulxm2g5ri6759si3tf27.png",
+    "enriched": false
+  },
+  {
+    "id": "6a7d365698bdeb58",
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "url": "https://microsoft.ai/news/mai-transcribe-2-5",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "gmays",
+    "publishedAt": "2026-12-06T04:03:56.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.563Z",
+    "summary": "Hacker News discussion with 94 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 496,
+    "enriched": false
+  },
+  {
+    "id": "58b91e16b6757d58",
+    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "tomrod",
+    "publishedAt": "2026-12-06T02:30:00.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 29 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 148,
+    "enriched": false
+  },
+  {
+    "id": "27060206fb73eb1a",
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "url": "https://esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "rexbee",
+    "publishedAt": "2026-12-06T02:14:12.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.563Z",
+    "summary": "Hacker News discussion with 94 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 426,
+    "enriched": false
+  },
+  {
+    "id": "302e7a56d79d5995",
+    "title": "Open Music Theory",
+    "url": "https://viva.pressbooks.pub/openmusictheory",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "gregsadetsky",
+    "publishedAt": "2026-12-06T02:03:12.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.563Z",
+    "summary": "Hacker News discussion with 58 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 321,
+    "enriched": false
+  },
+  {
+    "id": "5f6ffa6a47dcf648",
+    "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+    "url": "https://github.com/ActionRetro/nugget-linux",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "hochmartinez",
+    "publishedAt": "2026-12-06T00:37:45.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 44 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 253,
+    "enriched": false
+  },
+  {
+    "id": "25ccf90f4c6eb2a6",
+    "title": "The bitter lesson for agent memory",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "tosh",
+    "publishedAt": "2026-12-06T00:06:28.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.563Z",
+    "summary": "Hacker News discussion with 135 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 683,
+    "enriched": false
+  },
+  {
+    "id": "34ef841fbb5f7fd2",
+    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+    "source": "rss",
+    "sourceName": "Simon Willison",
+    "publishedAt": "2026-12-05T23:57:34.000Z",
+    "fetchedAt": "2026-12-06T14:26:00.755Z",
+    "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent calendar: Tags: sqlite , youtube , ai , datasette , generative-ai , llms , datasette-agent , datasette-charts",
+    "technologies": [],
+    "tags": [
+      "ai",
+      "python"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "4067f4c7924d40bf",
+    "title": "I gave Claude a $100 drone and some instructions",
+    "url": "https://oleksgorpynich.com/blog/claude-drone",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "oleksg",
+    "publishedAt": "2026-12-05T23:13:03.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.563Z",
+    "summary": "Hacker News discussion with 97 comments.",
+    "technologies": [
+      {
+        "name": "Anthropic Claude",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 448,
+    "enriched": false
+  },
+  {
+    "id": "a388511cbc444454",
+    "title": "datasette-llm 0.2a0",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+    "source": "rss",
+    "sourceName": "Simon Willison",
+    "publishedAt": "2026-12-05T23:12:52.000Z",
+    "fetchedAt": "2026-12-06T14:26:00.755Z",
+    "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , llms",
+    "technologies": [
+      {
+        "name": "OpenAI API",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "ai",
+      "python"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "c073ea41d0eba749",
+    "title": "OpenBridge, a modern standard for industrial UIs",
+    "url": "https://openbridge.no/",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "starkparker",
+    "publishedAt": "2026-12-05T21:31:51.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.563Z",
+    "summary": "Hacker News discussion with 88 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 553,
+    "enriched": false
+  },
+  {
+    "id": "3cf354dfaac52c2a",
+    "title": "Anthropic is not living up to its ideals",
+    "url": "https://lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "eatitraw",
+    "publishedAt": "2026-12-05T20:43:01.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 253 comments.",
+    "technologies": [
+      {
+        "name": "Anthropic Claude",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 883,
+    "enriched": false
+  },
+  {
+    "id": "0be79c41bea71b3d",
+    "title": "The need for at least a third mobile OS option",
+    "url": "https://blog.ovalerio.net/archives/3359",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "brazukadev",
+    "publishedAt": "2026-12-05T19:30:07.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.563Z",
+    "summary": "Hacker News discussion with 285 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 917,
+    "enriched": false
+  },
+  {
+    "id": "063580fd709b7ba4",
+    "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+    "url": "https://dreamstation.systems/personal/dkimdebian.html",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "robinpie",
+    "publishedAt": "2026-12-05T19:12:56.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.563Z",
+    "summary": "Hacker News discussion with 37 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 300,
+    "enriched": false
+  },
+  {
+    "id": "9ed20d42d186332f",
+    "title": "Quoting Joint statement from OpenAI and Anthropic",
+    "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+    "source": "rss",
+    "sourceName": "Simon Willison",
+    "publishedAt": "2026-12-05T18:13:53.000Z",
+    "fetchedAt": "2026-12-06T14:26:00.755Z",
+    "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠ . &mdash; Joint statement from OpenAI and Anthropic , on recent advances in cryptography Tags: anthropic , ai-security-research , openai , cryptography , ai",
+    "technologies": [
+      {
+        "name": "Anthropic Claude",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      },
+      {
+        "name": "OpenAI API",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "ai",
+      "python"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "f141579e806bed10",
+    "title": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N * C Law, and Keeping Agent Guardrails Fresh After Compaction",
+    "url": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4",
+    "source": "devto",
+    "sourceName": "DEV Community",
+    "author": "Randal L. Schwartz",
+    "publishedAt": "2026-12-05T18:13:52.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.042Z",
+    "summary": "Answering the toughest engineering questions from Part 5: why prose rules still lose 9.87% of the time, the D < N * C crossover law for deterministic locks, garbage-collecting stale scars with Turn-2 probes, and surviving context compaction and anchoring.",
+    "technologies": [],
+    "tags": [
+      "ai",
+      "programming",
+      "architecture",
+      "softwareengineering",
+      "devto"
+    ],
+    "engagement": 65,
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx8b026cqr5do5st1iypo.jpg",
+    "enriched": false
+  },
+  {
+    "id": "550b52825481fc31",
+    "title": "Yes, P-256 is probably cooked",
+    "url": "https://int08h.com/post/how-cooked-are-your-keys",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "int08h",
+    "publishedAt": "2026-12-05T17:37:21.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.563Z",
+    "summary": "Hacker News discussion with 198 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 762,
+    "enriched": false
+  },
+  {
+    "id": "a7092ca33e6ba068",
+    "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
+    "url": "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra",
+    "source": "rss",
+    "sourceName": "The New Stack",
+    "author": "Jessica Wachtel",
+    "publishedAt": "2026-12-05T17:30:00.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.542Z",
+    "summary": "AWS Ergo, which debuted on Tuesday at the annual AWS re:Invent conference, is an AI model built for coding work. The post Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower appeared first on The New Stack.",
+    "technologies": [
+      {
+        "name": "AWS",
+        "quadrant": "Platforms",
+        "ring": "Adopt"
+      }
+    ],
+    "tags": [
+      "cloud-native",
+      "ai engineering",
+      "ai models",
+      "large language models",
+      "software testing",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false,
+    "outcome": "2 Astra: Nearly identical performance at 2x the cost and 280% slower appeared first on The New Stack."
+  },
+  {
+    "id": "cf520d8e4c137954",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://anthropic.com/news/joint-statement-cryptography",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "aghuang",
+    "publishedAt": "2026-12-05T17:22:31.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.563Z",
+    "summary": "https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...",
+    "technologies": [
+      {
+        "name": "OpenAI API",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      },
+      {
+        "name": "Anthropic Claude",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 2713,
+    "enriched": false
+  },
+  {
+    "id": "440604f31682fa1c",
+    "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+    "url": "https://lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+    "source": "reading",
+    "sourceName": "Lennysnewsletter.com",
+    "author": "Kiyani",
+    "publishedAt": "2026-12-05T17:02:08.000Z",
+    "fetchedAt": "2026-12-06T14:26:38.393Z",
+    "summary": "Community Wisdom 308",
+    "technologies": [],
+    "tags": [
+      "reading-list"
+    ],
+    "engagement": 0,
+    "image": "https://substackcdn.com/image/fetch/$s_!KxHU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1ca8352-9571-4b81-b041-52374176f4fc_2912x1456.png",
+    "enriched": false
+  },
+  {
+    "id": "c1bdfac4794a194a",
+    "title": "We have high output but low confidence: 11 leaders on the AI agent trust problem",
+    "url": "https://thenewstack.io/ai-agent-trust-gap",
+    "source": "rss",
+    "sourceName": "The New Stack",
+    "author": "TNS Staff",
+    "publishedAt": "2026-12-05T17:00:00.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.542Z",
+    "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post We have high output but low confidence: 11 leaders on the AI agent trust problem appeared first on The New Stack.",
+    "technologies": [],
+    "tags": [
+      "cloud-native",
+      "ai agents",
+      "ai infrastructure",
+      "security",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false,
+    "problem": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post We have high output but low confidence: 11 leaders on the AI agent trust problem appeared first on The New Stack."
+  },
+  {
+    "id": "baca12967446e75b",
+    "title": "EP235: Classic RAG, GraphRAG & Agentic RAG",
+    "url": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
+    "source": "rss",
+    "sourceName": "ByteByteGo",
+    "author": "ByteByteGo",
+    "publishedAt": "2026-12-05T16:30:58.000Z",
+    "fetchedAt": "2026-12-06T14:26:02.005Z",
+    "summary": "Over to you: Do you think GraphRAG or Agentic RAG is worth the additional complexity?",
+    "technologies": [
+      {
+        "name": "RAG",
+        "quadrant": "Techniques",
+        "ring": "Trial"
+      },
+      {
+        "name": "AI agents",
+        "quadrant": "Techniques",
+        "ring": "Assess"
+      }
+    ],
+    "tags": [
+      "architecture"
+    ],
+    "engagement": 0,
+    "image": "https://substackcdn.com/image/fetch/$s_!zwWQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8790e606-3b83-43d9-85e6-b3fb3d056fcc_1695x2048.png",
+    "enriched": false
+  },
+  {
+    "id": "0c4adccf6b9cf81f",
+    "title": "Why are we still fighting agents over code review?",
+    "url": "https://thenewstack.io/review-decisions-not-diffs",
+    "source": "rss",
+    "sourceName": "The New Stack",
+    "author": "Ankit Jain",
+    "publishedAt": "2026-12-05T16:30:00.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.542Z",
+    "summary": "Engineers are fighting a turf war with agents, and most of us are defending the wrong territory. The part of The post Why are we still fighting agents over code review? appeared first on The New Stack.",
+    "technologies": [],
+    "tags": [
+      "cloud-native",
+      "ai engineering",
+      "software development",
+      "tech culture",
+      "sponsor-aviator",
+      "sponsored-post-contributed",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "5e0b8e7384530abd",
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "url": "https://mistral.ai/products/vibe",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "doener",
+    "publishedAt": "2026-12-05T15:38:36.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.563Z",
+    "summary": "Hacker News discussion with 152 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 751,
+    "enriched": false
+  },
+  {
+    "id": "1abd45f1f0b1b693",
+    "title": "Anthropic packaged the software factory. Verification is the piece you need to build.",
+    "url": "https://thenewstack.io/claude-ship-verification-bottleneck",
+    "source": "rss",
+    "sourceName": "The New Stack",
+    "author": "Arjun Iyer",
+    "publishedAt": "2026-12-05T15:30:00.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.542Z",
+    "summary": "Anthropic has introduced Claude Ship, a set of agents that take a pull request (PR) from opened to approved. Code The post Anthropic packaged the software factory. Verification is the piece you need to build. appeared first on The New Stack.",
+    "technologies": [
+      {
+        "name": "Anthropic Claude",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "cloud-native",
+      "ai agents",
+      "microservices",
+      "software testing",
+      "sponsor-signadot",
+      "sponsored-post-contributed",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false,
+    "approach": "Anthropic has introduced Claude Ship, a set of agents that take a pull request (PR) from opened to approved."
+  },
+  {
+    "id": "f1f706114b5a53ac",
+    "title": "Your coffee breaks could be driving up your Claude API bill — Anthropic explains why",
+    "url": "https://thenewstack.io/claude-prompt-cache-costs",
+    "source": "rss",
+    "sourceName": "The New Stack",
+    "author": "Amanda Caswell",
+    "publishedAt": "2026-12-05T15:30:00.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.542Z",
+    "summary": "During a Claude Opus 5.5 coding session carrying 210,000 tokens of context, an eight-minute coffee break can turn a $0.04 The post Your coffee breaks could be driving up your Claude API bill — Anthropic explains why appeared first on The New Stack.",
+    "technologies": [
+      {
+        "name": "Anthropic Claude",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "cloud-native",
+      "ai agents",
+      "developer tools",
+      "finops",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "ac451e83741bfa7b",
+    "title": "Keep Concurrent AI Requests Separate in NestJS with AsyncLocalStorage",
+    "url": "https://dev.to/gde/keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage-39lj",
+    "source": "devto",
+    "sourceName": "DEV Community",
+    "author": "Raju Dandigam",
+    "publishedAt": "2026-12-05T14:54:00.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.042Z",
+    "summary": "Two users start agent work at the same time. One closes the connection. The other request continues....",
+    "technologies": [],
+    "tags": [
+      "nestjs",
+      "node",
+      "ai",
+      "backend",
+      "devto"
+    ],
+    "engagement": 26,
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzav2ukm73nysaoygqz2t.jpg",
+    "enriched": false
+  },
+  {
+    "id": "a383c755445daf48",
+    "title": "Fragments: December 5",
+    "url": "https://martinfowler.com/fragments/2026-12-05.html",
+    "source": "rss",
+    "sourceName": "Martin Fowler",
+    "author": "Martin Fowler",
+    "publishedAt": "2026-12-05T14:40:00.000Z",
+    "fetchedAt": "2026-12-06T14:25:58.918Z",
+    "summary": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from Henry Farrell Huang’s reinstatement marks the merging of the Trump administration’s lawlessness with Silicon Valley’s detestation for accountability, in a moment where there is massive popular resentment of how politicians and tech executives are putting themselves above the law. Silicon Valley may soon deeply regret its Pyrrhic victory. The disdain that American entrepreneurs have for rules and norms is hardly new, just consider the story of Cornelius Vanderbilt. But such kingly behavior from this administration and the techbros has provoked a backlash, and the techbro oligarchy are especially vulnerable given they are currently hawking a product that is both powerful and deeply unpopular. Such a backlash will grow greater should further revelations appear about Nvidia feeding chips to places that shouldn’t be munching on them, which is the true scandal here.…",
+    "technologies": [],
+    "tags": [
+      "architecture",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
     "id": "b92762e4602f8c38",
     "title": "VoltAgent/awesome-design-md",
     "url": "https://github.com/VoltAgent/awesome-design-md",
@@ -29,7 +887,7 @@
     "source": "github",
     "sourceName": "GitHub Trending",
     "publishedAt": "2026-12-05T14:22:39.659Z",
-    "fetchedAt": "2026-12-05T14:22:39.659Z",
+    "fetchedAt": "2026-12-06T14:26:00.205Z",
     "summary": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
     "technologies": [],
     "tags": [
@@ -37,7 +895,7 @@
       "github-trending",
       "open-source"
     ],
-    "engagement": 156,
+    "engagement": 357,
     "enriched": false
   },
   {
@@ -85,7 +943,7 @@
       "github-trending",
       "open-source"
     ],
-    "engagement": 513,
+    "engagement": 702,
     "enriched": false
   },
   {
@@ -95,7 +953,7 @@
     "source": "github",
     "sourceName": "GitHub Trending",
     "publishedAt": "2026-12-05T14:22:39.658Z",
-    "fetchedAt": "2026-12-05T14:22:39.658Z",
+    "fetchedAt": "2026-12-06T14:26:00.205Z",
     "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
     "technologies": [],
     "tags": [
@@ -103,7 +961,7 @@
       "github-trending",
       "open-source"
     ],
-    "engagement": 787,
+    "engagement": 1171,
     "enriched": false
   },
   {
@@ -113,7 +971,7 @@
     "source": "github",
     "sourceName": "GitHub Trending",
     "publishedAt": "2026-12-05T14:22:39.658Z",
-    "fetchedAt": "2026-12-05T14:22:39.658Z",
+    "fetchedAt": "2026-12-06T14:26:00.205Z",
     "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
     "technologies": [],
     "tags": [
@@ -121,7 +979,7 @@
       "github-trending",
       "open-source"
     ],
-    "engagement": 175,
+    "engagement": 476,
     "enriched": false
   },
   {
@@ -131,7 +989,7 @@
     "source": "github",
     "sourceName": "GitHub Trending",
     "publishedAt": "2026-12-05T14:22:39.658Z",
-    "fetchedAt": "2026-12-05T14:22:39.659Z",
+    "fetchedAt": "2026-12-06T14:26:00.205Z",
     "summary": "The Open Standard for Generative UI",
     "technologies": [],
     "tags": [
@@ -139,7 +997,7 @@
       "github-trending",
       "open-source"
     ],
-    "engagement": 969,
+    "engagement": 1055,
     "enriched": false
   },
   {
@@ -158,6 +1016,28 @@
       "open-source"
     ],
     "engagement": 309,
+    "enriched": false
+  },
+  {
+    "id": "95ebc59e382c568b",
+    "title": "Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every Monument",
+    "url": "https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c",
+    "source": "devto",
+    "sourceName": "DEV Community",
+    "author": "amananandrai",
+    "publishedAt": "2026-12-05T14:03:19.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
+    "summary": "Part 4 was about breadth: the project went from 101 monuments to 201, and the map reached every...",
+    "technologies": [],
+    "tags": [
+      "javascript",
+      "threejs",
+      "webdev",
+      "showdev",
+      "devto"
+    ],
+    "engagement": 15,
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhm3nudvvvx4faypjrdog.jpg",
     "enriched": false
   },
   {
@@ -225,13 +1105,13 @@
     "sourceName": "Hacker News",
     "author": "throw0101d",
     "publishedAt": "2026-12-05T12:51:07.000Z",
-    "fetchedAt": "2026-12-05T14:22:39.147Z",
-    "summary": "Hacker News discussion with 1 comments.",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "https:&#x2F;&#x2F;www.undeadly.org&#x2F;cgi?action=article;sid=202612051219... https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261205154533&#x2F;https:&#x2F;&#x2F;www.undea...",
     "technologies": [],
     "tags": [
       "hackernews"
     ],
-    "engagement": 9,
+    "engagement": 1250,
     "enriched": false
   },
   {
@@ -303,7 +1183,7 @@
       "javascript",
       "devto"
     ],
-    "engagement": 70,
+    "engagement": 166,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgjlcuoz7kfmdwob952c.png",
     "enriched": false,
     "approach": "So, a few days ago, I was thinking about building something using AI."
@@ -373,19 +1253,19 @@
   },
   {
     "id": "3b87dde72459fdcf",
-    "title": "Attention Costs $100k",
+    "title": "Your Attention Costs $100k",
     "url": "https://tornikeo.com/your-attention-costs-100k",
     "source": "hackernews",
     "sourceName": "Hacker News",
     "author": "tornikeo",
     "publishedAt": "2026-12-05T10:41:53.000Z",
-    "fetchedAt": "2026-12-05T14:22:39.148Z",
-    "summary": "Hacker News discussion with 202 comments.",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 483 comments.",
     "technologies": [],
     "tags": [
       "hackernews"
     ],
-    "engagement": 836,
+    "engagement": 2156,
     "enriched": false
   },
   {
@@ -396,7 +1276,7 @@
     "sourceName": "DEV Community",
     "author": "Harun - solo dev",
     "publishedAt": "2026-12-05T09:04:17.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.604Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
     "summary": "I just spent the last 5 hours building a programming language. I didn't use a laptop. I didn't use...",
     "technologies": [],
     "tags": [
@@ -406,7 +1286,7 @@
       "assembly",
       "devto"
     ],
-    "engagement": 43,
+    "engagement": 58,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo5nxtryde0xzrnbhvhjj.jpg",
     "enriched": false
   },
@@ -451,13 +1331,13 @@
     "sourceName": "Hacker News",
     "author": "DeepLogin",
     "publishedAt": "2026-12-05T08:00:58.000Z",
-    "fetchedAt": "2026-12-05T14:22:39.147Z",
-    "summary": "Hacker News discussion with 140 comments.",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 395 comments.",
     "technologies": [],
     "tags": [
       "hackernews"
     ],
-    "engagement": 516,
+    "engagement": 1477,
     "enriched": false
   },
   {
@@ -468,13 +1348,13 @@
     "sourceName": "Hacker News",
     "author": "DeepLogin",
     "publishedAt": "2026-12-05T06:44:19.000Z",
-    "fetchedAt": "2026-12-05T14:22:39.148Z",
-    "summary": "Hacker News discussion with 184 comments.",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 456 comments.",
     "technologies": [],
     "tags": [
       "hackernews"
     ],
-    "engagement": 794,
+    "engagement": 1759,
     "enriched": false
   },
   {
@@ -554,13 +1434,13 @@
     "sourceName": "Hacker News",
     "author": "jhack",
     "publishedAt": "2026-12-05T05:29:40.000Z",
-    "fetchedAt": "2026-12-05T14:22:39.147Z",
-    "summary": "Hacker News discussion with 74 comments.",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 196 comments.",
     "technologies": [],
     "tags": [
       "hackernews"
     ],
-    "engagement": 298,
+    "engagement": 803,
     "enriched": false
   },
   {
@@ -674,7 +1554,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 1395,
+    "engagement": 1647,
     "enriched": false
   },
   {
@@ -833,13 +1713,13 @@
     "sourceName": "Hacker News",
     "author": "arto",
     "publishedAt": "2026-12-04T21:25:29.000Z",
-    "fetchedAt": "2026-12-05T14:22:39.148Z",
-    "summary": "Hacker News discussion with 209 comments.",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 231 comments.",
     "technologies": [],
     "tags": [
       "hackernews"
     ],
-    "engagement": 895,
+    "engagement": 973,
     "enriched": false
   },
   {
@@ -915,6 +1795,23 @@
     "enriched": false
   },
   {
+    "id": "b47b5eeabf7452db",
+    "title": "The Busy Beaver Frontier (2020) [pdf]",
+    "url": "https://scottaaronson.com/papers/bb.pdf",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "srcreigh",
+    "publishedAt": "2026-12-04T19:27:47.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 3 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 27,
+    "enriched": false
+  },
+  {
     "id": "be24eddd34474e61",
     "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
     "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e",
@@ -931,7 +1828,7 @@
       "hackathon",
       "devto"
     ],
-    "engagement": 78,
+    "engagement": 87,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0yu7irwoz3q4c5pla6rj.png",
     "enriched": false,
     "problem": "November's MLH x DEV Writing Challenge is a wrap!"
@@ -1060,7 +1957,7 @@
       "resources",
       "devto"
     ],
-    "engagement": 109,
+    "engagement": 120,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fig0ns6t43ffcdo67swr7.jpeg",
     "enriched": false
   },
@@ -1111,7 +2008,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 831,
+    "engagement": 886,
     "enriched": false
   },
   {
@@ -1158,7 +2055,7 @@
       "aws",
       "devto"
     ],
-    "engagement": 44,
+    "engagement": 46,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkim1i3qsu838ntphfo3k.jpg",
     "enriched": false
   },
@@ -1170,7 +2067,7 @@
     "sourceName": "DEV Community",
     "author": "xbill",
     "publishedAt": "2026-12-04T17:57:43.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.603Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
     "summary": "A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code in eight in a 127k-token document. The 4 GB card takes 27 minutes to read it.",
     "technologies": [],
     "tags": [
@@ -1180,7 +2077,7 @@
       "ai",
       "devto"
     ],
-    "engagement": 23,
+    "engagement": 33,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fgemma4-dev%2Fmain%2Fdocs%2Fgemma4-e2b-long-context-1650ti%2Fdevto-cover.404916a0.jpg",
     "enriched": false
   },
@@ -1235,7 +2132,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 1320,
+    "engagement": 1538,
     "enriched": false
   },
   {
@@ -1477,7 +2374,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 2215,
+    "engagement": 2336,
     "enriched": false
   },
   {
@@ -1499,6 +2396,23 @@
     "enriched": false
   },
   {
+    "id": "e5a5555f2353628c",
+    "title": "They should be dead: how snow insects survive freezing temps",
+    "url": "https://quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "titusblair",
+    "publishedAt": "2026-12-04T15:57:15.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 4 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 47,
+    "enriched": false
+  },
+  {
     "id": "5beb8af95e0cf64f",
     "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
     "url": "https://cleanyour.tv/",
@@ -1506,13 +2420,13 @@
     "sourceName": "Hacker News",
     "author": "kls0e",
     "publishedAt": "2026-12-04T15:44:29.000Z",
-    "fetchedAt": "2026-12-05T14:22:39.148Z",
-    "summary": "Hacker News discussion with 189 comments.",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 204 comments.",
     "technologies": [],
     "tags": [
       "hackernews"
     ],
-    "engagement": 941,
+    "engagement": 1011,
     "enriched": false
   },
   {
@@ -1552,7 +2466,7 @@
     "sourceName": "DEV Community",
     "author": "Daniel Nwaneri",
     "publishedAt": "2026-12-04T15:17:26.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.604Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
     "summary": "Right now, I am on an 11th Gen Intel i5 Dell laptop with Intel Iris Xe graphics and 16GB of RAM. I...",
     "technologies": [],
     "tags": [
@@ -1562,7 +2476,7 @@
       "productivity",
       "devto"
     ],
-    "engagement": 44,
+    "engagement": 56,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsfk5id03cshvu148w458.jpg",
     "enriched": false
   },
@@ -1590,7 +2504,7 @@
       "showdev",
       "devto"
     ],
-    "engagement": 103,
+    "engagement": 154,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Flocalwrite-mcp.pages.dev%2Fscreenshots%2F00-cover.jpg",
     "enriched": false
   },
@@ -1618,6 +2532,45 @@
     "engagement": 0,
     "enriched": false,
     "problem": "The Problem With Letting the Model Decide If you've tried to automate code generation with an LLM agent, you've probably hit this failure mode: the agent correctly handles all 10 steps of a task on Monday, then silently skips 3 of them on Tuesday for a nearly identical task."
+  },
+  {
+    "id": "a4388f9e493947c1",
+    "title": "Owls in Towels",
+    "url": "https://owlsintowels.org/",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "jjgreen",
+    "publishedAt": "2026-12-04T14:55:21.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 53 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 664,
+    "enriched": false
+  },
+  {
+    "id": "8b1b31d562955012",
+    "title": "The Café Replaced Its Espresso Machine. Then Nobody Could Find Their Coffee",
+    "url": "https://shubhra.dev/blog/hyrums-law-api-backward-compatibility",
+    "source": "devto",
+    "sourceName": "DEV Community",
+    "author": "Shubhra Pokhariya",
+    "publishedAt": "2026-12-04T14:52:50.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
+    "summary": "The espresso machine at the café was called Gerald. It was a bean-to-cup model: you pressed a button,...",
+    "technologies": [],
+    "tags": [
+      "discuss",
+      "api",
+      "testing",
+      "webdev",
+      "devto"
+    ],
+    "engagement": 89,
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fniwufvr84g2r576tqwrm.jpg",
+    "enriched": false
   },
   {
     "id": "953fa087ff8cf05e",
@@ -1688,7 +2641,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 1457,
+    "engagement": 1513,
     "enriched": false
   },
   {
@@ -1720,7 +2673,9 @@
       "uber",
       "refactoring",
       "software engineering",
-      "reading-list"
+      "reading-list",
+      "piranha cloud",
+      "continuous integration"
     ],
     "engagement": 0,
     "enriched": false
@@ -1733,7 +2688,7 @@
     "sourceName": "DEV Community",
     "author": "Lauren Lee👩🏼‍💻",
     "publishedAt": "2026-12-04T14:10:23.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.602Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
     "summary": "Hi friends! 👋 Raise your hand if an AI agent has ever done something to your data that made your...",
     "technologies": [],
     "tags": [
@@ -1743,7 +2698,7 @@
       "database",
       "devto"
     ],
-    "engagement": 30,
+    "engagement": 41,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fecair0196esnodbrecvy.png",
     "enriched": false
   },
@@ -1802,14 +2757,14 @@
     "sourceName": "DEV Community",
     "author": "Jess Lee",
     "publishedAt": "2026-12-04T14:00:00.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.602Z",
+    "fetchedAt": "2026-12-06T14:25:59.040Z",
     "summary": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
     "technologies": [],
     "tags": [
       "weeklyretro",
       "devto"
     ],
-    "engagement": 193,
+    "engagement": 243,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqot63aoygyj5zmyi9y36.jpg",
     "enriched": false
   },
@@ -1876,7 +2831,24 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 1283,
+    "engagement": 1317,
+    "enriched": false
+  },
+  {
+    "id": "0a151bd7b887e233",
+    "title": "Why aren't we working less?",
+    "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "tdermendjiev",
+    "publishedAt": "2026-12-04T13:21:58.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 515 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 1395,
     "enriched": false
   },
   {
@@ -1912,7 +2884,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 1253,
+    "engagement": 1309,
     "enriched": false
   },
   {
@@ -1964,7 +2936,8 @@
       "continuous delivery",
       "software testing",
       "continuous integration",
-      "reading-list"
+      "reading-list",
+      "ai development"
     ],
     "engagement": 0,
     "enriched": false,
@@ -2000,7 +2973,7 @@
     "sourceName": "DEV Community",
     "author": "EffessDev",
     "publishedAt": "2026-12-04T11:36:26.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.603Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
     "summary": "Here's a simplified look at what happens behind the scenes when an AI agent works: You type a...",
     "technologies": [],
     "tags": [
@@ -2010,7 +2983,7 @@
       "agents",
       "devto"
     ],
-    "engagement": 281,
+    "engagement": 340,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd0o53jeeqee788anhqy9.png",
     "enriched": false
   },
@@ -2094,7 +3067,7 @@
     "sourceName": "DEV Community",
     "author": "Sᴛᴀʀ⭐",
     "publishedAt": "2026-12-04T10:15:21.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.603Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
     "summary": "Welcome to Episode📺 Hello everyone! ❤️ This week, I thought of bringing a few of those...",
     "technologies": [],
     "tags": [
@@ -2103,7 +3076,7 @@
       "devto",
       "watercooler"
     ],
-    "engagement": 127,
+    "engagement": 133,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft9guym9tfyg8r0xvtssr.png",
     "enriched": false
   },
@@ -2115,7 +3088,7 @@
     "sourceName": "DEV Community",
     "author": "csm",
     "publishedAt": "2026-12-04T10:09:37.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.605Z",
+    "fetchedAt": "2026-12-06T14:25:59.042Z",
     "summary": "cps (C Project Scaffold) A VS Code extension for scaffolding C projects, generating...",
     "technologies": [],
     "tags": [
@@ -2125,8 +3098,25 @@
       "showdev",
       "devto"
     ],
-    "engagement": 56,
+    "engagement": 57,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq1f0rjyho8o0efbqb0yg.png",
+    "enriched": false
+  },
+  {
+    "id": "6d1c89afe915df26",
+    "title": "An OS with no threads: The Actor Model",
+    "url": "https://timdbg.com/posts/dbgos-actor-model",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "ingve",
+    "publishedAt": "2026-12-04T09:34:13.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 156 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 669,
     "enriched": false
   },
   {
@@ -2137,13 +3127,13 @@
     "sourceName": "Hacker News",
     "author": "hannob",
     "publishedAt": "2026-12-04T09:15:31.000Z",
-    "fetchedAt": "2026-12-05T14:22:39.148Z",
-    "summary": "Hacker News discussion with 76 comments.",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 82 comments.",
     "technologies": [],
     "tags": [
       "hackernews"
     ],
-    "engagement": 513,
+    "engagement": 530,
     "enriched": false
   },
   {
@@ -2194,7 +3184,9 @@
       "qcon london 2026",
       "adoption",
       "leadership",
-      "reading-list"
+      "reading-list",
+      "transcripts",
+      "staff plus"
     ],
     "engagement": 0,
     "enriched": false,
@@ -2249,7 +3241,7 @@
     "sourceName": "DEV Community",
     "author": "Domenico Tenace",
     "publishedAt": "2026-12-04T08:00:00.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.604Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
     "summary": "Overview This isn't a tutorial. There's no code to copy and nothing to install. What...",
     "technologies": [],
     "tags": [
@@ -2259,7 +3251,7 @@
       "discuss",
       "devto"
     ],
-    "engagement": 32,
+    "engagement": 34,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5h3if0trgaic14k5hcki.jpg",
     "enriched": false
   },
@@ -2277,7 +3269,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 1019,
+    "engagement": 1038,
     "enriched": false
   },
   {
@@ -2294,7 +3286,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 1453,
+    "engagement": 1666,
     "enriched": false
   },
   {
@@ -2311,7 +3303,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 1076,
+    "engagement": 1093,
     "enriched": false
   },
   {
@@ -2351,7 +3343,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 1042,
+    "engagement": 1065,
     "enriched": false
   },
   {
@@ -2368,7 +3360,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 1480,
+    "engagement": 1516,
     "enriched": false
   },
   {
@@ -2386,6 +3378,29 @@
       "hackernews"
     ],
     "engagement": 46,
+    "enriched": false
+  },
+  {
+    "id": "a080ae5ee1c8911e",
+    "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+    "url": "https://youtube.com/watch?v=-1AajkwngqM",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "froh",
+    "publishedAt": "2026-12-04T01:36:36.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 39 comments.",
+    "technologies": [
+      {
+        "name": "Anthropic Claude",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 221,
     "enriched": false
   },
   {
@@ -2419,7 +3434,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 1795,
+    "engagement": 1847,
     "enriched": false
   },
   {
@@ -2625,7 +3640,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 881,
+    "engagement": 894,
     "enriched": false
   },
   {
@@ -2653,13 +3668,13 @@
     "sourceName": "Hacker News",
     "author": "bobbitybobob",
     "publishedAt": "2026-12-03T20:30:54.000Z",
-    "fetchedAt": "2026-12-05T14:22:39.148Z",
-    "summary": "Hacker News discussion with 105 comments.",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 106 comments.",
     "technologies": [],
     "tags": [
       "hackernews"
     ],
-    "engagement": 614,
+    "engagement": 618,
     "enriched": false
   },
   {
@@ -2770,13 +3785,13 @@
     "sourceName": "Hacker News",
     "author": "lostmsu",
     "publishedAt": "2026-12-03T19:24:34.000Z",
-    "fetchedAt": "2026-12-05T14:22:39.148Z",
-    "summary": "Hacker News discussion with 240 comments.",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 244 comments.",
     "technologies": [],
     "tags": [
       "hackernews"
     ],
-    "engagement": 969,
+    "engagement": 982,
     "enriched": false
   },
   {
@@ -2890,13 +3905,13 @@
     "sourceName": "Hacker News",
     "author": "tatersolid",
     "publishedAt": "2026-12-03T18:29:02.000Z",
-    "fetchedAt": "2026-12-05T14:22:39.148Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
     "summary": "Hacker News discussion with 99 comments.",
     "technologies": [],
     "tags": [
       "hackernews"
     ],
-    "engagement": 707,
+    "engagement": 712,
     "enriched": false
   },
   {
@@ -2955,7 +3970,7 @@
     "sourceName": "DEV Community",
     "author": "Anna Villarreal",
     "publishedAt": "2026-12-03T17:45:24.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.604Z",
+    "fetchedAt": "2026-12-06T14:25:59.042Z",
     "summary": "I had previously written a post about an attempt to create Catbot's fur by hand, and I was making...",
     "technologies": [],
     "tags": [
@@ -2965,7 +3980,7 @@
       "webdev",
       "devto"
     ],
-    "engagement": 41,
+    "engagement": 51,
     "enriched": false
   },
   {
@@ -3004,7 +4019,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 1514,
+    "engagement": 1521,
     "enriched": false
   },
   {
@@ -3060,7 +4075,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 1837,
+    "engagement": 1860,
     "enriched": false
   },
   {
@@ -3253,7 +4268,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 808,
+    "engagement": 813,
     "enriched": false
   },
   {
@@ -3282,7 +4297,7 @@
     "sourceName": "DEV Community",
     "author": "𝗝𝗼𝗵𝗻",
     "publishedAt": "2026-12-03T16:30:00.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.603Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
     "summary": "I audited 50 articles I bookmarked over 90 days and found I only used one. Here is why saving links feels like learning and the 4-step filter I use instead.",
     "technologies": [],
     "tags": [
@@ -3292,7 +4307,7 @@
       "necoz",
       "devto"
     ],
-    "engagement": 78,
+    "engagement": 83,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwmc1qsnbbidxu8rfxon5.jpg",
     "enriched": false
   },
@@ -3310,7 +4325,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 2062,
+    "engagement": 2073,
     "enriched": false
   },
   {
@@ -3363,13 +4378,13 @@
     "sourceName": "Hacker News",
     "author": "cmrdporcupine",
     "publishedAt": "2026-12-03T15:52:34.000Z",
-    "fetchedAt": "2026-12-05T14:22:39.148Z",
-    "summary": "Hacker News discussion with 203 comments.",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 204 comments.",
     "technologies": [],
     "tags": [
       "hackernews"
     ],
-    "engagement": 970,
+    "engagement": 975,
     "enriched": false
   },
   {
@@ -3440,7 +4455,7 @@
       "agents",
       "devto"
     ],
-    "engagement": 54,
+    "engagement": 56,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.patrickjohnkelly.com%2Fimages%2Fhow-i-turned-gemini-neon-into-a-full-video-production-pipeline%2Fbanner-how-i-turned-gemini-neon-into-a-full-video-production-pipeline.png",
     "enriched": false
   },
@@ -3477,7 +4492,7 @@
     "sourceName": "DEV Community",
     "author": "Raju Dandigam",
     "publishedAt": "2026-12-03T14:53:00.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.604Z",
+    "fetchedAt": "2026-12-06T14:25:59.042Z",
     "summary": "A description such as “Prepare event” leaves several interpretations open. Does the tool read the...",
     "technologies": [],
     "tags": [
@@ -3487,7 +4502,7 @@
       "typescript",
       "devto"
     ],
-    "engagement": 88,
+    "engagement": 101,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi1cbwsvtdnmgkx6mts7m.jpg",
     "enriched": false
   },
@@ -3499,13 +4514,13 @@
     "sourceName": "Hacker News",
     "author": "randycupertino",
     "publishedAt": "2026-12-03T14:43:06.000Z",
-    "fetchedAt": "2026-12-05T14:22:39.148Z",
-    "summary": "Hacker News discussion with 195 comments.",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 196 comments.",
     "technologies": [],
     "tags": [
       "hackernews"
     ],
-    "engagement": 934,
+    "engagement": 938,
     "enriched": false
   },
   {
@@ -3854,6 +4869,29 @@
     "enriched": false
   },
   {
+    "id": "d5ff24fe07f379ed",
+    "title": "Handling dates and times in SQL queries with PostgreSQL",
+    "url": "https://mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "metfan",
+    "publishedAt": "2026-12-03T10:59:21.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 11 comments.",
+    "technologies": [
+      {
+        "name": "PostgreSQL",
+        "quadrant": "Platforms",
+        "ring": "Adopt"
+      }
+    ],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 39,
+    "enriched": false
+  },
+  {
     "id": "913225f2ed6b48fe",
     "title": "Forecasting AI in Software Development: What the Results Show",
     "url": "https://blog.jetbrains.com/research/2026/12/forecasting-ai-swe",
@@ -3976,7 +5014,7 @@
     "sourceName": "DEV Community",
     "author": "xulingfeng",
     "publishedAt": "2026-12-03T09:14:18.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.603Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
     "summary": "A quiet afternoon, a delayed release, and a few questions left for another cup. The...",
     "technologies": [],
     "tags": [
@@ -3986,7 +5024,7 @@
       "testing",
       "devto"
     ],
-    "engagement": 206,
+    "engagement": 211,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F67hojw6e85jri5lh8m96.png",
     "enriched": false
   },
@@ -4156,7 +5194,7 @@
     "sourceName": "DEV Community",
     "author": "Anna Villarreal",
     "publishedAt": "2026-12-03T01:28:37.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.603Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
     "summary": "Here we go again. I need to get applying to jobs, but I am so busy, and paired with the poor job...",
     "technologies": [],
     "tags": [
@@ -4166,7 +5204,7 @@
       "claude",
       "devto"
     ],
-    "engagement": 59,
+    "engagement": 79,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fytf9ej4cvt783iry69so.png",
     "enriched": false
   },
@@ -4194,7 +5232,7 @@
       "beginners",
       "devto"
     ],
-    "engagement": 54,
+    "engagement": 57,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F20uztefe7u9j21tqymtm.jpg",
     "enriched": false
   },
@@ -5061,7 +6099,7 @@
     "sourceName": "DEV Community",
     "author": "nyaomaru",
     "publishedAt": "2026-12-02T17:50:13.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.602Z",
+    "fetchedAt": "2026-12-06T14:25:59.040Z",
     "summary": "Hoi hoi!👋 YAAAAAY!!! 😸🎉🎉🎉 is-kit has reached 200 GitHub stars!! ⭐ ...",
     "technologies": [],
     "tags": [
@@ -5071,7 +6109,7 @@
       "frontend",
       "devto"
     ],
-    "engagement": 219,
+    "engagement": 249,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frmlmfin6r8yay1golocn.gif",
     "enriched": false
   },
@@ -5623,7 +6661,7 @@
     "sourceName": "DEV Community",
     "author": "xbill",
     "publishedAt": "2026-12-02T15:36:37.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.604Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
     "summary": "Gemma 4 12B, as served on an 8 GB RTX 3050, answered 485 of 500 tool-calling tasks. E4B needs thinking on to reach 435, at 2.19x the time; E2B misses most of them. For an agent on this card, serve the 12B with its drafter.",
     "technologies": [],
     "tags": [
@@ -5633,7 +6671,7 @@
       "ai",
       "devto"
     ],
-    "engagement": 55,
+    "engagement": 57,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fgemma4-dev%2Fmain%2Fdocs%2Fgemma4-agent-e2b-e4b-12b-3050%2Fdevto-cover.366a9111.jpg",
     "enriched": false
   },
@@ -5663,7 +6701,7 @@
     "sourceName": "DEV Community",
     "author": "Shubhra Pokhariya",
     "publishedAt": "2026-12-02T15:10:40.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.604Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
     "summary": "Maya orders a chocolate cake for her friend's birthday. The party starts at 6. She taps Pay, and the...",
     "technologies": [],
     "tags": [
@@ -5673,7 +6711,7 @@
       "backend",
       "devto"
     ],
-    "engagement": 87,
+    "engagement": 88,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzj31xi73zvconqmpain1.png",
     "enriched": false
   },
@@ -5958,6 +6996,23 @@
     ]
   },
   {
+    "id": "28a73123c09a922a",
+    "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+    "url": "https://academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "tsaki",
+    "publishedAt": "2026-12-02T13:18:58.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 6 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 97,
+    "enriched": false
+  },
+  {
     "id": "2ca3da6ec1562d23",
     "title": "My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.",
     "url": "https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd",
@@ -5981,7 +7036,7 @@
       "discuss",
       "devto"
     ],
-    "engagement": 126,
+    "engagement": 145,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2F38a21f0%2Fdocs%2Fgithub-cover.png",
     "enriched": false
   },
@@ -6268,6 +7323,23 @@
     "enriched": false
   },
   {
+    "id": "abe4ceb82b21fd45",
+    "title": "Two-Photon Mesoscope",
+    "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "tobr",
+    "publishedAt": "2026-12-02T10:05:16.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 9 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 91,
+    "enriched": false
+  },
+  {
     "id": "6f0494ca8edb4f09",
     "title": "Claude Code Sabotage: My engine ran 300x slower, every motion ballooned to 2,000 lines, and the logic completely broke",
     "url": "https://dev.to/samchon/claude-code-sabotage-my-engine-ran-300x-slower-every-motion-ballooned-to-2000-lines-and-the-44an",
@@ -6296,7 +7368,7 @@
       "claude",
       "devto"
     ],
-    "engagement": 34,
+    "engagement": 37,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fljyuqux4g7acxujkpjqu.png",
     "enriched": false
   },
@@ -6324,7 +7396,7 @@
       "security",
       "devto"
     ],
-    "engagement": 74,
+    "engagement": 75,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp5rvhdy90lp7gjz85swu.png",
     "enriched": false
   },
@@ -6638,6 +7710,23 @@
     ],
     "engagement": 69,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft69ja0jw41arlx05ld81.jpg",
+    "enriched": false
+  },
+  {
+    "id": "3d09b99122948d47",
+    "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+    "url": "https://sciencefocus.com/news/snakes-cartwheel-footage",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "ColinWright",
+    "publishedAt": "2026-12-01T22:32:34.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.563Z",
+    "summary": "Hacker News discussion with 50 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 347,
     "enriched": false
   },
   {
@@ -7008,6 +8097,23 @@
     "topics": [
       "architecture"
     ]
+  },
+  {
+    "id": "dfc8ccd4f08dac51",
+    "title": "Dexterity assessment of hospital workers: prospective comparative study",
+    "url": "https://bmj.com/content/387/bmj-2024-081814",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "ot",
+    "publishedAt": "2026-12-01T19:14:12.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 1 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 11,
+    "enriched": false
   },
   {
     "id": "dc3818f421faa072",
@@ -7565,6 +8671,23 @@
     "enriched": false
   },
   {
+    "id": "e94cb9239fb14a9e",
+    "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+    "url": "https://github.com/baidu/Unlimited-SVG",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "tingletech",
+    "publishedAt": "2026-12-01T16:59:41.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 11 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 126,
+    "enriched": false
+  },
+  {
     "id": "4442ae97569ec119",
     "title": "AI Can Win a Game, but It Doesn’t Know How to Play",
     "url": "https://oreilly.com/radar/ai-can-win-a-game-but-it-doesnt-know-how-to-play",
@@ -7756,7 +8879,7 @@
       "webdev",
       "devto"
     ],
-    "engagement": 166,
+    "engagement": 192,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxjq6skey45p80ak27kvq.jpg",
     "enriched": false,
     "outcome": "Why standard request-based rate limiting fails for LLM endpoints, how a 10-request test exposed the gap, and a 4-step defense to cap your AI costs."
@@ -7909,6 +9032,23 @@
     "engagement": 0,
     "enriched": false,
     "problem": "They fail because the same word means different things in different The post Context is the new schema: Why shared meaning is an engineering problem now."
+  },
+  {
+    "id": "3422e9b2d5795d74",
+    "title": "How Hot Are Mitochondria?",
+    "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "mleighton",
+    "publishedAt": "2026-12-01T15:58:51.000Z",
+    "fetchedAt": "2026-12-06T14:25:59.564Z",
+    "summary": "Hacker News discussion with 13 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 104,
+    "enriched": false
   },
   {
     "id": "d8c1c57edd927f6a",
@@ -8410,7 +9550,7 @@
     "sourceName": "DEV Community",
     "author": "Masahiro Morino",
     "publishedAt": "2026-12-01T11:30:48.000Z",
-    "fetchedAt": "2026-12-03T05:02:19.853Z",
+    "fetchedAt": "2026-12-06T14:25:59.042Z",
     "summary": "Bevy's standard materials and lighting are easy to experiment with. I tried adjusting the settings...",
     "technologies": [],
     "tags": [
@@ -8420,7 +9560,7 @@
       "gamedev",
       "devto"
     ],
-    "engagement": 15,
+    "engagement": 16,
     "enriched": false
   },
   {
@@ -9085,7 +10225,7 @@
     "sourceName": "DEV Community",
     "author": "Chris Jarvis",
     "publishedAt": "2026-11-30T20:29:53.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.602Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
     "summary": "Tomorrow is the first of December. It is time for the advent calendars. In recent years there been...",
     "technologies": [],
     "tags": [
@@ -9094,7 +10234,7 @@
       "programming",
       "devto"
     ],
-    "engagement": 104,
+    "engagement": 108,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqo7c6mdtjejf2o2kvaaf.jpg",
     "enriched": false
   },
@@ -9288,7 +10428,7 @@
     "sourceName": "DEV Community",
     "author": "Aliaksei Zelianouski",
     "publishedAt": "2026-11-30T18:12:02.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.602Z",
+    "fetchedAt": "2026-12-06T14:25:59.040Z",
     "summary": "Someone made six Google accounts to keep playing my AI game for free. Catching them took me deep into what your browser tells any website about you, without asking.",
     "technologies": [],
     "tags": [
@@ -9298,7 +10438,7 @@
       "privacy",
       "devto"
     ],
-    "engagement": 398,
+    "engagement": 430,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fazelianouski.dev%2Fimages%2Fmulti-accounts%2F01-header-werewolf-masks.jpg",
     "enriched": false
   },
@@ -9499,7 +10639,7 @@
     "sourceName": "DEV Community",
     "author": "Abdullah Naseer",
     "publishedAt": "2026-11-30T17:18:12.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.603Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
     "summary": "There is a specific kind of tired that only shows up when you open a project you used to love and...",
     "technologies": [],
     "tags": [
@@ -9508,7 +10648,7 @@
       "watercooler",
       "devto"
     ],
-    "engagement": 215,
+    "engagement": 228,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fypujpxdukgqt83of1ekg.png",
     "enriched": false
   },
@@ -9993,7 +11133,7 @@
     "sourceName": "DEV Community",
     "author": "Raju Dandigam",
     "publishedAt": "2026-11-30T15:11:00.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.604Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
     "summary": "An embedded MCP App can now encounter two tool surfaces: the tools it registers through the MCP Apps...",
     "technologies": [],
     "tags": [
@@ -10003,7 +11143,7 @@
       "webdev",
       "devto"
     ],
-    "engagement": 107,
+    "engagement": 109,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1psdhhp2u4oe4zcvv6tc.jpg",
     "enriched": false
   },
@@ -10113,7 +11253,7 @@
     "sourceName": "DEV Community",
     "author": "FrancisTRᴅᴇᴠ",
     "publishedAt": "2026-11-30T14:47:45.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.603Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
     "summary": "Hey everyone! I bring you my development journey on what I have discovered, accomplishments for this...",
     "technologies": [],
     "tags": [
@@ -10123,7 +11263,7 @@
       "programming",
       "devto"
     ],
-    "engagement": 177,
+    "engagement": 181,
     "enriched": false
   },
   {
@@ -10307,7 +11447,7 @@
     "sourceName": "DEV Community",
     "author": "Elia Secchi",
     "publishedAt": "2026-11-30T13:26:12.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.604Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
     "summary": "Treat each agent as its own suspendable machine, or run its brain as a web service driving remote sandboxes. A guide to the trade-offs around guardrails, idle time, and state.",
     "technologies": [],
     "tags": [
@@ -10317,7 +11457,7 @@
       "security",
       "devto"
     ],
-    "engagement": 47,
+    "engagement": 49,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Feliasecchig.github.io%2F_astro%2Fbrain-hands-hero.EGw_BVWQ_Z26m7Ty.webp",
     "enriched": false
   },
@@ -10731,7 +11871,7 @@
     "sourceName": "DEV Community",
     "author": "Sylwia Laskowska",
     "publishedAt": "2026-11-30T08:33:45.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.602Z",
+    "fetchedAt": "2026-12-06T14:25:59.040Z",
     "summary": "There's a lot of talk about how AI is changing the job market and how coding agents can now do things...",
     "technologies": [],
     "tags": [
@@ -10741,7 +11881,7 @@
       "beginners",
       "devto"
     ],
-    "engagement": 572,
+    "engagement": 576,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0fu02mwnst16qxxfa777.png",
     "enriched": false
   },
@@ -11335,7 +12475,7 @@
       "discuss",
       "devto"
     ],
-    "engagement": 43,
+    "engagement": 48,
     "enriched": false,
     "approach": "Sarvar Nadaf built a gate that rejects an AI agent's pull request when the agent cannot prove the..."
   },
@@ -11441,7 +12581,7 @@
     "sourceName": "DEV Community",
     "author": "Raju Dandigam",
     "publishedAt": "2026-11-29T15:10:00.000Z",
-    "fetchedAt": "2026-12-05T14:22:38.603Z",
+    "fetchedAt": "2026-12-06T14:25:59.041Z",
     "summary": "The agent finds the right tool. Chrome shows a registration. The application still returns...",
     "technologies": [],
     "tags": [
@@ -11451,7 +12591,7 @@
       "webdev",
       "devto"
     ],
-    "engagement": 68,
+    "engagement": 70,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgiq6h317f6bmtrh8bdww.jpg",
     "enriched": false
   },
@@ -65820,7 +66960,7 @@
       "github-trending",
       "open-source"
     ],
-    "engagement": 75,
+    "engagement": 307,
     "enriched": false,
     "approach": "I built an open-source LLM inference server optimized for Apple Silicon.",
     "topics": [

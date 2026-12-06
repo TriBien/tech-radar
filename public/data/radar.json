@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:23:34.017Z",
+  "generatedAt": "2026-12-06T14:26:56.396Z",
   "periodDays": 60,
   "items": [
     {
@@ -38,22 +38,22 @@
       "name": "AI agents",
       "quadrant": "Techniques",
       "ring": "Assess",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "articleCount": 246,
-      "recentCount": 138,
-      "previousCount": 78,
+      "description": "Over to you: Do you think GraphRAG or Agentic RAG is worth the additional complexity?",
+      "articleCount": 247,
+      "recentCount": 135,
+      "previousCount": 82,
       "trend": "up",
       "firstSeen": "2024-01-29T18:28:18.000Z",
-      "lastSeen": "2026-12-05T14:22:39.658Z",
+      "lastSeen": "2026-12-05T16:30:58.000Z",
       "articleIds": [
+        "baca12967446e75b",
         "d41cb98c070c8b1b",
         "510b829c7705a9a4",
         "fa110ca73dc6a56d",
         "b6f33a9158c6f7c9",
         "6c40d4967e3b31b8",
         "0f6ab336be4a1db7",
-        "7b548d3513c1e057",
-        "168bc39dedfbbad7"
+        "7b548d3513c1e057"
       ],
       "tags": [
         "reading-list",
@@ -62,69 +62,69 @@
         "architecture",
         "cloud-native"
       ],
-      "score": 2731.6
+      "score": 2710.6
     },
     {
       "id": "anthropic-claude-cc3f96",
       "name": "Anthropic Claude",
       "quadrant": "Tools",
       "ring": "Trial",
-      "description": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code…",
-      "articleCount": 204,
-      "recentCount": 107,
-      "previousCount": 61,
+      "description": "Hacker News discussion with 253 comments.",
+      "articleCount": 211,
+      "recentCount": 109,
+      "previousCount": 66,
       "trend": "up",
       "firstSeen": "2023-08-12T00:08:13.000Z",
-      "lastSeen": "2026-12-04T18:48:52.000Z",
+      "lastSeen": "2026-12-05T23:13:03.000Z",
       "articleIds": [
+        "4067f4c7924d40bf",
+        "3cf354dfaac52c2a",
+        "9ed20d42d186332f",
+        "cf520d8e4c137954",
+        "1abd45f1f0b1b693",
+        "f1f706114b5a53ac",
         "0c039545bb56cf51",
-        "977b13d55e777f24",
-        "3863b90d539a7b16",
-        "c2f4f32fb998c73b",
-        "7c9bf1f6dbd42798",
-        "00183b004892f2d6",
-        "cf363ed4c4f8188c",
-        "22df05976aba39a6"
+        "977b13d55e777f24"
       ],
       "tags": [
         "hackernews",
         "reading-list",
         "ai",
-        "archive",
-        "cloud-native"
+        "cloud-native",
+        "archive"
       ],
-      "score": 2206.5
+      "score": 2266.5
     },
     {
       "id": "aws-1a683c",
       "name": "AWS",
       "quadrant": "Platforms",
       "ring": "Adopt",
-      "description": "An AI agent might need just a handful of lines from a document or database to complete a task, yet The post AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single…",
-      "articleCount": 114,
+      "description": "AWS Ergo, which debuted on Tuesday at the annual AWS re:Invent conference, is an AI model built for coding work. The post Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost…",
+      "articleCount": 115,
       "recentCount": 47,
-      "previousCount": 24,
+      "previousCount": 25,
       "trend": "up",
       "firstSeen": "2020-01-28T20:05:18.000Z",
-      "lastSeen": "2026-12-04T10:49:08.000Z",
+      "lastSeen": "2026-12-05T17:30:00.000Z",
       "articleIds": [
+        "a7092ca33e6ba068",
         "7c9bf1f6dbd42798",
         "1e14b5461485308e",
         "a10943fd3e119142",
         "6f912070974a4dbc",
         "7b6801a14fecf1a0",
         "154a19d790dfd798",
-        "7eff3d7f4de4f1a5",
-        "2ca3da6ec1562d23"
+        "7eff3d7f4de4f1a5"
       ],
       "tags": [
         "reading-list",
         "hackernews",
         "archive",
         "cloud",
-        "ai"
+        "cloud-native"
       ],
-      "score": 1129.4
+      "score": 1135.4
     },
     {
       "id": "kubernetes-74afb9",
@@ -133,8 +133,8 @@
       "ring": "Adopt",
       "description": "The Kubernetes dashboard is green. The customer record is gone. For a CTO running AI agents in production, the question The post What keeps CTOs up at night? An AI agent’s next move. appeared first…",
       "articleCount": 122,
-      "recentCount": 37,
-      "previousCount": 22,
+      "recentCount": 36,
+      "previousCount": 23,
       "trend": "up",
       "firstSeen": "2020-01-11T13:41:19.000Z",
       "lastSeen": "2026-12-04T21:36:13.000Z",
@@ -155,7 +155,7 @@
         "cloud-native",
         "kubernetes"
       ],
-      "score": 1086.6
+      "score": 1077.6
     },
     {
       "id": "google-cloud-c47ea8",
@@ -225,21 +225,21 @@
       "quadrant": "Languages & Frameworks",
       "ring": "Adopt",
       "description": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite…",
-      "articleCount": 105,
+      "articleCount": 106,
       "recentCount": 26,
-      "previousCount": 14,
+      "previousCount": 15,
       "trend": "up",
       "firstSeen": "2020-01-13T16:40:35.000Z",
-      "lastSeen": "2026-12-05T11:21:20.000Z",
+      "lastSeen": "2026-12-06T14:26:00.205Z",
       "articleIds": [
+        "5b71294a71c6eeff",
         "d2f2a31bf464b938",
         "f7ae1bec8a12bb3c",
         "c7b309ef481b15bd",
         "3eecf2ce2ef2dcb7",
         "448a56e6f1fe44b1",
         "224096a5afab3620",
-        "4c17ecaea2200688",
-        "c8196e4ab066d8ce"
+        "4c17ecaea2200688"
       ],
       "tags": [
         "hackernews",
@@ -248,7 +248,7 @@
         "ai",
         "devto"
       ],
-      "score": 886.5
+      "score": 892.5
     },
     {
       "id": "rust-1d3fbd",
@@ -313,6 +313,37 @@
       "score": 813.8
     },
     {
+      "id": "openai-api-a8a7c5",
+      "name": "OpenAI API",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "description": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which…",
+      "articleCount": 76,
+      "recentCount": 36,
+      "previousCount": 14,
+      "trend": "up",
+      "firstSeen": "2023-01-10T11:25:15.000Z",
+      "lastSeen": "2026-12-05T23:12:52.000Z",
+      "articleIds": [
+        "a388511cbc444454",
+        "9ed20d42d186332f",
+        "cf520d8e4c137954",
+        "adf0b0fa9efb9bd3",
+        "2ced144ca3035b94",
+        "6359d7780e5ac1f7",
+        "3c86e111aec8d589",
+        "0f95fa92ee4c8daa"
+      ],
+      "tags": [
+        "hackernews",
+        "archive",
+        "reading-list",
+        "ai",
+        "cloud-native"
+      ],
+      "score": 798.9
+    },
+    {
       "id": "event-driven-architecture-e0d623",
       "name": "Event-driven architecture",
       "quadrant": "Techniques",
@@ -344,35 +375,35 @@
       "score": 775.6
     },
     {
-      "id": "openai-api-a8a7c5",
-      "name": "OpenAI API",
-      "quadrant": "Tools",
-      "ring": "Trial",
-      "description": "https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;main&#x2F;preprints&#x2F;Exotic-fo...",
-      "articleCount": 73,
-      "recentCount": 34,
-      "previousCount": 13,
+      "id": "postgresql-2ee91e",
+      "name": "PostgreSQL",
+      "quadrant": "Platforms",
+      "ring": "Adopt",
+      "description": "Yinka Omole discusses why predictions of programming's demise miss the mark. Drawing lessons from Postgres, WhatsApp, and Netscape, he explains how senior engineers and architects can leverage…",
+      "articleCount": 90,
+      "recentCount": 18,
+      "previousCount": 12,
       "trend": "up",
-      "firstSeen": "2023-01-10T11:25:15.000Z",
-      "lastSeen": "2026-12-05T01:56:13.000Z",
+      "firstSeen": "2020-01-31T06:42:05.000Z",
+      "lastSeen": "2026-12-04T08:20:00.000Z",
       "articleIds": [
-        "adf0b0fa9efb9bd3",
-        "2ced144ca3035b94",
-        "6359d7780e5ac1f7",
-        "3c86e111aec8d589",
-        "0f95fa92ee4c8daa",
-        "891d283f61ba4cb6",
-        "b142ab9afaa5e2b8",
-        "96e6a047d098b983"
+        "3772ac5dbbf56260",
+        "f6032b15f8632ab5",
+        "249d877cc6d48cdf",
+        "d5ff24fe07f379ed",
+        "5503a4c0afe2ced9",
+        "71397b627e571189",
+        "23df49456422ef4c",
+        "0703d1f701e4670d"
       ],
       "tags": [
         "hackernews",
         "archive",
-        "reading-list",
-        "ai",
-        "cloud-native"
+        "cloud",
+        "databases",
+        "architecture"
       ],
-      "score": 762.6
+      "score": 723.3
     },
     {
       "id": "claude-code-dfaa85",
@@ -381,8 +412,8 @@
       "ring": "Assess",
       "description": "Claude Code now auto-compacts long sessions at 400K tokens instead of 1M. Anthropic believes this will help longer sessions but lets you switch back. The post Claude Code will now summarize your…",
       "articleCount": 64,
-      "recentCount": 35,
-      "previousCount": 16,
+      "recentCount": 33,
+      "previousCount": 18,
       "trend": "up",
       "firstSeen": "2025-12-21T12:57:10.000Z",
       "lastSeen": "2026-12-04T14:37:36.000Z",
@@ -403,38 +434,7 @@
         "archive",
         "ai agents"
       ],
-      "score": 712.8
-    },
-    {
-      "id": "postgresql-2ee91e",
-      "name": "PostgreSQL",
-      "quadrant": "Platforms",
-      "ring": "Adopt",
-      "description": "Yinka Omole discusses why predictions of programming's demise miss the mark. Drawing lessons from Postgres, WhatsApp, and Netscape, he explains how senior engineers and architects can leverage…",
-      "articleCount": 89,
-      "recentCount": 17,
-      "previousCount": 12,
-      "trend": "up",
-      "firstSeen": "2020-01-31T06:42:05.000Z",
-      "lastSeen": "2026-12-04T08:20:00.000Z",
-      "articleIds": [
-        "3772ac5dbbf56260",
-        "f6032b15f8632ab5",
-        "249d877cc6d48cdf",
-        "5503a4c0afe2ced9",
-        "71397b627e571189",
-        "23df49456422ef4c",
-        "0703d1f701e4670d",
-        "c35e61c5401c9755"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "cloud",
-        "databases",
-        "architecture"
-      ],
-      "score": 708.3
+      "score": 694.8
     },
     {
       "id": "java-081fb5",
@@ -598,9 +598,9 @@
       "ring": "Trial",
       "description": "Cloudflare has introduced QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader.",
       "articleCount": 34,
-      "recentCount": 14,
-      "previousCount": 11,
-      "trend": "up",
+      "recentCount": 13,
+      "previousCount": 12,
+      "trend": "steady",
       "firstSeen": "2020-09-17T13:10:26.000Z",
       "lastSeen": "2026-12-05T05:42:00.000Z",
       "articleIds": [
@@ -620,7 +620,7 @@
         "hackernews",
         "archive"
       ],
-      "score": 348.6
+      "score": 335.6
     },
     {
       "id": "apache-kafka-0d516b",
@@ -654,66 +654,35 @@
       "score": 335.2
     },
     {
-      "id": "javascript-818045",
-      "name": "JavaScript",
-      "quadrant": "Languages & Frameworks",
-      "ring": "Adopt",
-      "description": "Firefox 159, released 27 October 2026, enables CSS scroll-driven animations by default. The feature is now supported in all major browsers and has reached Baseline. It ties animations to scroll…",
-      "articleCount": 35,
-      "recentCount": 10,
-      "previousCount": 6,
-      "trend": "up",
-      "firstSeen": "2020-02-25T20:20:24.000Z",
-      "lastSeen": "2026-12-04T15:41:00.000Z",
-      "articleIds": [
-        "9181a1b09c37d643",
-        "3f541638decc47ef",
-        "b7fc35d5ccf04588",
-        "d67fad0acca14a59",
-        "2ecf0a57a84a79c7",
-        "5b158888670aa71b",
-        "bc9c4d86f68080a8",
-        "3bc6cdb34c17f840"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "ai",
-        "python",
-        "architecture"
-      ],
-      "score": 321.7
-    },
-    {
       "id": "azure-3758c2",
       "name": "Azure",
       "quadrant": "Platforms",
       "ring": "Trial",
-      "description": "Day 99 of DevOps, Day 49 of Azure. Both tasks gave me a reading that is correct and means less than...",
-      "articleCount": 31,
+      "description": "At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its Sovereign Private Cloud, and put…",
+      "articleCount": 32,
       "recentCount": 13,
-      "previousCount": 5,
+      "previousCount": 6,
       "trend": "up",
       "firstSeen": "2020-02-21T06:36:14.000Z",
-      "lastSeen": "2026-12-04T18:00:00.000Z",
+      "lastSeen": "2026-12-06T05:30:00.000Z",
       "articleIds": [
+        "eb21175e43b5ccee",
         "b963cd2cfd8f5c72",
         "f6032b15f8632ab5",
         "812ff83c7362f9db",
         "d3e1af81492d6466",
         "9b4505a618ed441c",
         "6e677f8a25652b06",
-        "667491932bff3f7f",
-        "f131cae5753ca721"
+        "667491932bff3f7f"
       ],
       "tags": [
         "hackernews",
-        "archive",
         "azure",
+        "archive",
         "devto",
         "devops"
       ],
-      "score": 320.2
+      "score": 326.2
     },
     {
       "id": "graphql-c19cf2",
@@ -782,22 +751,22 @@
       "name": "RAG",
       "quadrant": "Techniques",
       "ring": "Trial",
-      "description": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our…",
-      "articleCount": 27,
-      "recentCount": 13,
+      "description": "Over to you: Do you think GraphRAG or Agentic RAG is worth the additional complexity?",
+      "articleCount": 28,
+      "recentCount": 14,
       "previousCount": 3,
       "trend": "up",
       "firstSeen": "2024-02-29T22:43:10.000Z",
-      "lastSeen": "2026-12-04T18:56:54.000Z",
+      "lastSeen": "2026-12-05T16:30:58.000Z",
       "articleIds": [
+        "baca12967446e75b",
         "2188180bade550f5",
         "249d877cc6d48cdf",
         "d69b557088622a82",
         "5331b6c552179829",
         "0e9b5250c7701f5a",
         "d5cfb6e1424d30d7",
-        "b39deae67d9b7df3",
-        "f029415ef05fa0a1"
+        "b39deae67d9b7df3"
       ],
       "tags": [
         "hackernews",
@@ -806,7 +775,38 @@
         "architecture",
         "large language models"
       ],
-      "score": 296
+      "score": 311
+    },
+    {
+      "id": "javascript-818045",
+      "name": "JavaScript",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Adopt",
+      "description": "Firefox 159, released 27 October 2026, enables CSS scroll-driven animations by default. The feature is now supported in all major browsers and has reached Baseline. It ties animations to scroll…",
+      "articleCount": 35,
+      "recentCount": 8,
+      "previousCount": 8,
+      "trend": "steady",
+      "firstSeen": "2020-02-25T20:20:24.000Z",
+      "lastSeen": "2026-12-04T15:41:00.000Z",
+      "articleIds": [
+        "9181a1b09c37d643",
+        "3f541638decc47ef",
+        "b7fc35d5ccf04588",
+        "d67fad0acca14a59",
+        "2ecf0a57a84a79c7",
+        "5b158888670aa71b",
+        "bc9c4d86f68080a8",
+        "3bc6cdb34c17f840"
+      ],
+      "tags": [
+        "hackernews",
+        "archive",
+        "ai",
+        "python",
+        "architecture"
+      ],
+      "score": 299.7
     },
     {
       "id": "kotlin-9d8cf0",
@@ -2232,29 +2232,6 @@
       "score": 46.9
     },
     {
-      "id": "turborepo-350ec9",
-      "name": "Turborepo",
-      "quadrant": "Tools",
-      "ring": "Assess",
-      "description": "",
-      "articleCount": 3,
-      "recentCount": 2,
-      "previousCount": 0,
-      "trend": "up",
-      "firstSeen": "2022-04-30T18:32:25.000Z",
-      "lastSeen": "2026-11-15T18:40:57.000Z",
-      "articleIds": [
-        "72a6f01908d2f265",
-        "fa6f9a523c4f0651",
-        "2b759033ac095ecf"
-      ],
-      "tags": [
-        "hackernews",
-        "archive"
-      ],
-      "score": 46.8
-    },
-    {
       "id": "sentry-ca9659",
       "name": "Sentry",
       "quadrant": "Tools",
@@ -2275,6 +2252,33 @@
         "engineering"
       ],
       "score": 44
+    },
+    {
+      "id": "playwright-126a03",
+      "name": "Playwright",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "description": "PRISM scores AI test automation across three dimensions - reliability (timing), perception (engaging the right control) and intent (verdict matching outcome) - not a single pass rate. In Q4 2026, all…",
+      "articleCount": 4,
+      "recentCount": 1,
+      "previousCount": 2,
+      "trend": "down",
+      "firstSeen": "2025-11-17T23:01:23.000Z",
+      "lastSeen": "2026-12-03T09:00:00.000Z",
+      "articleIds": [
+        "b463f59053c588c7",
+        "3eb31c5ac6150b8f",
+        "68c1dbf6fc467cbf",
+        "1379c23e3ce11479"
+      ],
+      "tags": [
+        "architecture",
+        "automated testing",
+        "development",
+        "web development",
+        "ai assisted coding"
+      ],
+      "score": 41.1
     },
     {
       "id": "firebase-8ccc31",
@@ -2325,7 +2329,7 @@
     }
   ],
   "stats": {
-    "articles": 6300,
+    "articles": 6357,
     "sources": 39,
     "technologies": 78
   }
