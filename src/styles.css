@@ -609,6 +609,10 @@ img {
   scrollbar-width: none;
 }
 
+.tag-filter {
+  flex-basis: 100%;
+}
+
 .source-filter::-webkit-scrollbar {
   display: none;
 }
