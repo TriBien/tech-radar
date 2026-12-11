@@ -1,5 +1,1189 @@
 [
   {
+    "id": "f6c93cd5158f58d4",
+    "title": "KKKKhazix/khazix-skills",
+    "url": "https://github.com/KKKKhazix/khazix-skills",
+    "source": "github",
+    "sourceName": "GitHub Trending",
+    "publishedAt": "2026-12-11T21:58:24.008Z",
+    "fetchedAt": "2026-12-11T21:58:24.008Z",
+    "summary": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+    "technologies": [
+      {
+        "name": "Anthropic Claude",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      },
+      {
+        "name": "Claude Code",
+        "quadrant": "Tools",
+        "ring": "Assess"
+      }
+    ],
+    "tags": [
+      "python",
+      "github-trending",
+      "open-source"
+    ],
+    "engagement": 175,
+    "enriched": false
+  },
+  {
+    "id": "2a34e58a55b37fec",
+    "title": "weave-os/router",
+    "url": "https://github.com/weave-os/router",
+    "source": "github",
+    "sourceName": "GitHub Trending",
+    "publishedAt": "2026-12-11T21:58:24.008Z",
+    "fetchedAt": "2026-12-11T21:58:24.008Z",
+    "summary": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+    "technologies": [
+      {
+        "name": "AI agents",
+        "quadrant": "Techniques",
+        "ring": "Assess"
+      }
+    ],
+    "tags": [
+      "go",
+      "github-trending",
+      "open-source"
+    ],
+    "engagement": 93,
+    "enriched": false,
+    "outcome": "Cut costs 40-70% with just an endpoint change."
+  },
+  {
+    "id": "63376e688091a5e2",
+    "title": "MervinPraison/PraisonAI",
+    "url": "https://github.com/MervinPraison/PraisonAI",
+    "source": "github",
+    "sourceName": "GitHub Trending",
+    "publishedAt": "2026-12-11T21:58:24.008Z",
+    "fetchedAt": "2026-12-11T21:58:24.008Z",
+    "summary": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+    "technologies": [
+      {
+        "name": "AI agents",
+        "quadrant": "Techniques",
+        "ring": "Assess"
+      },
+      {
+        "name": "Python",
+        "quadrant": "Languages & Frameworks",
+        "ring": "Adopt"
+      }
+    ],
+    "tags": [
+      "python",
+      "github-trending",
+      "open-source"
+    ],
+    "engagement": 24,
+    "enriched": false
+  },
+  {
+    "id": "dbd5adafc4073948",
+    "title": "DietrichGebert/ponytail",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "source": "github",
+    "sourceName": "GitHub Trending",
+    "publishedAt": "2026-12-11T21:58:24.008Z",
+    "fetchedAt": "2026-12-11T21:58:24.008Z",
+    "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "technologies": [],
+    "tags": [
+      "javascript",
+      "github-trending",
+      "open-source"
+    ],
+    "engagement": 645,
+    "enriched": false
+  },
+  {
+    "id": "ef2434ebe854dde3",
+    "title": "xtool-org/xtool",
+    "url": "https://github.com/xtool-org/xtool",
+    "source": "github",
+    "sourceName": "GitHub Trending",
+    "publishedAt": "2026-12-11T21:58:24.008Z",
+    "fetchedAt": "2026-12-11T21:58:24.008Z",
+    "summary": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+    "technologies": [],
+    "tags": [
+      "swift",
+      "github-trending",
+      "open-source"
+    ],
+    "engagement": 531,
+    "enriched": false
+  },
+  {
+    "id": "e4eed50166682dc9",
+    "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "source": "github",
+    "sourceName": "GitHub Trending",
+    "publishedAt": "2026-12-11T21:58:24.008Z",
+    "fetchedAt": "2026-12-11T21:58:24.008Z",
+    "summary": "Trending Lua repository.",
+    "technologies": [],
+    "tags": [
+      "lua",
+      "github-trending",
+      "open-source"
+    ],
+    "engagement": 47,
+    "enriched": false
+  },
+  {
+    "id": "da950b84f568a330",
+    "title": "Portable Markdown – A PDF Alternative",
+    "url": "https://portablemarkdown.com/",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "tilt",
+    "publishedAt": "2026-12-11T21:32:56.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 0 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 7,
+    "enriched": false
+  },
+  {
+    "id": "ffc79f9328d258e8",
+    "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding",
+    "source": "rss",
+    "sourceName": "Google Cloud Blog",
+    "publishedAt": "2026-12-11T21:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:25.602Z",
+    "summary": "Co-authors: Jason Davenport, Engineering Manager Wei Hsia, Developer Relations Research Engineer What surprised us in 1,300+ agent runs Give an autonomous coding agent a spec and go do something else. Come back later and the job looks done. The code compiles, the unit suites pass, and the agent's summary says that it checked all of the edge cases. Now grade that build against a secret answer key that the agent didn't write. Nearly three in four of those passing runs fail. In this post, you'll learn why self-written tests, prompt checklists, and uncoordinated swarms break down in practice—and get four concrete engineering controls that you can wire into your own agent pipelines to catch silent shortcuts, stop reviewer rubber-stamping, and ship reliable builds. We did over 1,300 graded runs and 90 security simulations, 9,000 contracts and 18,000 decisions. We wanted to push AI coding agents past chat and get them to run a hands-off agentic coding “factory.” Most of what we assumed going in ended up being wrong. Agents with no one policing them took silent shortcuts. Prompting them to double-check got us eight times over-claims. Adding second reviewers made reliability worse in a lot…",
+    "technologies": [
+      {
+        "name": "AI agents",
+        "quadrant": "Techniques",
+        "ring": "Assess"
+      }
+    ],
+    "tags": [
+      "cloud",
+      "developers & practitioners"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "3a2ab550d3819f23",
+    "title": "IBM banning communications about HashiCorp incident",
+    "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "rdl",
+    "publishedAt": "2026-12-11T20:17:24.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.458Z",
+    "summary": "Hacker News discussion with 31 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 178,
+    "enriched": false,
+    "topics": [
+      "reliability"
+    ]
+  },
+  {
+    "id": "9e15a683775e9628",
+    "title": "NextLM switched to a bigger Nvidia AI model — and performance got worse",
+    "url": "https://thenewstack.io/nextlm-restricts-nemotron-ranking",
+    "source": "rss",
+    "sourceName": "The New Stack",
+    "author": "Amanda Caswell",
+    "publishedAt": "2026-12-11T20:02:29.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.603Z",
+    "summary": "When NextLM tried replacing its existing prospect ranker with Nvidia’s Nemotron 3.5 Super VL, ranking performance deteriorated. Rather than abandoning The post NextLM switched to a bigger Nvidia AI model — and performance got worse appeared first on The New Stack.",
+    "technologies": [],
+    "tags": [
+      "cloud-native",
+      "ai engineering",
+      "ai models",
+      "finops",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "33d0a34c992412df",
+    "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
+    "url": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "ishikawa",
+    "publishedAt": "2026-12-11T19:56:12.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 1 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 26,
+    "enriched": false,
+    "topics": [
+      "distributed-systems"
+    ]
+  },
+  {
+    "id": "2b1ac00e63ade8c3",
+    "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+    "url": "https://lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+    "source": "reading",
+    "sourceName": "Lennysnewsletter.com",
+    "author": "Claire Vo",
+    "publishedAt": "2026-12-11T19:15:38.000Z",
+    "fetchedAt": "2026-12-11T21:59:04.294Z",
+    "summary": "Watch now (34 mins) | 🎙️ My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
+    "technologies": [
+      {
+        "name": "OpenAI API",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "reading-list"
+    ],
+    "engagement": 0,
+    "image": "https://api.substack.com/feed/podcast/228765430/502949ea158f6a73df8afb3d8329efc7.mp3",
+    "enriched": false
+  },
+  {
+    "id": "0b834f5b87dcc1b5",
+    "title": "OpenAI’s new GPT-6.3 Astra can code for a day straight",
+    "url": "https://thenewstack.io/openai-gpt-6-3-astra",
+    "source": "rss",
+    "sourceName": "The New Stack",
+    "author": "Frederic Lardinois",
+    "publishedAt": "2026-12-11T19:03:05.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.603Z",
+    "summary": "OpenAI on Friday launched GPT-6.3 Astra, the latest version in its flagship Astra model series. The new model, OpenAI says, The post OpenAI’s new GPT-6.3 Astra can code for a day straight appeared first on The New Stack.",
+    "technologies": [
+      {
+        "name": "OpenAI API",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "cloud-native",
+      "ai",
+      "ai agents",
+      "ai models",
+      "large language models",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "2d3c0afbf33a5b04",
+    "title": "From CAD Faces To Functions, Part 4: Reference Architecture and Practical Tips",
+    "url": "https://dzone.com/articles/cad-faces-to-functions-part4",
+    "source": "rss",
+    "sourceName": "DZone",
+    "author": "Shuvdeep Bhattacharya",
+    "publishedAt": "2026-12-11T19:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:26.179Z",
+    "summary": "Part 4 of 4. Part 3 built a runnable EFR example; this part looks at what it takes to use it in production. A Reference Architecture This single Turtle file from Part 3 is just a mock-up. As depicted in Figure 1, a production system for EFRs consists of sources, the governed graph, and consumers.",
+    "technologies": [],
+    "tags": [
+      "engineering",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false,
+    "approach": "Part 3 built a runnable EFR example; this part looks at what it takes to use it in production.",
+    "topics": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "a0beaac744c1327e",
+    "title": "GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "sfkgtbor",
+    "publishedAt": "2026-12-11T18:57:48.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.458Z",
+    "summary": "https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418",
+    "technologies": [],
+    "tags": [
+      "hackernews",
+      "ai",
+      "llm",
+      "product",
+      "reading-list"
+    ],
+    "engagement": 1597,
+    "enriched": false
+  },
+  {
+    "id": "09702cc7e7c3a749",
+    "title": "Jank is being renamed to ClojureNative",
+    "url": "https://jank-lang.org/blog/2026-12-11-clojurenative",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "sourdecor",
+    "publishedAt": "2026-12-11T18:53:40.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.458Z",
+    "summary": "Hacker News discussion with 32 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 244,
+    "enriched": false
+  },
+  {
+    "id": "314bb845398dfad1",
+    "title": "What insurance claims say about Waymo safety",
+    "url": "https://swissre.com/reinsurance/insights/waymo-safety.html",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "Animats",
+    "publishedAt": "2026-12-11T18:51:46.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.458Z",
+    "summary": "Hacker News discussion with 125 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 395,
+    "enriched": false
+  },
+  {
+    "id": "1190efacf424055b",
+    "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+    "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "thebeardisred",
+    "publishedAt": "2026-12-11T18:23:01.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 10 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 70,
+    "enriched": false
+  },
+  {
+    "id": "786cc413259c8f74",
+    "title": "Practical steps to harden your cloud against machine-speed account takeover",
+    "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover",
+    "source": "rss",
+    "sourceName": "Google Cloud Blog",
+    "publishedAt": "2026-12-11T18:20:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:25.602Z",
+    "summary": "Autonomous systems are changing threat economics and reshaping cloud defense. Nowhere is that shift clearer today than in the account takeover (ATO) events happening to enterprises across their cloud and SaaS environments. Adversaries are increasingly targeting enterprise environments across all major cloud and SaaS providers, according to Mandiant investigations. Identity compromise underpinned 83% of cloud and SaaS intrusions. In LLMJacking campaigns, financially-motivated actors hijack cloud credentials, API keys, and billing accounts to resell frontier AI compute, generating six-figure charges in hours. Autonomous, agentic offensive frameworks such as ARTEX, Hexstrike, and CAIRN are compressing reconnaissance, exploitation, and credential harvesting from days into minutes. The good news is that defenders still hold a decisive advantage when we combine layered guardrails with clear visibility into our own environments. Security fundamentals matter more than ever in the autonomous era, and will become even more important in 2027. To defend against account takeover attacks, we recommend that you focus first on the areas with the biggest blast radius so your security teams can…",
+    "technologies": [
+      {
+        "name": "AI agents",
+        "quadrant": "Techniques",
+        "ring": "Assess"
+      }
+    ],
+    "tags": [
+      "cloud",
+      "networking",
+      "security & identity"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "671670422a766f28",
+    "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+    "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "g-b-r",
+    "publishedAt": "2026-12-11T18:09:45.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.458Z",
+    "summary": "Hacker News discussion with 124 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 558,
+    "enriched": false
+  },
+  {
+    "id": "3ce1ee08a7fe8f56",
+    "title": "Prompt Pad: Build an AI Tricorder with Gemma on the Arduino UNO Q",
+    "url": "https://blog.mlh.com/prompt-pad-build-an-ai-tricorder-with-gemma-on-the-arduino-uno-q-20md",
+    "source": "devto",
+    "sourceName": "DEV Community",
+    "author": "MLH Team",
+    "publishedAt": "2026-12-11T18:09:35.000Z",
+    "fetchedAt": "2026-12-11T21:58:23.994Z",
+    "summary": "In our first long-form episode of Prompt Pad, @rosendo_pili turns the UNO Q into a tricorder. It runs...",
+    "technologies": [],
+    "tags": [
+      "arduino",
+      "ai",
+      "gemma",
+      "opensource",
+      "devto"
+    ],
+    "engagement": 5,
+    "enriched": false
+  },
+  {
+    "id": "ae19a88457b90da5",
+    "title": "Crush v1.0.0",
+    "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "andreynering",
+    "publishedAt": "2026-12-11T18:05:42.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.458Z",
+    "summary": "Hacker News discussion with 82 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 290,
+    "enriched": false
+  },
+  {
+    "id": "5d83054bf8aad8d3",
+    "title": "The TRACE Act aims at Chinese hackers. It would hit cheap open-weight AI.",
+    "url": "https://thenewstack.io/trace-act-chinese-open-weight",
+    "source": "rss",
+    "sourceName": "The New Stack",
+    "author": "Matthew Burns",
+    "publishedAt": "2026-12-11T18:03:33.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.603Z",
+    "summary": "A new bill introduced in Congress would require anyone who wants to download some open-weight LLMs to provide their name, The post The TRACE Act aims at Chinese hackers. It would hit cheap open-weight AI. appeared first on The New Stack.",
+    "technologies": [],
+    "tags": [
+      "cloud-native",
+      "ai",
+      "ai models",
+      "ai strategy",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false,
+    "approach": "A new bill introduced in Congress would require anyone who wants to download some open-weight LLMs to provide their name, The post The TRACE Act aims at Chinese hackers."
+  },
+  {
+    "id": "b0f9c652eead2120",
+    "title": "From CAD Faces To Functions, Part 3: Building a Runnable Implementation",
+    "url": "https://dzone.com/articles/cad-faces-to-functions-part3",
+    "source": "rss",
+    "sourceName": "DZone",
+    "author": "Shuvdeep Bhattacharya",
+    "publishedAt": "2026-12-11T18:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:26.179Z",
+    "summary": "Part 3 of 4. Parts 1 and 2 introduced the EFR ontology and walked us through two grippers. The EFR Ontology was presented as a conceptual model in the paper by T. Schuchter et. al. The authors implemented this model by means of graph-based design languages as well as by means of UML-based modeling. This can be compiled into a Design Compiler 43 tool chain. Even though the latter toolchain is required for actual design with the above-mentioned embodiment forms, this article provides a simple translation into OWL/RDF/SPARQL/SHACL. You can use these for experimentation using Python, rdflib, and pyshacl. Note that the property names used in the provided EFR Ontology file are my own and not those of the authors.",
+    "technologies": [
+      {
+        "name": "Python",
+        "quadrant": "Languages & Frameworks",
+        "ring": "Adopt"
+      }
+    ],
+    "tags": [
+      "engineering",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false,
+    "approach": "Parts 1 and 2 introduced the EFR ontology and walked us through two grippers."
+  },
+  {
+    "id": "e0d9baa5f0590c36",
+    "title": "Lean is cool, but have you heard of Dafny?",
+    "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "gavinray",
+    "publishedAt": "2026-12-11T17:42:32.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.458Z",
+    "summary": "Hacker News discussion with 28 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 149,
+    "enriched": false
+  },
+  {
+    "id": "22d7d2ce3f6a9868",
+    "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+    "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "ibobev",
+    "publishedAt": "2026-12-11T17:36:09.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 40 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 138,
+    "enriched": false
+  },
+  {
+    "id": "410471cfbe48c1a7",
+    "title": "UK police are using phone-extraction technology against activists",
+    "url": "https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "latein",
+    "publishedAt": "2026-12-11T17:16:55.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.460Z",
+    "summary": "Hacker News discussion with 236 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 830,
+    "enriched": false
+  },
+  {
+    "id": "33cb3a08de18d79d",
+    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+    "url": "https://arxiv.org/abs/2509.24372",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "mrkn1",
+    "publishedAt": "2026-12-11T17:12:56.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.458Z",
+    "summary": "Hacker News discussion with 32 comments.",
+    "technologies": [
+      {
+        "name": "Fine-tuning",
+        "quadrant": "Techniques",
+        "ring": "Assess"
+      }
+    ],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 203,
+    "enriched": false
+  },
+  {
+    "id": "947d6f92b604fde9",
+    "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+    "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+    "source": "rss",
+    "sourceName": "Netflix Tech Blog",
+    "author": "Netflix Technology Blog",
+    "publishedAt": "2026-12-11T17:01:03.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.022Z",
+    "summary": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+    "technologies": [],
+    "tags": [
+      "scale",
+      "streaming",
+      "platform-engineering",
+      "inference",
+      "distributed-systems",
+      "machine-learning",
+      "reading-list",
+      "model-serving"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "aefd46a1a23f9d7e",
+    "title": "Build production-grade voice and video agents with Gemini with this reference architecture",
+    "url": "https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents",
+    "source": "rss",
+    "sourceName": "Google Cloud Blog",
+    "publishedAt": "2026-12-11T17:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:25.604Z",
+    "summary": "Live audio and video agents are quickly becoming the front door to enterprise AI. Industry leaders are already prototyping live agents for customer service, financial advice, ecommerce, and troubleshooting. However, moving these prototypes into production requires a different approach beyond traditional text-based agents. In this blog, we’ll share why legacy workflows (designed for text agents) struggle with real-time conversations, introduce a reference architecture, and outline best practices for getting started. Why do live multimodal agents need a new design? Just like human conversations on the phone, live agents are expected to listen in real-time, start responding quickly after the user stops speaking. When a user interrupts mid-sentence, the agent must stop speaking immediately and return to listening mode while reconciling the conversation context based on what the user heard before the interruption. The first generation of voice agents had a few issues: high latency due to multi hops, converting speech to text strips away tone, pace and emotions, audio-video drift, and clumsy interruption handling. Now, modern unified multimodal models (like Gemini 3.8 Live) are capable…",
+    "technologies": [
+      {
+        "name": "Gemini",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "cloud",
+      "google cloud consulting"
+    ],
+    "engagement": 0,
+    "enriched": false,
+    "problem": "In this blog, we’ll share why legacy workflows (designed for text agents) struggle with real-time conversations, introduce a reference architecture, and outline best practices for getting started.",
+    "outcome": "The first generation of voice agents had a few issues: high latency due to multi hops, converting speech to text strips away tone, pace and emotions, audio-video drift, and clumsy interruption handling.",
+    "topics": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "118f49169be2a902",
+    "title": "Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini",
+    "url": "https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini",
+    "source": "rss",
+    "sourceName": "Google Cloud Blog",
+    "publishedAt": "2026-12-11T17:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:25.604Z",
+    "summary": "Security teams across organizations today don't lack data—they're overwhelmed by it. They are usually buried in alerts. Every detection tool generates isolated warnings, and AI-driven traffic is accelerating signal volume faster than analysts can triage. Closing that visibility gap is central to Thales’ data security solutions helping organizations expose threats, reduce data security risks and protect sensitive data. To cut through alert fatigue, Thales CipherTrust Data Security Posture Management uses BigQuery Graph and Gemini to connect disparate security signals into coherent, actionable attack stories. By modeling security telemetry as a graph and pairing it with Gemini for natural-language insights, Thales helps analysts transform isolated alerts into unified threat intelligence—a pattern that can scale across industries. \"BigQuery Graph has been a game-changer for our threat detection pipeline in the Thales CipherTrust DSPM solution. It lets us move beyond isolated alerts. By modeling our security signals as a property graph, we run multi-hop traversals in seconds that were previously too costly to compute. Clustering anomalies into attack stories with native BigQuery Graph…",
+    "technologies": [
+      {
+        "name": "BigQuery",
+        "quadrant": "Platforms",
+        "ring": "Trial"
+      },
+      {
+        "name": "Gemini",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "cloud",
+      "partners"
+    ],
+    "engagement": 0,
+    "enriched": false,
+    "outcome": "Every detection tool generates isolated warnings, and AI-driven traffic is accelerating signal volume faster than analysts can triage."
+  },
+  {
+    "id": "c9b3e0003c6b296a",
+    "title": "Why AI pilots stall in the first few weeks, and how to keep them moving",
+    "url": "https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks",
+    "source": "rss",
+    "sourceName": "Google Cloud Blog",
+    "publishedAt": "2026-12-11T17:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:25.604Z",
+    "summary": "People are using AI at work, and leaders want measurable value, not usage figures. In our conversations with customers, we often see that AI pilots stall in the first few weeks. This blog covers why, and the practical steps that keep them moving. Five checks for a production-ready pilot A pilot’s adoption often comes down to decisions made at the start, when they’re still easy to change. Here’s what you should focus on during an AI pilot’s first few weeks: 1. Agree on success criteria before day one Pick one measure the business already cares about. Ask the people who do the work to record today’s number as a baseline that the team trusts, and write it down with the number that would count as a win. Then, pair that measure with a quick quality check: ask the same people to review five to ten real tasks, so a faster result doesn't hide a worse one. Finally, agree on each of these with the business owner before anyone signs in, along with how and when you’ll measure again. Without this baseline, the end of the pilot turns into a debate about impressions and usage figures. As Boston Consulting Group’s AI at Work report puts it, “adoption tells you that people use AI, not whether it…",
+    "technologies": [],
+    "tags": [
+      "cloud",
+      "google cloud consulting"
+    ],
+    "engagement": 0,
+    "enriched": false,
+    "approach": "People are using AI at work, and leaders want measurable value, not usage figures.",
+    "outcome": "Then, pair that measure with a quick quality check: ask the same people to review five to ten real tasks, so a faster result doesn't hide a worse one."
+  },
+  {
+    "id": "a99e5e66091e968b",
+    "title": "From CAD Faces to Functions, Part 2: Walking Through the Gripper",
+    "url": "https://dzone.com/articles/cad-faces-to-functions-part2",
+    "source": "rss",
+    "sourceName": "DZone",
+    "author": "Shuvdeep Bhattacharya",
+    "publishedAt": "2026-12-11T17:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:26.179Z",
+    "summary": "Part 2 of 4. Part 1 introduced embodiment function relations (EFRs) and the building blocks of the ontology. A parallel gripper can be used to grip different types of screw heads, such as round or hex. This article presents the process of designing the gripper, beginning with the screw head contact, and then moving sideways and outwards from there.",
+    "technologies": [],
+    "tags": [
+      "engineering",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false,
+    "approach": "Part 1 introduced embodiment function relations (EFRs) and the building blocks of the ontology."
+  },
+  {
+    "id": "bead539b05ad1d6b",
+    "title": "This Week in AI: Progress and Its Trade-Offs",
+    "url": "https://oreilly.com/radar/this-week-in-ai-progress-and-its-trade-offs",
+    "source": "reading",
+    "sourceName": "Oreilly.com",
+    "author": "Christina Stathopoulos and Michelle Smith",
+    "publishedAt": "2026-12-11T16:54:54.000Z",
+    "fetchedAt": "2026-12-11T21:58:27.501Z",
+    "summary": "Leading AI labs are reconsidering the pace of model development even as businesses find more ways to put AI to work. Emerging cryptographic risks are prompting organizations to reconsider security practices, while advances in robotics are exposing dependencies on foreign hardware suppliers. In the latest episode of This Week in AI, we examined how organizations […]",
+    "technologies": [],
+    "tags": [
+      "reading-list",
+      "ai & ml",
+      "ai governance",
+      "ai security",
+      "this week in ai",
+      "commentary"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "8ca5ed97aecbdd57",
+    "title": "Domain-Driven Design (DDD) Demystified",
+    "url": "https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182",
+    "source": "rss",
+    "sourceName": "ByteByteGo",
+    "author": "ByteByteGo",
+    "publishedAt": "2026-12-11T16:31:06.000Z",
+    "fetchedAt": "2026-12-11T21:58:27.033Z",
+    "summary": "In this article, we explore the core ideas of DDD (such as Bounded Contexts, Aggregates, and Ubiquitous Language) and walk through how they work together in practice.",
+    "technologies": [
+      {
+        "name": "Domain-driven design",
+        "quadrant": "Techniques",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "architecture"
+    ],
+    "engagement": 0,
+    "image": "https://substackcdn.com/image/fetch/$s_!iCvg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F292f3b60-c96a-4d5e-962b-408cef38750c_2250x2862.png",
+    "enriched": false,
+    "topics": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "cfc90dcb805dd042",
+    "title": "Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload",
+    "url": "https://infoq.com/news/2026/12/canva-worker-backpressure",
+    "source": "rss",
+    "sourceName": "InfoQ",
+    "author": "Leela Kumili",
+    "publishedAt": "2026-12-11T16:19:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.980Z",
+    "summary": "Canva introduced Worker Backpressure, which adjusts queue worker concurrency based on processing failures. Integrated into its shared queue library, it reduces pressure on unhealthy dependencies without an external coordinator. During a 32.5-hour sustained overload, workers completed 63.3 million messages while 1.8 million processing attempts failed, with just 22 reaching the Dead Letter Queue. By Leela Kumili",
+    "technologies": [],
+    "tags": [
+      "architecture",
+      "resilience",
+      "fault tolerance",
+      "concurrency",
+      "sdk",
+      "microservices",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false,
+    "approach": "Canva introduced Worker Backpressure, which adjusts queue worker concurrency based on processing failures.",
+    "topics": [
+      "scalability",
+      "architecture",
+      "distributed-systems",
+      "reliability"
+    ]
+  },
+  {
+    "id": "fceac82e65e0e9ff",
+    "title": "“A generation behind”: Cloudflare open-sources its in-house inference engine, but won’t use it for new models",
+    "url": "https://thenewstack.io/cloudflare-infire-inference-engine",
+    "source": "rss",
+    "sourceName": "The New Stack",
+    "author": "Paul Sawers",
+    "publishedAt": "2026-12-11T16:16:12.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.603Z",
+    "summary": "When Cloudflare revealed back in August 2025 that it had developed its own AI inference engine, Infire, the company was The post “A generation behind”: Cloudflare open-sources its in-house inference engine, but won’t use it for new models appeared first on The New Stack.",
+    "technologies": [
+      {
+        "name": "Cloudflare",
+        "quadrant": "Platforms",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "cloud-native",
+      "ai",
+      "ai infrastructure",
+      "open source",
+      "rust",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "4763bfe7d1fae129",
+    "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
+    "source": "rss",
+    "sourceName": "AWS Machine Learning Blog",
+    "author": "Dani Mitchell",
+    "publishedAt": "2026-12-11T16:12:47.000Z",
+    "fetchedAt": "2026-12-11T21:58:27.918Z",
+    "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
+    "technologies": [
+      {
+        "name": "Anthropic Claude",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      },
+      {
+        "name": "AWS",
+        "quadrant": "Platforms",
+        "ring": "Adopt"
+      }
+    ],
+    "tags": [
+      "ai",
+      "cloud",
+      "amazon bedrock",
+      "announcements",
+      "intermediate (200)",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "2096d6dcde19ad0d",
+    "title": "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
+    "url": "https://infoq.com/news/2026/12/quarkus-4-0",
+    "source": "rss",
+    "sourceName": "InfoQ",
+    "author": "Diogo Carleto",
+    "publishedAt": "2026-12-11T16:09:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.981Z",
+    "summary": "The Quarkus team has released Quarkus 4.0, the first major version since 2023. It raises the minimum Java version to 21, moves to Vert.x 5, Netty 4.2, Jackson 3, and Hibernate ORM 8, and introduces Quarkus Data, experimental HTTP/3 support, and an Observability dashboard in the Dev UI. By Diogo Carleto",
+    "technologies": [
+      {
+        "name": "Java",
+        "quadrant": "Languages & Frameworks",
+        "ring": "Adopt"
+      },
+      {
+        "name": "Observability",
+        "quadrant": "Techniques",
+        "ring": "Adopt"
+      }
+    ],
+    "tags": [
+      "architecture",
+      "cloud-native",
+      "quarkus",
+      "web development",
+      "java",
+      "development",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false,
+    "topics": [
+      "observability",
+      "architecture"
+    ]
+  },
+  {
+    "id": "e8fa6162c5868798",
+    "title": "Quota Design in Distributed File Systems: Balancing Write Performance and Consistency",
+    "url": "https://dzone.com/articles/distributed-file-system-quotas",
+    "source": "rss",
+    "sourceName": "DZone",
+    "author": "Frice Xu",
+    "publishedAt": "2026-12-11T16:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:26.179Z",
+    "summary": "In distributed storage environments, resources are usually shared among multiple tenants. Without effective constraints, a single tenant’s abnormal writes or mistakes can quickly consume large amounts of space or inodes, affecting system stability and cost. Quota management helps establish predictable resource boundaries. But implementing quotas in a distributed system goes far beyond “setting a limit.” You have to balance concurrent writes from many clients, asynchronous metadata updates, and overall throughput. At the same time, quotas must be enforceable at different granularities – entire file system, directory, user, or group.",
+    "technologies": [],
+    "tags": [
+      "engineering",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false,
+    "outcome": "Without effective constraints, a single tenant’s abnormal writes or mistakes can quickly consume large amounts of space or inodes, affecting system stability and cost."
+  },
+  {
+    "id": "0ac61fc5b77c406c",
+    "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+    "url": "https://blog.cloudflare.com/pq-your-domain",
+    "source": "rss",
+    "sourceName": "Cloudflare Blog",
+    "author": "Sharon Goldberg",
+    "publishedAt": "2026-12-11T15:59:41.000Z",
+    "fetchedAt": "2026-12-11T21:58:23.979Z",
+    "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+    "technologies": [
+      {
+        "name": "Cloudflare",
+        "quadrant": "Platforms",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "infra",
+      "security",
+      "cdn",
+      "cloudflare tunnel",
+      "cryptography",
+      "post-quantum",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9GSDSWYS5EDW5H21G0WXNAJ.png",
+    "enriched": false
+  },
+  {
+    "id": "a5e62838e1e74b94",
+    "title": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
+    "url": "https://hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "rbanffy",
+    "publishedAt": "2026-12-11T15:56:55.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 2 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 49,
+    "enriched": false
+  },
+  {
+    "id": "d7a4ae83f47c7ccb",
+    "title": "Stop the STOP CSAM Act",
+    "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "matthewdgreen",
+    "publishedAt": "2026-12-11T15:49:40.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.458Z",
+    "summary": "Hacker News discussion with 226 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 1156,
+    "enriched": false
+  },
+  {
+    "id": "15ccf31fb3a4ad00",
+    "title": "“96 cents of every dollar”: US inference providers cash in on China’s open-weight boom",
+    "url": "https://thenewstack.io/vercel-us-inference-chinese-models",
+    "source": "rss",
+    "sourceName": "The New Stack",
+    "author": "Paul Sawers",
+    "publishedAt": "2026-12-11T15:31:35.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.603Z",
+    "summary": "One of the recurring themes in the AI industry in 2026 has been the growing competition between open-weight models from The post “96 cents of every dollar”: US inference providers cash in on China’s open-weight boom appeared first on The New Stack.",
+    "technologies": [],
+    "tags": [
+      "cloud-native",
+      "ai",
+      "ai infrastructure",
+      "ai models",
+      "large language models",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "5d691fe2f0b3888e",
+    "title": "AI-generated tests: When they verify and when they lie",
+    "url": "https://thenewstack.io/ai-generated-tests-false-passes",
+    "source": "rss",
+    "sourceName": "The New Stack",
+    "author": "Bhawana Kumari",
+    "publishedAt": "2026-12-11T15:30:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.603Z",
+    "summary": "A failing test is annoying. A passing test that should have failed is worse because no one is expecting it. The post AI-generated tests: When they verify and when they lie appeared first on The New Stack.",
+    "technologies": [],
+    "tags": [
+      "cloud-native",
+      "ai agents",
+      "ai engineering",
+      "software testing",
+      "sponsor-testmu-ai",
+      "sponsored-post-contributed",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "1653bb127c5a50b2",
+    "title": "Drones that land on live power lines and recharge from the magnetic field",
+    "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "bookofjoe",
+    "publishedAt": "2026-12-11T15:26:35.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 24 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 98,
+    "enriched": false
+  },
+  {
+    "id": "35d9e2cfe3ac6777",
+    "title": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",
+    "url": "https://github-unwrapped.netlify.app/",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "nikhils4",
+    "publishedAt": "2026-12-11T15:19:34.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 22 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 88,
+    "enriched": false
+  },
+  {
+    "id": "c902ec5284da8a1e",
+    "title": "Anthropic’s Model 7 in context: Reasoning without a chain of thought, GPT-6 Astra, and the looped transformer hypothesis",
+    "url": "https://sebastianraschka.com/blog/2026/gpt-competition-math-without-chain-of-thought.html",
+    "source": "rss",
+    "sourceName": "Sebastian Raschka",
+    "publishedAt": "2026-12-11T15:15:05.000Z",
+    "fetchedAt": "2026-12-11T21:58:31.269Z",
+    "summary": "Anthropic’s Model 7 and OpenAI’s first GPT-6 Astra both made gains without chain-of-thought. What could looped transformers explain, and where does generating reasoning tokens still help?",
+    "technologies": [
+      {
+        "name": "Anthropic Claude",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      },
+      {
+        "name": "OpenAI API",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "ai",
+      "llm",
+      "reasoning",
+      "benchmarks",
+      "deep learning"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "ae985d682d1f8d8f",
+    "title": "From CAD Faces To Functions, Part 1: Using Ontologies To Capture Why Geometry Exists",
+    "url": "https://dzone.com/articles/cad-faces-to-functions-part1",
+    "source": "rss",
+    "sourceName": "DZone",
+    "author": "Shuvdeep Bhattacharya",
+    "publishedAt": "2026-12-11T15:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:26.179Z",
+    "summary": "This is Part 1 of a four-part series. Typically, Engineering Knowledge Graphs (EKGs) model part geometry and the required function(s) of that part. Unfortunately, the typical Engineering Knowledge Graph does not model the so-far unmodelled Embodiment Function Relations (EFRs) of Modeling. This article shows you a first Modeling Approach for the Modeling Embodiment Function Relations. Also included is a Running RDF, SPARQL and SHACL Example for these Modeling EFRs, which you can use and extend as needed.",
+    "technologies": [],
+    "tags": [
+      "engineering",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "dd771960aa9cfc89",
+    "title": "Easing power grid congestion",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+    "source": "rss",
+    "sourceName": "Google DeepMind Blog",
+    "publishedAt": "2026-12-11T14:59:34.000Z",
+    "fetchedAt": "2026-12-11T21:58:27.468Z",
+    "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+    "technologies": [],
+    "tags": [
+      "ai",
+      "research"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "4bb7b31a15832dad",
+    "title": "Why curated and hardened container images must be part of the software supply chain",
+    "url": "https://thenewstack.io/curated-hardened-container-images",
+    "source": "rss",
+    "sourceName": "The New Stack",
+    "author": "George Manuelian",
+    "publishedAt": "2026-12-11T14:30:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.603Z",
+    "summary": "Modern software security has a scale problem, in addition to a visibility problem. Organizations today scan container images and find The post Why curated and hardened container images must be part of the software supply chain appeared first on The New Stack.",
+    "technologies": [],
+    "tags": [
+      "cloud-native",
+      "containers",
+      "devops",
+      "security",
+      "sponsor-rapidfort",
+      "sponsored-post-contributed",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false,
+    "problem": "Modern software security has a scale problem, in addition to a visibility problem."
+  },
+  {
+    "id": "992686ace016415b",
+    "title": "Advice for new people in ML",
+    "url": "https://interconnects.ai/p/advice-for-new-people-in-ml",
+    "source": "rss",
+    "sourceName": "Interconnects",
+    "author": "Nathan Lambert",
+    "publishedAt": "2026-12-11T14:29:50.000Z",
+    "fetchedAt": "2026-12-11T21:58:31.564Z",
+    "summary": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
+    "technologies": [],
+    "tags": [
+      "ai",
+      "llm",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/7a5fb258-1c3e-401e-a072-5353219cb9c5_3182x1790.png",
+    "enriched": false
+  },
+  {
+    "id": "e524b05c97aef177",
+    "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+    "url": "https://blog.cloudflare.com/open-sourcing-infire",
+    "source": "rss",
+    "sourceName": "Cloudflare Blog",
+    "author": "Sven Sauleau",
+    "publishedAt": "2026-12-11T14:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:23.979Z",
+    "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+    "technologies": [
+      {
+        "name": "Rust",
+        "quadrant": "Languages & Frameworks",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "infra",
+      "security",
+      "ai",
+      "developers",
+      "engineering",
+      "open source",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9EA2HBFR9G2HWTERVFCYB2D.png",
+    "enriched": false,
+    "approach": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2."
+  },
+  {
     "id": "11966ebbb852a513",
     "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
     "url": "https://hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
@@ -23,6 +1207,913 @@
     "engagement": 0,
     "enriched": false,
     "approach": "1 builds on the orchestration capabilities introduced in 2."
+  },
+  {
+    "id": "c14e94585fec90c7",
+    "title": "Testing Enterprise Angular and Java Applications: Lessons From 100+ Tests",
+    "url": "https://dzone.com/articles/testing-enterprise-angular-and-java",
+    "source": "rss",
+    "sourceName": "DZone",
+    "author": "Vaishnavi Khosla",
+    "publishedAt": "2026-12-11T14:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:26.179Z",
+    "summary": "After testing 100+ Angular and Java tests, I've concluded that error handling and API boundaries matter most. Write failure cases first, pin response shapes, and fix flaky tests. However, the crucial tests turned out to be the dry ones that handled errors. The happy-path tests kept passing month after month, while a critical flow failed in production because it hit an untested error path. This was the key takeaway from writing the automated tests for an enterprise Angular and Java app.",
+    "technologies": [
+      {
+        "name": "Angular",
+        "quadrant": "Languages & Frameworks",
+        "ring": "Trial"
+      },
+      {
+        "name": "Java",
+        "quadrant": "Languages & Frameworks",
+        "ring": "Adopt"
+      }
+    ],
+    "tags": [
+      "engineering",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "b3b76dc63581b186",
+    "title": "What was your win this week??",
+    "url": "https://dev.to/devteam/what-was-your-win-this-week-l95",
+    "source": "devto",
+    "sourceName": "DEV Community",
+    "author": "Jess Lee",
+    "publishedAt": "2026-12-11T14:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:23.994Z",
+    "summary": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+    "technologies": [],
+    "tags": [
+      "weeklyretro",
+      "devto"
+    ],
+    "engagement": 159,
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqot63aoygyj5zmyi9y36.jpg",
+    "enriched": false
+  },
+  {
+    "id": "9ecf2df7ee92d77c",
+    "title": "Postgres 19: JIT Defaults Are Flip-Flopping",
+    "url": "https://snowflake.com/en/blog/engineering/postgres-19-jit-default-change",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "plaur782",
+    "publishedAt": "2026-12-11T13:56:48.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 16 comments.",
+    "technologies": [
+      {
+        "name": "PostgreSQL",
+        "quadrant": "Platforms",
+        "ring": "Adopt"
+      }
+    ],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 77,
+    "enriched": false
+  },
+  {
+    "id": "cf4d9ca11dea4a00",
+    "title": "HashiCorp hasn't updated about the breach since 44 hours",
+    "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "frostbyte64",
+    "publishedAt": "2026-12-11T13:44:03.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.458Z",
+    "summary": "Hacker News discussion with 126 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 589,
+    "enriched": false
+  },
+  {
+    "id": "2a1f997a888d193f",
+    "title": "Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",
+    "url": "https://smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "acossta",
+    "publishedAt": "2026-12-11T13:28:31.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.458Z",
+    "summary": "Hacker News discussion with 4 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 73,
+    "enriched": false
+  },
+  {
+    "id": "63e9e78e86313579",
+    "title": "A Statement from Cryptography Researchers",
+    "url": "https://cryptography-letter.ai/",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "johnwards",
+    "publishedAt": "2026-12-11T13:13:34.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.458Z",
+    "summary": "Hacker News discussion with 75 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 418,
+    "enriched": false
+  },
+  {
+    "id": "5e715b1efbbff1d2",
+    "title": "Decoding FAT12's 1.5-byte table entries by hand",
+    "url": "https://bjoern-goetz.com/articles/decoding-fat12-fat-entries",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "BjoernGoetz",
+    "publishedAt": "2026-12-11T13:11:30.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 3 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 22,
+    "enriched": false
+  },
+  {
+    "id": "fb2e73be31c20e1b",
+    "title": "Your Rollback Plan Is Too Slow: Why Feature Flags Matter",
+    "url": "https://dzone.com/articles/rollback-plan-too-slow",
+    "source": "rss",
+    "sourceName": "DZone",
+    "author": "Alex Casalboni",
+    "publishedAt": "2026-12-11T13:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:26.179Z",
+    "summary": "Two of the most mature engineering organizations on the planet went down in 2025, and you probably noticed, if you use Google Cloud and Cloudflare on a daily basis. The interesting part is that both postmortems landed on the same conclusion. In June 2025, Google Cloud had a global outage after a backend binary change propagated across the platform. Their postmortem noted that if the change had been behind a feature flag, it would have been caught in staging before it reached global impact.",
+    "technologies": [
+      {
+        "name": "Feature flags",
+        "quadrant": "Techniques",
+        "ring": "Trial"
+      },
+      {
+        "name": "Google Cloud",
+        "quadrant": "Platforms",
+        "ring": "Adopt"
+      },
+      {
+        "name": "Cloudflare",
+        "quadrant": "Platforms",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "engineering",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "c1f06581091989c2",
+    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "theorchid",
+    "publishedAt": "2026-12-11T12:28:05.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.458Z",
+    "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 3295,
+    "enriched": false
+  },
+  {
+    "id": "644516ca3d74cacb",
+    "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+    "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "notfried",
+    "publishedAt": "2026-12-11T12:16:48.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.460Z",
+    "summary": "Hacker News discussion with 155 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 698,
+    "enriched": false
+  },
+  {
+    "id": "a75b7928643af8cc",
+    "title": "How to trace multi-stage AI agent workflows with OpenTelemetry",
+    "url": "https://cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry",
+    "source": "rss",
+    "sourceName": "CNCF Blog",
+    "author": "Prasanna Bableshwar, Atlassian",
+    "publishedAt": "2026-12-11T12:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:26.931Z",
+    "summary": "A coding workflow can finish successfully after doing the same work twice. The first implementation reaches review, the reviewer asks for changes, and the agent edits the code and runs the tests again. The final result...",
+    "technologies": [
+      {
+        "name": "OpenTelemetry",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "cloud-native",
+      "blog",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "36ec871971bd65f7",
+    "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
+    "url": "https://infoq.com/news/2026/12/gitlab-19-6-ai-governance",
+    "source": "rss",
+    "sourceName": "InfoQ",
+    "author": "Craig Risi",
+    "publishedAt": "2026-12-11T12:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.981Z",
+    "summary": "GitLab has released version 19.6, introducing new capabilities across AI-assisted development, agent governance, security automation and developer productivity By Craig Risi",
+    "technologies": [
+      {
+        "name": "GitLab CI",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      },
+      {
+        "name": "AI agents",
+        "quadrant": "Techniques",
+        "ring": "Assess"
+      }
+    ],
+    "tags": [
+      "architecture",
+      "application security",
+      "ai policy",
+      "ai security",
+      "ai development",
+      "gitlab",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "7cfd2829dc542830",
+    "title": "Audit Your Agent Files",
+    "url": "https://oreilly.com/radar/audit-your-agent-files",
+    "source": "reading",
+    "sourceName": "Oreilly.com",
+    "author": "Addy Osmani",
+    "publishedAt": "2026-12-11T11:50:44.000Z",
+    "fetchedAt": "2026-12-11T21:58:27.501Z",
+    "summary": "The following article was originally published on Addy Osmani’s Elevate blog and is being republished here with the author’s permission. TL;DR: Your coding agent’s configuration has a half-life. Models improve, harnesses add capabilities, codebases change, and the instructions we wrote for an older version stay behind. Recent research finds inconsistent value from personalized skills. I […]",
+    "technologies": [],
+    "tags": [
+      "reading-list",
+      "ai agents",
+      "prompt engineering",
+      "software development",
+      "commentary"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "4c2c69aa6a0ff773",
+    "title": "Presentation: Not Just I/O: Using Async/Await for Computational Scheduling",
+    "url": "https://infoq.com/presentations/async-rust-polars",
+    "source": "rss",
+    "sourceName": "InfoQ",
+    "author": "Orson Peters",
+    "publishedAt": "2026-12-11T11:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.981Z",
+    "summary": "Orson Peters shares how Polars challenges standard systems dogma by applying async/await to compute-heavy workloads. He discusses isolating CPU and I/O into two distinct executors, implementing custom user-space scheduling primitives, and leveraging morsel-driven parallelism with LIFO task queues to maximize cache locality and achieve predictable, high-throughput data processing. By Orson Peters",
+    "technologies": [],
+    "tags": [
+      "architecture",
+      "async-await",
+      "database",
+      "concurrency",
+      "rust",
+      "performance",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false,
+    "problem": "Orson Peters shares how Polars challenges standard systems dogma by applying async/await to compute-heavy workloads.",
+    "topics": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "d46953edb1f0fcad",
+    "title": "What if a zombie apocalypse started? (a 13-year-old's guide)",
+    "url": "https://dev.to/akhourianmolkumar/what-if-a-zombie-apocalypse-started-a-13-year-olds-guide-305i",
+    "source": "devto",
+    "sourceName": "DEV Community",
+    "author": "Akhouri Anmol Kumar",
+    "publishedAt": "2026-12-11T10:42:14.000Z",
+    "fetchedAt": "2026-12-11T21:58:23.994Z",
+    "summary": "Hi everyone, it's me, the 13-year-old who should be doing homework but is instead planning for the...",
+    "technologies": [],
+    "tags": [
+      "jokes",
+      "showdev",
+      "security",
+      "watercooler",
+      "devto"
+    ],
+    "engagement": 158,
+    "enriched": false
+  },
+  {
+    "id": "5aeb44e46a6c0b4c",
+    "title": "パナソニック コネクト、SaaS共通プラットフォームの統合可観測性基盤に「Grafana Cloud」を採用",
+    "url": "https://grafana.com/blog/jp-panasonic-connect-selects-grafana-cloud-as-the-unified-observability-platform",
+    "source": "rss",
+    "sourceName": "Grafana Labs",
+    "author": "Lea Nagashima",
+    "publishedAt": "2026-12-11T10:29:14.000Z",
+    "fetchedAt": "2026-12-11T21:58:26.333Z",
+    "summary": "英語版はこちら — AIを活用したフルスタック運用の更なる高度化と、AIエージェント監視を同時に推進 — オープンな可観測性（オブザーバビリティ）クラウドを提供するGrafana Labs（日本法人：グラファナラボ日本合同会社）は本日、パナソニックコネクトが、同社のクラウドエンジニアリングセンター（CEC）が管理する共通SaaS基盤の統合オブザーバビリティプラットフォームとして、Grafana Cloudを採用したことを発表しました。パナソニックコネクトは、Grafana Cloudの導入によって本番環境と開発環境の監視基盤を一本化し、運用高度化AI「Grafana Assistant」を活用して顧客向けサービスを支えるフルスタック環境の運用を効率化します。さらに、自社SaaSに組み込むAIエージェントの監視基盤として「Grafana Cloud Agent Observability」を導入します。 採用の背景と目的 パナソニック コネクトのクラウドエンジニアリングセンター（CEC）では、同社が展開する多様な顧客向けSaaSを支える共通プラットフォームの開発・運用を担っています。 SaaSの規模拡大とサービス品質の向上、さらに積極的なAIエージェントの実装が進むなかで、「運用プロセスの高度化・自動化」「本番環境と開発環境の可観測性の一元管理」「AIエージェント固有の振る舞いや品質の可視化」が重要な課題となっていました。これらを包括的に解決し、オープンスタンダードに準拠した統合監視を実現する基盤として、Grafana Cloudが選定されました。 Grafana Cloudの選定理由・評価された3つのポイント 1. AIによるフルスタック運用の高度化（Grafana Assistant） 顧客向けサービスを支えるインフラ、Kubernetes、アプリケーションの監視と原因調査に「Grafana Assistant」を活用します。自然言語でテレメトリに問い合わせられるため、PromQLやLogQLの習熟度に左右されず、ダッシュボード作成からインシデント調査までを迅速に行えます。PoC期間中も日常的に活用され、参加エンジニアから「本当に使える」と高い評価を得ました。 2. AIエージェントそのものの可観測性（Agent Observability） 運用の高度化と並行して、自社SaaSに組み込むAIエージェントの監視にも取り組みます。「Grafana Cloud Agent…",
+    "technologies": [
+      {
+        "name": "Grafana",
+        "quadrant": "Tools",
+        "ring": "Adopt"
+      },
+      {
+        "name": "Observability",
+        "quadrant": "Techniques",
+        "ring": "Adopt"
+      },
+      {
+        "name": "Kubernetes",
+        "quadrant": "Platforms",
+        "ring": "Adopt"
+      }
+    ],
+    "tags": [
+      "observability"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "377754309bd1080b",
+    "title": "TeamCity vs. GitHub Actions: Which CI/CD Tool Fits Your Team?",
+    "url": "https://blog.jetbrains.com/teamcity/2026/12/teamcity-vs-github-actions",
+    "source": "rss",
+    "sourceName": "JetBrains Blog",
+    "author": "Olga Bedrina",
+    "publishedAt": "2026-12-11T09:00:30.000Z",
+    "fetchedAt": "2026-12-11T21:58:26.316Z",
+    "summary": "GitHub Actions is the default CI/CD tool for many teams on GitHub, and for good reason: it’s already there, it takes minutes to set up, and there’s an action for almost everything. TeamCity is a dedicated CI/CD solution from JetBrains that runs in the cloud or on your own infrastructure, and builds code from GitHub […]",
+    "technologies": [
+      {
+        "name": "Continuous delivery",
+        "quadrant": "Techniques",
+        "ring": "Adopt"
+      },
+      {
+        "name": "GitHub Actions",
+        "quadrant": "Tools",
+        "ring": "Adopt"
+      }
+    ],
+    "tags": [
+      "devtools"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "7fe621df836fa449",
+    "title": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
+    "url": "https://infoq.com/articles/architecture-as-code-finos-calm",
+    "source": "rss",
+    "sourceName": "InfoQ",
+    "author": "Akshar Prabhu Desai",
+    "publishedAt": "2026-12-11T09:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.981Z",
+    "summary": "FINOS CALM treats software architecture as versioned JSON validated by JSON Schema and Spectral rules, instead of hand-drawn diagrams that go stale. This lets AI coding agents check changes against organizational patterns and controls. Current limitations include schema authoring effort, experimental tooling, and unresolved cross-repository reference conventions. By Akshar Prabhu Desai",
+    "technologies": [
+      {
+        "name": "AI agents",
+        "quadrant": "Techniques",
+        "ring": "Assess"
+      }
+    ],
+    "tags": [
+      "architecture",
+      "agentic ai architecture",
+      "ai coding agents",
+      "large language models",
+      "json",
+      "continuous integration",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false,
+    "topics": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "48615a3175261b9f",
+    "title": "Losing a Hackathon Is Cheap: Study the Winners",
+    "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
+    "source": "devto",
+    "sourceName": "DEV Community",
+    "author": "Daniel Nwaneri",
+    "publishedAt": "2026-12-11T08:58:12.000Z",
+    "fetchedAt": "2026-12-11T21:58:23.994Z",
+    "summary": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just...",
+    "technologies": [],
+    "tags": [
+      "hackathon",
+      "ai",
+      "devjournal",
+      "career",
+      "devto"
+    ],
+    "engagement": 74,
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F70mj06icwoxipkdgdevu.jpeg",
+    "enriched": false,
+    "problem": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just..."
+  },
+  {
+    "id": "9a4edaca56c90c9e",
+    "title": "OpenFace – A permanent archive for open-source AI models",
+    "url": "https://openface.co/",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "RachelF",
+    "publishedAt": "2026-12-11T08:57:01.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.458Z",
+    "summary": "Hacker News discussion with 159 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 1106,
+    "enriched": false
+  },
+  {
+    "id": "4ca305deafd761e5",
+    "title": "Unpatched critical vulnerabilities in orjson",
+    "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+    "source": "rss",
+    "sourceName": "Simon Willison",
+    "publishedAt": "2026-12-11T08:30:19.000Z",
+    "fetchedAt": "2026-12-11T21:58:25.901Z",
+    "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the software or libraries you use depend on orjson . According to gitranks it's the 155th most popular package on PyPI, with 227 million monthly downloads. Dependents include vLLM, AutoGPT, Streamlit, DSPy and many more. Tags: json , python , security",
+    "technologies": [
+      {
+        "name": "Python",
+        "quadrant": "Languages & Frameworks",
+        "ring": "Adopt"
+      },
+      {
+        "name": "vLLM",
+        "quadrant": "Tools",
+        "ring": "Assess"
+      }
+    ],
+    "tags": [
+      "ai",
+      "python"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "e264b91ffb5b9b57",
+    "title": "Compromising Global Passport, Visa and Immigration Systems",
+    "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "matteason",
+    "publishedAt": "2026-12-11T08:17:03.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.460Z",
+    "summary": "Hacker News discussion with 156 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 742,
+    "enriched": false
+  },
+  {
+    "id": "a49d5883a10cfb8f",
+    "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
+    "url": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
+    "source": "devto",
+    "sourceName": "DEV Community",
+    "author": "Sylwia Laskowska",
+    "publishedAt": "2026-12-11T07:08:23.000Z",
+    "fetchedAt": "2026-12-11T21:58:23.993Z",
+    "summary": "Is TypeScript really a reliable tool that will protect us from all the evil in the universe? Let's...",
+    "technologies": [
+      {
+        "name": "TypeScript",
+        "quadrant": "Languages & Frameworks",
+        "ring": "Adopt"
+      }
+    ],
+    "tags": [
+      "typescript",
+      "javascript",
+      "webdev",
+      "beginners",
+      "devto"
+    ],
+    "engagement": 188,
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgixavd8ux7lg5yb6hiry.png",
+    "enriched": false
+  },
+  {
+    "id": "f41254cd83eb90ab",
+    "title": "Is your son an open source AI hacker?",
+    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "lxe",
+    "publishedAt": "2026-12-11T05:00:21.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.458Z",
+    "summary": "https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbon...",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 1428,
+    "enriched": false
+  },
+  {
+    "id": "eccf946fc529261f",
+    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "toss1",
+    "publishedAt": "2026-12-11T02:39:54.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 469 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 1844,
+    "enriched": false
+  },
+  {
+    "id": "c789f31e04e27c02",
+    "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+    "url": "https://microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026",
+    "source": "reading",
+    "sourceName": "Microsoft.com",
+    "author": "Microsoft Research Team",
+    "publishedAt": "2026-12-11T02:00:19.000Z",
+    "fetchedAt": "2026-12-11T21:59:30.161Z",
+    "summary": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year at NeurIPS, Microsoft researchers and their collaborators are sharing work spanning frontier AI capabilities, foundational research, efficiency, and real-world impact. Explore seven Microsoft papers selected for oral presentation. The post Research Shaping the Future of AI: Microsoft at NeurIPS 2026 appeared first on Microsoft Research.",
+    "technologies": [],
+    "tags": [
+      "reading-list",
+      "research blog"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "a88e0d0936ae3245",
+    "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+    "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "hackthemack",
+    "publishedAt": "2026-12-11T01:58:35.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.460Z",
+    "summary": "https:&#x2F;&#x2F;applescoop.org&#x2F;story&#x2F;anthropic-model-4-gaberil-secre...",
+    "technologies": [
+      {
+        "name": "Anthropic Claude",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 1073,
+    "enriched": false
+  },
+  {
+    "id": "e9e709dd7903baff",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "source": "rss",
+    "sourceName": "OpenAI News",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:27.409Z",
+    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "technologies": [],
+    "tags": [
+      "ai",
+      "llm",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "51f2b3cffcab07e4",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "source": "rss",
+    "sourceName": "Hugging Face Blog",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:27.442Z",
+    "summary": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "technologies": [],
+    "tags": [
+      "ai",
+      "llm",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "347d71f1c41d10e8",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "source": "rss",
+    "sourceName": "Hugging Face Blog",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:27.442Z",
+    "summary": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "technologies": [
+      {
+        "name": "Hugging Face",
+        "quadrant": "Languages & Frameworks",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "ai",
+      "llm",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "48424ae857471e28",
+    "title": "X-Act Relevant Search: A tool for understanding technical maturity",
+    "url": "https://thoughtworks.com/insights/blog/technology-strategy/x-act-relevant-search-a-tool-for-understanding-technical-maturity",
+    "source": "rss",
+    "sourceName": "ThoughtWorks Insights",
+    "author": "Samantha Molina",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:25.741Z",
+    "summary": "X-Act Relevant Search: A tool for understanding technical maturity",
+    "technologies": [],
+    "tags": [
+      "architecture",
+      "engineering",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "5368cd4279104697",
+    "title": "From calling tools to writing scripts: MCP Code Mode over an SDK",
+    "url": "https://thoughtworks.com/insights/blog/generative-ai/from-calling-tools-to-writing-scripts--mcp-code-mode-over-an-sdk",
+    "source": "rss",
+    "sourceName": "ThoughtWorks Insights",
+    "author": "Anu Soni, P Pooja, Pallavi Sinha",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:25.741Z",
+    "summary": "From calling tools to writing scripts: MCP Code Mode over an SDK",
+    "technologies": [],
+    "tags": [
+      "architecture",
+      "engineering",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "8d7e6c01585350c6",
+    "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
+    "source": "rss",
+    "sourceName": "Simon Willison",
+    "publishedAt": "2026-12-10T23:29:13.000Z",
+    "fetchedAt": "2026-12-11T21:58:25.901Z",
+    "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Here's the relevant documentation . Tags: schema-migrations , sqlite , sqlite-utils",
+    "technologies": [],
+    "tags": [
+      "ai",
+      "python"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "8cfcb627dfb8ccb6",
+    "title": "sqlite-utils 4.3",
+    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils",
+    "source": "rss",
+    "sourceName": "Simon Willison",
+    "publishedAt": "2026-12-10T23:17:18.000Z",
+    "fetchedAt": "2026-12-11T21:58:25.901Z",
+    "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-column creatures.db \\ creatures weight float --record -R is short for --record - in both cases it means that instead of applying the specified change to the database that change should instead be written to a migrations.py file. Having constructed that file, you can apply those migrations to a database like this: sqlite-utils migrate creatures.db Tags: sqlite-utils , schema-migrations , sqlite",
+    "technologies": [],
+    "tags": [
+      "ai",
+      "python"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "a3d134d1bc0435d8",
+    "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore",
+    "source": "rss",
+    "sourceName": "AWS Machine Learning Blog",
+    "author": "Ty Borrell",
+    "publishedAt": "2026-12-10T22:29:27.000Z",
+    "fetchedAt": "2026-12-11T21:58:27.918Z",
+    "summary": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the multi-tenant security and observability behind it.",
+    "technologies": [
+      {
+        "name": "AI agents",
+        "quadrant": "Techniques",
+        "ring": "Assess"
+      },
+      {
+        "name": "AWS",
+        "quadrant": "Platforms",
+        "ring": "Adopt"
+      },
+      {
+        "name": "Observability",
+        "quadrant": "Techniques",
+        "ring": "Adopt"
+      }
+    ],
+    "tags": [
+      "ai",
+      "cloud",
+      "advanced (300)",
+      "amazon bedrock",
+      "amazon bedrock agentcore",
+      "customer solutions",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false,
+    "approach": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language."
+  },
+  {
+    "id": "ce420d4a12443353",
+    "title": "MCP Won! Now What? Designing MCP Servers in 2026 (Part 2)",
+    "url": "https://infoxicator.com/just-give-them-the-tools-designing-mcp-servers-in-2026",
+    "source": "devto",
+    "sourceName": "DEV Community",
+    "author": "Ruben Casas",
+    "publishedAt": "2026-12-10T22:25:58.000Z",
+    "fetchedAt": "2026-12-11T21:58:23.995Z",
+    "summary": "This is Part 2 of the MCP Best Practices series based on my \"AgntCon + MCP Japan talk on MCP tool...",
+    "technologies": [],
+    "tags": [
+      "ai",
+      "agents",
+      "mcp",
+      "tooldesign",
+      "devto"
+    ],
+    "engagement": 24,
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg6bjzyqf8wq6rks9p9cv.png",
+    "enriched": false
+  },
+  {
+    "id": "765bba9836a1bb4f",
+    "title": "Prototype a Traceable Competitor Traffic Report for Similarweb MCP",
+    "url": "https://dzone.com/articles/traceable-ai-insights",
+    "source": "rss",
+    "sourceName": "DZone",
+    "author": "Akhil Madineni",
+    "publishedAt": "2026-12-10T22:03:04.000Z",
+    "fetchedAt": "2026-12-11T21:58:26.179Z",
+    "summary": "Competitive-intelligence agents become useful only when every conclusion can be traced back to the data that produced it. A credible implementation therefore needs more than an LLM connected to an analytics service. It needs controlled tool discovery, consistent comparison periods, schema validation, deterministic calculations, preserved raw responses, and evidence identifiers that survive all the way into the generated brief. Similarweb’s MCP server provides the standardized tool interface for this workflow, while Python remains responsible for enforcing those controls. Similarweb currently exposes its MCP service at https://mcp.similarweb.com and documents website traffic and engagement metrics including estimated visits, page views, unique visitors, bounce rate, pages per visit, and visit duration. Access depends on a Similarweb subscription with API/MCP capabilities. The target question is deliberately narrow: which of three competing sites gained traffic during the latest complete month, and what deserves investigation? A finished brief might state that a domain increased estimated visits from one complete monthly period to the next, identify the absolute and percentage…",
+    "technologies": [
+      {
+        "name": "Python",
+        "quadrant": "Languages & Frameworks",
+        "ring": "Adopt"
+      }
+    ],
+    "tags": [
+      "engineering",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "8c1be17c4ba06f76",
+    "title": "Update on the May 2026 GitHub security incident",
+    "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
+    "source": "rss",
+    "sourceName": "GitHub Blog",
+    "author": "Alexis Wales",
+    "publishedAt": "2026-12-10T22:01:44.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.002Z",
+    "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog.",
+    "technologies": [],
+    "tags": [
+      "devtools",
+      "security",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false,
+    "topics": [
+      "reliability"
+    ]
+  },
+  {
+    "id": "86761cf8babbdff4",
+    "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+    "url": "https://latent.space/p/lovable",
+    "source": "rss",
+    "sourceName": "Latent Space",
+    "author": "Latent.Space",
+    "publishedAt": "2026-12-10T21:51:50.000Z",
+    "fetchedAt": "2026-12-11T21:58:31.393Z",
+    "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+    "technologies": [],
+    "tags": [
+      "ai",
+      "agents",
+      "ai-engineering",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "image": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a26192-840d-7894-b643-ea17fb4598a3/01a26192-8792-7df2-9dc6-36b0157ff112.mp3",
+    "enriched": false,
+    "problem": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile."
+  },
+  {
+    "id": "8d1d48ee03e46f29",
+    "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+    "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs",
+    "source": "rss",
+    "sourceName": "AWS Machine Learning Blog",
+    "author": "Charles Duyk",
+    "publishedAt": "2026-12-10T21:29:28.000Z",
+    "fetchedAt": "2026-12-11T21:58:27.918Z",
+    "summary": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio over WebRTC, and connects to Nova 2.5 Sonic through Amazon Bedrock to deliver low-latency, real-time conversations.",
+    "technologies": [
+      {
+        "name": "Go",
+        "quadrant": "Languages & Frameworks",
+        "ring": "Adopt"
+      }
+    ],
+    "tags": [
+      "ai",
+      "cloud",
+      "advanced (300)",
+      "amazon interactive video service",
+      "announcements",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false,
+    "outcome": "5 Sonic through Amazon Bedrock to deliver low-latency, real-time conversations."
   },
   {
     "id": "8429f668afb77ecf",
@@ -55,7 +2146,7 @@
     "source": "github",
     "sourceName": "GitHub Trending",
     "publishedAt": "2026-12-10T20:53:49.391Z",
-    "fetchedAt": "2026-12-10T20:53:49.391Z",
+    "fetchedAt": "2026-12-11T21:58:24.008Z",
     "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
     "technologies": [],
     "tags": [
@@ -63,7 +2154,7 @@
       "github-trending",
       "open-source"
     ],
-    "engagement": 357,
+    "engagement": 673,
     "enriched": false
   },
   {
@@ -73,7 +2164,7 @@
     "source": "github",
     "sourceName": "GitHub Trending",
     "publishedAt": "2026-12-10T20:53:49.391Z",
-    "fetchedAt": "2026-12-10T20:53:49.391Z",
+    "fetchedAt": "2026-12-11T21:58:24.008Z",
     "summary": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
     "technologies": [],
     "tags": [
@@ -81,7 +2172,7 @@
       "github-trending",
       "open-source"
     ],
-    "engagement": 4,
+    "engagement": 213,
     "enriched": false
   },
   {
@@ -99,7 +2190,7 @@
       "github-trending",
       "open-source"
     ],
-    "engagement": 200,
+    "engagement": 413,
     "enriched": false,
     "outcome": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints"
   },
@@ -155,20 +2246,54 @@
     "approach": "Git repositories tend to stick around for years, but some of the platforms built around AI coding agents are creating The post Cloudflare now creates 500,000 Git repositories a day — and AI agents are driving the surge appeared first on The New Stack."
   },
   {
+    "id": "04d27e71dc96358a",
+    "title": "Bring back netbooks please",
+    "url": "https://jetgirl.art/bring-back-netbooks-please",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "speckx",
+    "publishedAt": "2026-12-10T20:48:43.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 557 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 1697,
+    "enriched": false
+  },
+  {
+    "id": "b13743b7d5594d58",
+    "title": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
+    "url": "https://bbc.com/news/articles/cvj6lg1nk2p2o",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "illidan1000",
+    "publishedAt": "2026-12-10T20:38:34.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.460Z",
+    "summary": "https:&#x2F;&#x2F;www.cnn.com&#x2F;world&#x2F;video&#x2F;netanyahu-is-ousted-as-prime...",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 1305,
+    "enriched": false
+  },
+  {
     "id": "dfbf127b40ed4d17",
-    "title": "Visualizing Code Helps a Lot",
+    "title": "Visualizing code helps a lot",
     "url": "https://robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
     "source": "hackernews",
     "sourceName": "Hacker News",
     "author": "robimoller",
     "publishedAt": "2026-12-10T20:24:57.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.783Z",
-    "summary": "Hacker News discussion with 1 comments.",
+    "fetchedAt": "2026-12-11T21:58:24.460Z",
+    "summary": "Hacker News discussion with 113 comments.",
     "technologies": [],
     "tags": [
       "hackernews"
     ],
-    "engagement": 14,
+    "engagement": 584,
     "enriched": false
   },
   {
@@ -180,7 +2305,7 @@
     "author": "gwehrli",
     "publishedAt": "2026-12-10T20:13:06.000Z",
     "fetchedAt": "2026-12-10T20:53:48.783Z",
-    "summary": "Hacker News discussion with 15 comments.",
+    "summary": "Hacker News discussion with 402 comments.",
     "technologies": [
       {
         "name": "GitLab CI",
@@ -191,7 +2316,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 114,
+    "engagement": 1570,
     "enriched": false
   },
   {
@@ -285,20 +2410,41 @@
   },
   {
     "id": "073a55148079dce8",
-    "title": "Attention (Really) Is All You Need",
+    "title": "Attention really is all you need",
     "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
     "source": "hackernews",
     "sourceName": "Hacker News",
     "author": "nick007",
     "publishedAt": "2026-12-10T20:01:47.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.783Z",
-    "summary": "Hacker News discussion with 16 comments.",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 276 comments.",
     "technologies": [],
     "tags": [
       "hackernews"
     ],
-    "engagement": 85,
+    "engagement": 1347,
     "enriched": false
+  },
+  {
+    "id": "e2bab05525ffb076",
+    "title": "Governance as Code: The Missing Layer in Automated Incident Response",
+    "url": "https://dzone.com/articles/governance-as-code",
+    "source": "rss",
+    "sourceName": "DZone",
+    "author": "Srihari Pakalapati",
+    "publishedAt": "2026-12-10T20:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:26.179Z",
+    "summary": "Modern security operations centers (SOCs) do not suffer from a detection deficit. A typical mid-size enterprise ingests tens of thousands of findings every month across endpoint detection and response (EDR) agents, network sensors, cloud threat detection services, identity providers, and application logs. Yet while detection tooling has matured dramatically, the workflow that follows detection has not. When an attacker obtains a leaked credential or initial foothold, they need only minutes to achieve data staging, persistence, or lateral movement. Meanwhile, the defender's post-detection path is typically bogged down by human swivel-chair triage, cross-team ticket handoffs, and just-in-time approval hunting-stretching containment from minutes into hours. Derived from a production deployment at a large consumer marketplace operator, the Signal-Decision-Action-Collaboration (SDAC) reference architecture provides a vendor-neutral blueprint to automate the detection-to-containment pipeline.",
+    "technologies": [],
+    "tags": [
+      "engineering",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false,
+    "topics": [
+      "reliability"
+    ]
   },
   {
     "id": "7fe7068339a21295",
@@ -319,19 +2465,19 @@
   },
   {
     "id": "d1cb2b766bceb517",
-    "title": "Worst. Car Rental. Ever.",
+    "title": "Worst Car Rental Ever",
     "url": "https://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
     "source": "hackernews",
     "sourceName": "Hacker News",
     "author": "lisper",
     "publishedAt": "2026-12-10T19:44:36.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.783Z",
-    "summary": "Hacker News discussion with 13 comments.",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 423 comments.",
     "technologies": [],
     "tags": [
       "hackernews"
     ],
-    "engagement": 94,
+    "engagement": 1538,
     "enriched": false
   },
   {
@@ -351,7 +2497,7 @@
       "ai",
       "devto"
     ],
-    "engagement": 21,
+    "engagement": 76,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9d65jcki5n0s7onlqe7z.png",
     "enriched": false,
     "problem": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge!"
@@ -437,19 +2583,19 @@
   },
   {
     "id": "de151d7d8f6f6349",
-    "title": "The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]",
+    "title": "The vulnerability flood is 40 years of technical debt [pdf]",
     "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
     "source": "hackernews",
     "sourceName": "Hacker News",
     "author": "u1hcw9nx",
     "publishedAt": "2026-12-10T19:17:07.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.783Z",
-    "summary": "Hacker News discussion with 64 comments.",
+    "fetchedAt": "2026-12-11T21:58:24.460Z",
+    "summary": "Hacker News discussion with 236 comments.",
     "technologies": [],
     "tags": [
       "hackernews"
     ],
-    "engagement": 214,
+    "engagement": 849,
     "enriched": false
   },
   {
@@ -557,6 +2703,30 @@
     "enriched": false
   },
   {
+    "id": "ae4087842faf0c56",
+    "title": "Mediocre AI?",
+    "url": "https://dzone.com/articles/mediocre-ai-test",
+    "source": "rss",
+    "sourceName": "DZone",
+    "author": "Stefan Wolpers",
+    "publishedAt": "2026-12-10T19:00:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:26.179Z",
+    "summary": "TL;DR: Your Colleague Judge It by the Free Versions Thesis: The verdict “mediocre AI” usually rests on the free versions of ChatGPT or Claude, which are deliberately limited; this article explains why, what paid plans show today, and how agile practitioners test AI on real work. Ask a colleague who dismisses AI as a statistical parrot with glorified autocomplete which version they tested and when; the answer is something like “the free one” and “last year, I think.” That verdict says more about the sample than about the technology, and as a practitioner with career ambitions, you cannot afford to borrow it. Spend at least $20 a month on ChatGPT or Claude, write down beforehand what a good result looks like, and judge AI by what a paid plan does with your own work, including the time it takes you to check the result.",
+    "technologies": [
+      {
+        "name": "Anthropic Claude",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "engineering",
+      "reading-list"
+    ],
+    "engagement": 0,
+    "enriched": false
+  },
+  {
     "id": "9a54030e7cf3ff27",
     "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
     "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context",
@@ -624,6 +2794,40 @@
       "hackernews"
     ],
     "engagement": 49,
+    "enriched": false
+  },
+  {
+    "id": "0b1aaafbbc2e0b45",
+    "title": "Evangelion UI",
+    "url": "https://ff.bio/ui/evangelion",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "frownyface",
+    "publishedAt": "2026-12-10T18:28:53.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 186 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 1404,
+    "enriched": false
+  },
+  {
+    "id": "7018d27e32e36124",
+    "title": "Private equity is making pet care worse, vets and owners say",
+    "url": "https://berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "anigbrowl",
+    "publishedAt": "2026-12-10T18:25:25.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 439 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 1473,
     "enriched": false
   },
   {
@@ -943,7 +3147,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 620,
+    "engagement": 1161,
     "enriched": false
   },
   {
@@ -1693,6 +3897,34 @@
     "enriched": false
   },
   {
+    "id": "38e72051ff0a622e",
+    "title": "Which Three Cypress Tests Would You Keep for Checkout?",
+    "url": "https://dev.to/gde/which-three-cypress-tests-would-you-keep-for-checkout-233m",
+    "source": "devto",
+    "sourceName": "DEV Community",
+    "author": "Raju Dandigam",
+    "publishedAt": "2026-12-10T14:58:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:23.994Z",
+    "summary": "Four travelers got a receipt headed Reservation created. Only one had the booking I would want to...",
+    "technologies": [
+      {
+        "name": "Cypress",
+        "quadrant": "Tools",
+        "ring": "Trial"
+      }
+    ],
+    "tags": [
+      "cypress",
+      "testing",
+      "webdev",
+      "typescript",
+      "devto"
+    ],
+    "engagement": 37,
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjv0fg78glbxvv5ak62i1.jpg",
+    "enriched": false
+  },
+  {
     "id": "42fa442230972366",
     "title": "Your test suite got outpaced by AI coding agents: Here is how to catch up.",
     "url": "https://thenewstack.io/ai-agents-outpacing-testing",
@@ -2040,13 +4272,13 @@
     "sourceName": "Hacker News",
     "author": "theanonymousone",
     "publishedAt": "2026-12-10T12:50:21.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.784Z",
-    "summary": "Hacker News discussion with 78 comments.",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 107 comments.",
     "technologies": [],
     "tags": [
       "hackernews"
     ],
-    "engagement": 698,
+    "engagement": 963,
     "enriched": false
   },
   {
@@ -2067,6 +4299,27 @@
     "enriched": false
   },
   {
+    "id": "fe08f0861446c86c",
+    "title": "Conway's Law",
+    "url": "https://dev.to/linkbenjamin/conways-law-4d5k",
+    "source": "devto",
+    "sourceName": "DEV Community",
+    "author": "Ben Link",
+    "publishedAt": "2026-12-10T12:30:00.000Z",
+    "fetchedAt": "2026-12-11T21:58:23.995Z",
+    "summary": "Hey friends! Today on The Adventures of Blink, we continue our series on Software Engineering Laws...",
+    "technologies": [],
+    "tags": [
+      "leadership",
+      "management",
+      "software",
+      "devto"
+    ],
+    "engagement": 5,
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0jrdcamlj5krmrwozf90.png",
+    "enriched": false
+  },
+  {
     "id": "ddffae9075aa9efd",
     "title": "You don't have to want to be a developer to build something anymore 🛠️",
     "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
@@ -2074,7 +4327,7 @@
     "sourceName": "DEV Community",
     "author": "Lauren Lee👩🏼‍💻",
     "publishedAt": "2026-12-10T12:21:02.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.488Z",
+    "fetchedAt": "2026-12-11T21:58:23.993Z",
     "summary": "Hi friends! A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
     "technologies": [],
     "tags": [
@@ -2084,7 +4337,7 @@
       "beginners",
       "devto"
     ],
-    "engagement": 25,
+    "engagement": 62,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8jgz9j5rng5zraajot38.png",
     "enriched": false
   },
@@ -2102,7 +4355,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 4152,
+    "engagement": 4843,
     "enriched": false
   },
   {
@@ -2147,9 +4400,28 @@
       }
     ],
     "tags": [
-      "reading-list"
+      "reading-list",
+      "ai",
+      "llm"
     ],
     "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "44069697f93425cb",
+    "title": "DeepSeek weighs $250B IPO, filing by February",
+    "url": "https://reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "ftchd",
+    "publishedAt": "2026-12-10T11:40:19.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.458Z",
+    "summary": "Hacker News discussion with 431 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 1294,
     "enriched": false
   },
   {
@@ -2231,6 +4503,23 @@
     "enriched": false
   },
   {
+    "id": "1ee24c0409ba7d2f",
+    "title": "New Danish social network Theta reaches 86k users in two days",
+    "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "qznc",
+    "publishedAt": "2026-12-10T11:14:54.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 456 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 1899,
+    "enriched": false
+  },
+  {
     "id": "36e80fd692010bb2",
     "title": "Proton takes on Claude Code with Lumo Code, a “privacy-first” open-source coding agent",
     "url": "https://thenewstack.io/proton-lumo-code-privacy",
@@ -2292,24 +4581,7 @@
       "performance",
       "devto"
     ],
-    "engagement": 22,
-    "enriched": false
-  },
-  {
-    "id": "b7398cce8ec4b06c",
-    "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
-    "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework",
-    "source": "rss",
-    "sourceName": "Google Cloud Blog",
-    "publishedAt": "2026-12-10T11:00:00.000Z",
-    "fetchedAt": "2026-12-10T20:53:50.174Z",
-    "summary": "Written by: Chris Eastwood, Jayson Frost, John Palmisano, Mike Hunhoff, Mike Stokkel, Nicole JeNaye, Paul Tarter, Tufail Ahmed Introduction Between July 2025 and July 2026, Google Threat Intelligence Group (GTIG) and Mandiant Consulting investigated multiple months-long intrusions conducted by a suspected People’s Republic of China (PRC)-nexus cyber espionage cluster PLUME CASTLE (formerly tracked as UNC6851). These operations showcase some of the most technically disciplined, low-footprint espionage tradecraft GTIG has observed from a PRC-nexus actor. In addition to exploiting a zero-day vulnerability, PLUME CASTLE’s campaigns are highly persistent; standard patching or rebooting alone will not evict the threat actor once access is established. Identified intrusions targeted telecommunications, aerospace, and other organizations in North America and Europe. The stealthy tradecraft, long-term access, and theft of data including intellectual property from select targets suggest that the threat group’s primary motivation is intelligence gathering, rather than financially motivated cyber crime. Rather than relying on off-the-shelf post-exploitation frameworks or disk-resident…",
-    "technologies": [],
-    "tags": [
-      "cloud",
-      "threat intelligence"
-    ],
-    "engagement": 0,
+    "engagement": 27,
     "enriched": false
   },
   {
@@ -2320,7 +4592,7 @@
     "sourceName": "DEV Community",
     "author": "Klaudia Grzondziel",
     "publishedAt": "2026-12-10T10:48:11.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.488Z",
+    "fetchedAt": "2026-12-11T21:58:23.994Z",
     "summary": "Recently I've been writing about quite serious topics, and I felt like writing something lighter for...",
     "technologies": [],
     "tags": [
@@ -2330,8 +4602,30 @@
       "jokes",
       "devto"
     ],
-    "engagement": 94,
+    "engagement": 134,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4cb1h1yfma8k8fqcom6v.jpeg",
+    "enriched": false
+  },
+  {
+    "id": "0b72dfaf8c86fdb0",
+    "title": "I'm 13 and I'm building my first C++ app 🥹",
+    "url": "https://dev.to/akhourianmolkumar/im-13-and-im-building-my-first-c-app-1pp3",
+    "source": "devto",
+    "sourceName": "DEV Community",
+    "author": "Akhouri Anmol Kumar",
+    "publishedAt": "2026-12-10T10:39:05.000Z",
+    "fetchedAt": "2026-12-11T21:58:23.994Z",
+    "summary": "Hi everyone!! 👋 I'm Anmol Akhouri, I'm 13 years old, and today I want to tell you something that is...",
+    "technologies": [],
+    "tags": [
+      "cpp",
+      "showdev",
+      "beginners",
+      "opensource",
+      "devto"
+    ],
+    "engagement": 270,
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzmk6kn0q2mkfqcpe32v0.png",
     "enriched": false
   },
   {
@@ -2361,10 +4655,27 @@
       "reading-list",
       "hackernews"
     ],
-    "engagement": 2162,
+    "engagement": 2635,
     "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZCXZ0MWQ85DAKYE14RSP.png",
     "enriched": false,
     "problem": "We are making this announcement now to try to raise awareness of the issue and minimize disruption."
+  },
+  {
+    "id": "b7398cce8ec4b06c",
+    "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework",
+    "source": "rss",
+    "sourceName": "Google Cloud Blog",
+    "publishedAt": "2026-12-10T10:00:00.000Z",
+    "fetchedAt": "2026-12-10T20:53:50.174Z",
+    "summary": "Written by: Chris Eastwood, Jayson Frost, John Palmisano, Mike Hunhoff, Mike Stokkel, Nicole JeNaye, Paul Tarter, Tufail Ahmed Introduction Between July 2025 and July 2026, Google Threat Intelligence Group (GTIG) and Mandiant Consulting investigated multiple months-long intrusions conducted by a suspected People’s Republic of China (PRC)-nexus cyber espionage cluster PLUME CASTLE (formerly tracked as UNC6851). These operations showcase some of the most technically disciplined, low-footprint espionage tradecraft GTIG has observed from a PRC-nexus actor. In addition to exploiting a zero-day vulnerability, PLUME CASTLE’s campaigns are highly persistent; standard patching or rebooting alone will not evict the threat actor once access is established. Identified intrusions targeted telecommunications, aerospace, and other organizations in North America and Europe. The stealthy tradecraft, long-term access, and theft of data including intellectual property from select targets suggest that the threat group’s primary motivation is intelligence gathering, rather than financially motivated cyber crime. Rather than relying on off-the-shelf post-exploitation frameworks or disk-resident…",
+    "technologies": [],
+    "tags": [
+      "cloud",
+      "threat intelligence"
+    ],
+    "engagement": 0,
+    "enriched": false
   },
   {
     "id": "87668961efaf9bab",
@@ -2374,7 +4685,7 @@
     "sourceName": "DEV Community",
     "author": "xulingfeng",
     "publishedAt": "2026-12-10T09:36:13.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.488Z",
+    "fetchedAt": "2026-12-11T21:58:23.994Z",
     "summary": "The 36 Stratagems: Beyond the Final Page An invitation from The Third Cup to readers who...",
     "technologies": [],
     "tags": [
@@ -2384,7 +4695,7 @@
       "writing",
       "devto"
     ],
-    "engagement": 154,
+    "engagement": 205,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F35jc5iz0ivsghnnp5roh.png",
     "enriched": false
   },
@@ -2508,7 +4819,7 @@
     "sourceName": "DEV Community",
     "author": "Daniel Balcarek",
     "publishedAt": "2026-12-10T08:02:14.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.488Z",
+    "fetchedAt": "2026-12-11T21:58:23.994Z",
     "summary": "Recently, I've seen a few posts about unit testing in the AI age, and I've also spoken with several...",
     "technologies": [],
     "tags": [
@@ -2518,7 +4829,7 @@
       "discuss",
       "devto"
     ],
-    "engagement": 156,
+    "engagement": 286,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7djg1qj9yd2pl6mxgp66.png",
     "enriched": false
   },
@@ -2540,7 +4851,9 @@
     ],
     "tags": [
       "reading-list",
-      "research"
+      "research",
+      "ai",
+      "llm"
     ],
     "engagement": 0,
     "enriched": false
@@ -2597,13 +4910,13 @@
     "sourceName": "Hacker News",
     "author": "jeswin",
     "publishedAt": "2026-12-10T04:39:10.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.784Z",
-    "summary": "Hacker News discussion with 169 comments.",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 187 comments.",
     "technologies": [],
     "tags": [
       "hackernews"
     ],
-    "engagement": 832,
+    "engagement": 897,
     "enriched": false
   },
   {
@@ -2620,7 +4933,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 1065,
+    "engagement": 1140,
     "enriched": false
   },
   {
@@ -2900,7 +5213,7 @@
     "sourceName": "DEV Community",
     "author": "Debbie O'Brien",
     "publishedAt": "2026-12-09T21:53:34.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.488Z",
+    "fetchedAt": "2026-12-11T21:58:23.994Z",
     "summary": "Episode 3 of my show: another rejection, why I think hiring is all about people right now, and what helps me keep going.",
     "technologies": [],
     "tags": [
@@ -2910,7 +5223,7 @@
       "podcast",
       "devto"
     ],
-    "engagement": 15,
+    "engagement": 16,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwvz7j7ea50e1e55l1150.png",
     "enriched": false
   },
@@ -2928,7 +5241,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 1151,
+    "engagement": 1200,
     "enriched": false
   },
   {
@@ -2945,7 +5258,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 1405,
+    "engagement": 1475,
     "enriched": false
   },
   {
@@ -2956,7 +5269,7 @@
     "sourceName": "DEV Community",
     "author": "Antonio",
     "publishedAt": "2026-12-09T21:11:18.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.488Z",
+    "fetchedAt": "2026-12-11T21:58:23.994Z",
     "summary": "After two blocked accounts, BeeLadybug is finally live on WordPress.org, and I got my Plugin Developer badge 🐝",
     "technologies": [],
     "tags": [
@@ -2966,7 +5279,7 @@
       "devjournal",
       "devto"
     ],
-    "engagement": 151,
+    "engagement": 170,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ld2xvzasy38f3hm1gmf.png",
     "enriched": false
   },
@@ -3081,7 +5394,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 1175,
+    "engagement": 1227,
     "enriched": false
   },
   {
@@ -3751,7 +6064,7 @@
       "github-trending",
       "open-source"
     ],
-    "engagement": 845,
+    "engagement": 1555,
     "enriched": false
   },
   {
@@ -3790,7 +6103,7 @@
       "github-trending",
       "open-source"
     ],
-    "engagement": 438,
+    "engagement": 469,
     "enriched": false
   },
   {
@@ -3848,7 +6161,7 @@
     "source": "github",
     "sourceName": "GitHub Trending",
     "publishedAt": "2026-12-09T18:58:08.172Z",
-    "fetchedAt": "2026-12-10T20:53:49.391Z",
+    "fetchedAt": "2026-12-11T21:58:24.008Z",
     "summary": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
     "technologies": [],
     "tags": [
@@ -3856,7 +6169,7 @@
       "github-trending",
       "open-source"
     ],
-    "engagement": 1193,
+    "engagement": 1312,
     "enriched": false
   },
   {
@@ -3866,7 +6179,7 @@
     "source": "github",
     "sourceName": "GitHub Trending",
     "publishedAt": "2026-12-09T18:58:08.172Z",
-    "fetchedAt": "2026-12-10T20:53:49.391Z",
+    "fetchedAt": "2026-12-11T21:58:24.008Z",
     "summary": "Hindsight: Agent Memory That Learns",
     "technologies": [],
     "tags": [
@@ -3918,7 +6231,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 2392,
+    "engagement": 2495,
     "enriched": false
   },
   {
@@ -4007,7 +6320,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 749,
+    "engagement": 774,
     "enriched": false
   },
   {
@@ -4041,7 +6354,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 2300,
+    "engagement": 2390,
     "enriched": false
   },
   {
@@ -4051,7 +6364,7 @@
     "source": "rss",
     "sourceName": "LangChain Blog",
     "publishedAt": "2026-12-09T18:13:27.000Z",
-    "fetchedAt": "2026-12-10T20:53:52.612Z",
+    "fetchedAt": "2026-12-11T21:58:27.421Z",
     "summary": "LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or self-hosted.",
     "technologies": [],
     "tags": [
@@ -4282,7 +6595,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 1302,
+    "engagement": 1321,
     "enriched": false
   },
   {
@@ -4370,7 +6683,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 850,
+    "engagement": 882,
     "enriched": false
   },
   {
@@ -4691,7 +7004,7 @@
       "testing",
       "devto"
     ],
-    "engagement": 97,
+    "engagement": 125,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F05jbyydz1y3ep9wi8zwz.png",
     "enriched": false
   },
@@ -4722,6 +7035,23 @@
       "reading-list"
     ],
     "engagement": 0,
+    "enriched": false
+  },
+  {
+    "id": "a48cdf31cc69cf7b",
+    "title": "The Oscillating Pendulum Is Bamboozling",
+    "url": "https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "crescit_eundo",
+    "publishedAt": "2026-12-09T15:27:15.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 4 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 49,
     "enriched": false
   },
   {
@@ -4772,7 +7102,7 @@
       "programming",
       "devto"
     ],
-    "engagement": 156,
+    "engagement": 184,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcdfd0rf7mzfz6xr8ayj1.gif",
     "enriched": false
   },
@@ -4864,13 +7194,13 @@
     "sourceName": "Hacker News",
     "author": "goatley",
     "publishedAt": "2026-12-09T14:59:58.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.784Z",
-    "summary": "Hacker News discussion with 195 comments.",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 203 comments.",
     "technologies": [],
     "tags": [
       "hackernews"
     ],
-    "engagement": 985,
+    "engagement": 1010,
     "enriched": false
   },
   {
@@ -4897,7 +7227,7 @@
       "observability",
       "devto"
     ],
-    "engagement": 40,
+    "engagement": 41,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Foz58gkmzoulwbfp8q82v.jpg",
     "enriched": false
   },
@@ -4996,7 +7326,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 2381,
+    "engagement": 2429,
     "enriched": false
   },
   {
@@ -5194,7 +7524,7 @@
     "sourceName": "DEV Community",
     "author": "Julien Avezou",
     "publishedAt": "2026-12-09T13:30:00.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.488Z",
+    "fetchedAt": "2026-12-11T21:58:23.993Z",
     "summary": "Hey DEV community! My name is Julien. I post here regularly, sharing my latest experiments and...",
     "technologies": [],
     "tags": [
@@ -5204,7 +7534,7 @@
       "discuss",
       "devto"
     ],
-    "engagement": 145,
+    "engagement": 149,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F34vqht4k2hnvngbhde7w.jpg",
     "enriched": false
   },
@@ -5369,6 +7699,29 @@
     ],
     "engagement": 0,
     "enriched": false
+  },
+  {
+    "id": "2528ae6b1bce8978",
+    "title": "Coinbase's candle said the high was $47,624.91. Someone had just paid $47,630.33.",
+    "url": "https://dev.to/wst2002rk/coinbases-candle-said-the-high-was-4762491-someone-had-just-paid-4763033-27ja",
+    "source": "devto",
+    "sourceName": "DEV Community",
+    "author": "Wageesha Tripathi",
+    "publishedAt": "2026-12-09T12:00:22.000Z",
+    "fetchedAt": "2026-12-11T21:58:23.995Z",
+    "summary": "This is a submission for the MLH x DEV Writing Challenge What I Built It was 2 AM in...",
+    "technologies": [],
+    "tags": [
+      "mlhacks",
+      "devchallenge",
+      "hackathon",
+      "postgres",
+      "devto"
+    ],
+    "engagement": 93,
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F50x75zfs5y0gwrmwkirq.jpg",
+    "enriched": false,
+    "problem": "This is a submission for the MLH x DEV Writing Challenge What I Built It was 2 AM in..."
   },
   {
     "id": "d1ace25c07a248d1",
@@ -5570,7 +7923,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 886,
+    "engagement": 907,
     "enriched": false,
     "problem": "In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing technical articles for engineers, stakeholders and other more general readers."
   },
@@ -5609,7 +7962,7 @@
     "sourceName": "DEV Community",
     "author": "Daniel Nwaneri",
     "publishedAt": "2026-12-09T09:06:38.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.488Z",
+    "fetchedAt": "2026-12-11T21:58:23.994Z",
     "summary": "\"Hey, how long will it take you to audit twenty open source repositories against the PR history on...",
     "technologies": [],
     "tags": [
@@ -5619,7 +7972,7 @@
       "programming",
       "devto"
     ],
-    "engagement": 128,
+    "engagement": 139,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffzdafzqb2wg17ox7oj2s.jpg",
     "enriched": false
   },
@@ -5776,6 +8129,23 @@
     "enriched": false
   },
   {
+    "id": "e5fdbc7b6884b883",
+    "title": "Tensordyne is making AI more efficient using logarithms",
+    "url": "https://zach.be/p/tensordyne-is-making-ai-compute-more",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "JumpCrisscross",
+    "publishedAt": "2026-12-09T06:11:44.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.458Z",
+    "summary": "Hacker News discussion with 13 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 106,
+    "enriched": false
+  },
+  {
     "id": "1a7155e62889a2db",
     "title": "datasette 1.0a48",
     "url": "https://simonwillison.net/2026/Dec/9/datasette",
@@ -5807,7 +8177,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 1029,
+    "engagement": 1049,
     "enriched": false
   },
   {
@@ -5852,7 +8222,7 @@
     "sourceName": "DEV Community",
     "author": "csm",
     "publishedAt": "2026-12-09T03:58:37.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.489Z",
+    "fetchedAt": "2026-12-11T21:58:23.995Z",
     "summary": "I want to share a small story behind my name csm (yeah not real name). I use it almost everywhere. A...",
     "technologies": [],
     "tags": [
@@ -5860,7 +8230,7 @@
       "watercooler",
       "devto"
     ],
-    "engagement": 169,
+    "engagement": 180,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F16k2uzuu14jusx4ikoep.jpg",
     "enriched": false
   },
@@ -5884,7 +8254,7 @@
     "tags": [
       "hackernews"
     ],
-    "engagement": 1205,
+    "engagement": 1214,
     "enriched": false
   },
   {
@@ -5895,7 +8265,7 @@
     "sourceName": "DEV Community",
     "author": "xulingfeng",
     "publishedAt": "2026-12-09T03:01:29.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.488Z",
+    "fetchedAt": "2026-12-11T21:58:23.994Z",
     "summary": "A little look back at the people who stopped by, the stories they shared, and the seats still...",
     "technologies": [],
     "tags": [
@@ -5905,7 +8275,7 @@
       "writing",
       "devto"
     ],
-    "engagement": 197,
+    "engagement": 198,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2xujw99sdf3xhlactg1n.png",
     "enriched": false
   },
@@ -5967,7 +8337,7 @@
     "sourceName": "DEV Community",
     "author": "Shubham",
     "publishedAt": "2026-12-09T01:44:41.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.489Z",
+    "fetchedAt": "2026-12-11T21:58:23.995Z",
     "summary": "The developer agent never runs the tests. It builds the whole ticket, checks its diff for stubs, hands the change to QA, and stops with BLOCKED after the same…",
     "technologies": [],
     "tags": [
@@ -5977,7 +8347,7 @@
       "productivity",
       "devto"
     ],
-    "engagement": 250,
+    "engagement": 272,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fad939518-c78a-4df3-9cdb-022f5f355bf5%2Fpublic",
     "enriched": false
   },
@@ -6310,6 +8680,50 @@
       "hackernews"
     ],
     "engagement": 57,
+    "enriched": false
+  },
+  {
+    "id": "3d7d165c8bcf2d91",
+    "title": "Stop hand-tuning your agent's prompts. Let Gear evolve the harness.",
+    "url": "https://dev.to/lcanady/stop-hand-tuning-your-agents-prompts-let-gear-evolve-the-harness-198n",
+    "source": "devto",
+    "sourceName": "DEV Community",
+    "author": "Lem Canady",
+    "publishedAt": "2026-12-08T20:35:10.000Z",
+    "fetchedAt": "2026-12-11T21:58:23.995Z",
+    "summary": "Everyone building agents has been here. The model is fine. The demo works. Then you point it at real...",
+    "technologies": [],
+    "tags": [
+      "ai",
+      "agents",
+      "opensource",
+      "llm",
+      "devto"
+    ],
+    "engagement": 10,
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxoa96yiu8a8wsp2pg7z0.png",
+    "enriched": false
+  },
+  {
+    "id": "3aa44229fe76dd4a",
+    "title": "🫣️ Losing to the Terminal: Situational Executions 🤣️",
+    "url": "https://dev.to/annavi11arrea1/losing-to-the-terminal-situational-executions-3cd9",
+    "source": "devto",
+    "sourceName": "DEV Community",
+    "author": "Anna Villarreal",
+    "publishedAt": "2026-12-08T20:14:28.000Z",
+    "fetchedAt": "2026-12-11T21:58:23.995Z",
+    "summary": "I was working my way through a lab on HTB, and at the very last part of the module, there was a lab...",
+    "technologies": [],
+    "tags": [
+      "bash",
+      "cli",
+      "php",
+      "python",
+      "devto"
+    ],
+    "engagement": 52,
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxcf64oyfoj7x02u8pkm0.jpg",
     "enriched": false
   },
   {
@@ -7399,7 +9813,7 @@
       "webdev",
       "devto"
     ],
-    "engagement": 95,
+    "engagement": 101,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fis6gdpcpyksfqt2k5esz.jpg",
     "enriched": false
   },
@@ -8132,7 +10546,7 @@
     "sourceName": "DEV Community",
     "author": "Yonka Ivanova",
     "publishedAt": "2026-12-08T13:11:11.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.489Z",
+    "fetchedAt": "2026-12-11T21:58:23.995Z",
     "summary": "A reflection on how AI is changing hackathons, what competitions should reward, and whether their...",
     "technologies": [],
     "tags": [
@@ -8142,7 +10556,7 @@
       "community",
       "devto"
     ],
-    "engagement": 52,
+    "engagement": 55,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz8uzu3xxeb8jryzgslln.png",
     "enriched": false
   },
@@ -8277,7 +10691,7 @@
     "sourceName": "DEV Community",
     "author": "Harsh",
     "publishedAt": "2026-12-08T12:07:35.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.489Z",
+    "fetchedAt": "2026-12-11T21:58:23.995Z",
     "summary": "Let's play a game. 🎮 Imagine your AI assistant has full access to your repo. It's fast, it's...",
     "technologies": [],
     "tags": [
@@ -8287,7 +10701,7 @@
       "career",
       "devto"
     ],
-    "engagement": 184,
+    "engagement": 194,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fknhgzo57ibcbtmcg84rm.png",
     "enriched": false
   },
@@ -8383,7 +10797,7 @@
     "sourceName": "DEV Community",
     "author": "Hanzla Baig",
     "publishedAt": "2026-12-08T11:25:11.000Z",
-    "fetchedAt": "2026-12-09T18:58:07.183Z",
+    "fetchedAt": "2026-12-11T21:58:23.995Z",
     "summary": "A few months ago I started The Startup Café as an organization here on DEV. I wanted a friendly...",
     "technologies": [],
     "tags": [
@@ -8393,7 +10807,7 @@
       "frontend",
       "devto"
     ],
-    "engagement": 100,
+    "engagement": 101,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh0hgzm1bbm6gi5e1blmj.png",
     "enriched": false
   },
@@ -8405,7 +10819,7 @@
     "sourceName": "DEV Community",
     "author": "CatNight A",
     "publishedAt": "2026-12-08T10:07:41.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.488Z",
+    "fetchedAt": "2026-12-11T21:58:23.994Z",
     "summary": "Everyone says anyone can code now. Nobody talks about what happens 20 minutes later, when the app...",
     "technologies": [],
     "tags": [
@@ -8415,7 +10829,7 @@
       "beginners",
       "devto"
     ],
-    "engagement": 230,
+    "engagement": 234,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqcvz6ntx2bzdy3d12z4k.jpg",
     "enriched": false
   },
@@ -8640,7 +11054,7 @@
     "sourceName": "DEV Community",
     "author": "Maame Afua A. P. Fordjour",
     "publishedAt": "2026-12-08T06:24:53.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.487Z",
+    "fetchedAt": "2026-12-11T21:58:23.993Z",
     "summary": "Last week I went to a tech meetup in London. You know the type. Free pizza, lanyards, a talk you half...",
     "technologies": [],
     "tags": [
@@ -8650,7 +11064,7 @@
       "watercooler",
       "devto"
     ],
-    "engagement": 518,
+    "engagement": 617,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsbandpc7nmlah5k2g8oc.jpg",
     "enriched": false
   },
@@ -9171,7 +11585,7 @@
     "sourceName": "DEV Community",
     "author": "Alicia Marianne Gonçalves",
     "publishedAt": "2026-12-07T20:52:40.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.488Z",
+    "fetchedAt": "2026-12-11T21:58:23.994Z",
     "summary": "Nowadays there are a lot of tools to help teams check the quality of the code they are building, and...",
     "technologies": [],
     "tags": [
@@ -9181,7 +11595,7 @@
       "devops",
       "devto"
     ],
-    "engagement": 83,
+    "engagement": 86,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhlpawwbotmb5qhjdqyuu.png",
     "enriched": false
   },
@@ -9291,6 +11705,23 @@
       "hackernews"
     ],
     "engagement": 750,
+    "enriched": false
+  },
+  {
+    "id": "25a51f0054bde129",
+    "title": "I'm back to daily-driving a BlackBerry, kind of",
+    "url": "https://scd31.com/posts/daily-driving-a-blackberry-again",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "evakhoury",
+    "publishedAt": "2026-12-07T19:03:04.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.458Z",
+    "summary": "Hacker News discussion with 60 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 236,
     "enriched": false
   },
   {
@@ -10664,7 +13095,7 @@
     "sourceName": "DEV Community",
     "author": "FrancisTRᴅᴇᴠ",
     "publishedAt": "2026-12-07T15:10:45.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.488Z",
+    "fetchedAt": "2026-12-11T21:58:23.993Z",
     "summary": "Hello everyone! Some of you may already seen the message of the status of our...",
     "technologies": [],
     "tags": [
@@ -10674,7 +13105,7 @@
       "showdev",
       "devto"
     ],
-    "engagement": 197,
+    "engagement": 216,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F56pz7jx3wos52f74f9z7.jpg",
     "enriched": false
   },
@@ -10710,7 +13141,7 @@
     "sourceName": "DEV Community",
     "author": "Raju Dandigam",
     "publishedAt": "2026-12-07T14:55:00.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.489Z",
+    "fetchedAt": "2026-12-11T21:58:23.994Z",
     "summary": "Two event briefs pass through the same browser AI feature. The first mentions a venue and date. The...",
     "technologies": [],
     "tags": [
@@ -10720,7 +13151,7 @@
       "performance",
       "devto"
     ],
-    "engagement": 105,
+    "engagement": 108,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4sqlbt8ffb5dy9v88lef.jpg",
     "enriched": false
   },
@@ -10858,7 +13289,7 @@
       "programming",
       "devto"
     ],
-    "engagement": 44,
+    "engagement": 45,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8rrrow81nmaiwjx3gtcm.png",
     "enriched": false
   },
@@ -10935,6 +13366,23 @@
     "enriched": false
   },
   {
+    "id": "ad8ab30bcfe65d09",
+    "title": "The Ups and Downs of Robot Sounds",
+    "url": "https://spectrum.ieee.org/robot-sounds",
+    "source": "hackernews",
+    "sourceName": "Hacker News",
+    "author": "SamuraiLion",
+    "publishedAt": "2026-12-07T13:33:25.000Z",
+    "fetchedAt": "2026-12-11T21:58:24.459Z",
+    "summary": "Hacker News discussion with 4 comments.",
+    "technologies": [],
+    "tags": [
+      "hackernews"
+    ],
+    "engagement": 15,
+    "enriched": false
+  },
+  {
     "id": "115cf401908f5460",
     "title": "I Just Wanted to Experiment With AI... But Somehow Ended Up Releasing NinjaDuel V2💀 (Part 2)",
     "url": "https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3",
@@ -10942,7 +13390,7 @@
     "sourceName": "DEV Community",
     "author": "Puneet Kumar Mishra",
     "publishedAt": "2026-12-07T13:05:47.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.489Z",
+    "fetchedAt": "2026-12-11T21:58:23.995Z",
     "summary": "So... remember that little ninja game I made as an experiment? Yeah, THAT one. If you haven't read...",
     "technologies": [],
     "tags": [
@@ -10952,7 +13400,7 @@
       "javascript",
       "devto"
     ],
-    "engagement": 89,
+    "engagement": 93,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnc4y06l0y87xb2o2v9uq.jpg",
     "enriched": false
   },
@@ -11084,8 +13532,8 @@
     "sourceName": "DEV Community",
     "author": "EffessDev",
     "publishedAt": "2026-12-07T12:10:48.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.489Z",
-    "summary": "Personally, I'm a much bigger fan of a \"connections\" model, the kind LinkedIn uses, than the...",
+    "fetchedAt": "2026-12-11T21:58:23.994Z",
+    "summary": "I like the \"connections\" system used by LinkedIn way better than the \"follow\" system used by GitHub....",
     "technologies": [],
     "tags": [
       "opensource",
@@ -11094,7 +13542,7 @@
       "tools",
       "devto"
     ],
-    "engagement": 273,
+    "engagement": 296,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvizlx6qd0sm8wzq0y9i8.png",
     "enriched": false
   },
@@ -11481,6 +13929,33 @@
       "hackernews"
     ],
     "engagement": 53,
+    "enriched": false
+  },
+  {
+    "id": "b3f9580bdfb4e52a",
+    "title": "Technical Certifications or Management Ones. Which Way Would You Bet?",
+    "url": "https://dev.to/josaphatstar/technical-certifications-or-management-ones-which-way-would-you-bet-1im0",
+    "source": "devto",
+    "sourceName": "DEV Community",
+    "author": "TAGBA G-Josaphat E.",
+    "publishedAt": "2026-12-07T07:31:37.000Z",
+    "fetchedAt": "2026-12-11T21:58:23.995Z",
+    "summary": "With AI reshaping what developers actually do, is deep technical certification still the safer bet, or should we be preparing to manage AI agents instead?",
+    "technologies": [
+      {
+        "name": "AI agents",
+        "quadrant": "Techniques",
+        "ring": "Assess"
+      }
+    ],
+    "tags": [
+      "discuss",
+      "ai",
+      "career",
+      "devto"
+    ],
+    "engagement": 15,
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffg54psnctcemtvbv37ka.jpg",
     "enriched": false
   },
   {
@@ -11958,7 +14433,7 @@
       "discuss",
       "devto"
     ],
-    "engagement": 244,
+    "engagement": 262,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa5se0i2yrhqc0sybg8b0.jpg",
     "enriched": false
   },
@@ -12257,7 +14732,7 @@
     "sourceName": "DEV Community",
     "author": "Hemapriya Kanagala",
     "publishedAt": "2026-12-06T13:50:17.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.487Z",
+    "fetchedAt": "2026-12-11T21:58:23.993Z",
     "summary": "🎉 Try DEV Wrapped 2026: DEV Wrapped 2026 TL;DR I built DEV Wrapped 2026, a little year-end recap...",
     "technologies": [],
     "tags": [
@@ -12266,7 +14741,7 @@
       "showdev",
       "devto"
     ],
-    "engagement": 482,
+    "engagement": 488,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhe2gr4ype3wp8m7mc952.webp",
     "enriched": false
   },
@@ -12364,7 +14839,7 @@
     "sourceName": "DEV Community",
     "author": "nyaomaru",
     "publishedAt": "2026-12-06T12:30:42.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.488Z",
+    "fetchedAt": "2026-12-11T21:58:23.994Z",
     "summary": "Hoi hoi! 😸 It's Sinterklaas season here in the Netherlands! 🎅🎁 Apparently, Sinterklaas brought us...",
     "technologies": [],
     "tags": [
@@ -12374,7 +14849,7 @@
       "watercooler",
       "devto"
     ],
-    "engagement": 165,
+    "engagement": 174,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8ma0vlh441a7kjjh4txc.gif",
     "enriched": false
   },
@@ -12557,7 +15032,7 @@
     "sourceName": "DEV Community",
     "author": "Dhruv Jani",
     "publishedAt": "2026-12-06T04:53:46.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.488Z",
+    "fetchedAt": "2026-12-11T21:58:23.994Z",
     "summary": "Semester 7 just wrapped up, and it got me thinking back to some commute lore from Phase 1—about three...",
     "technologies": [],
     "tags": [
@@ -12567,7 +15042,7 @@
       "productivity",
       "devto"
     ],
-    "engagement": 136,
+    "engagement": 137,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fulxm2g5ri6759si3tf27.png",
     "enriched": false
   },
@@ -12914,7 +15389,7 @@
     "sourceName": "DEV Community",
     "author": "Randal L. Schwartz",
     "publishedAt": "2026-12-05T18:13:52.000Z",
-    "fetchedAt": "2026-12-10T20:53:48.488Z",
+    "fetchedAt": "2026-12-11T21:58:23.994Z",
     "summary": "Answering the toughest engineering questions from Part 5: why prose rules still lose 9.87% of the time, the D < N * C crossover law for deterministic locks, garbage-collecting stale scars with Turn-2 probes, and surviving context compaction and anchoring.",
     "technologies": [],
     "tags": [
@@ -12924,7 +15399,7 @@
       "softwareengineering",
       "devto"
     ],
-    "engagement": 252,
+    "engagement": 256,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx8b026cqr5do5st1iypo.jpg",
     "enriched": false
   },
@@ -13585,7 +16060,7 @@
       "javascript",
       "devto"
     ],
-    "engagement": 385,
+    "engagement": 387,
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgjlcuoz7kfmdwob952c.png",
     "enriched": false,
     "approach": "So, a few days ago, I was thinking about building something using AI."
@@ -33812,7 +36287,7 @@
       "open-source",
       "hackernews"
     ],
-    "engagement": 918,
+    "engagement": 1078,
     "enriched": false
   },
   {
