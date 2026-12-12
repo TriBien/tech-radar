@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:59:57.147Z",
+  "generatedAt": "2026-12-12T20:46:22.988Z",
   "periodDays": 60,
   "items": [
     {
@@ -38,22 +38,22 @@
       "name": "AI agents",
       "quadrant": "Techniques",
       "ring": "Assess",
-      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-      "articleCount": 311,
-      "recentCount": 148,
+      "description": "My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I&#x27;m anything but a great UI designer, led me to create this skill. What it does exactly you can see…",
+      "articleCount": 313,
+      "recentCount": 150,
       "previousCount": 133,
       "trend": "steady",
       "firstSeen": "2024-01-29T18:28:18.000Z",
-      "lastSeen": "2026-12-11T21:58:24.008Z",
+      "lastSeen": "2026-12-12T12:34:40.000Z",
       "articleIds": [
+        "21cc8ca3bcdac4bc",
+        "611cdd5f0a05a50b",
         "2a34e58a55b37fec",
         "63376e688091a5e2",
         "ffc79f9328d258e8",
         "786cc413259c8f74",
         "36ec871971bd65f7",
-        "7fe621df836fa449",
-        "a3d134d1bc0435d8",
-        "927ace15762eaa3b"
+        "7fe621df836fa449"
       ],
       "tags": [
         "reading-list",
@@ -62,29 +62,29 @@
         "architecture",
         "hackernews"
       ],
-      "score": 3207.8
+      "score": 3237.8
     },
     {
       "id": "anthropic-claude-cc3f96",
       "name": "Anthropic Claude",
       "quadrant": "Tools",
       "ring": "Trial",
-      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-      "articleCount": 249,
-      "recentCount": 117,
-      "previousCount": 96,
+      "description": "At November KubeCon, Cloudsmith announced an AI Skills registry that hosts, caches, and governs agent skills and Claude plugins as versioned package types. The feature lets platform teams proxy…",
+      "articleCount": 254,
+      "recentCount": 121,
+      "previousCount": 97,
       "trend": "steady",
       "firstSeen": "2023-08-12T00:08:13.000Z",
-      "lastSeen": "2026-12-11T21:58:24.008Z",
+      "lastSeen": "2026-12-12T09:30:00.000Z",
       "articleIds": [
+        "c22e2c8e437a6716",
+        "65d9fa73708de2a0",
+        "3b1a8741b8ddc1c0",
         "f6c93cd5158f58d4",
+        "8176e92ea46f9b60",
+        "ecd947f27e2cd6b6",
         "4763bfe7d1fae129",
-        "c902ec5284da8a1e",
-        "a88e0d0936ae3245",
-        "ae4087842faf0c56",
-        "d5b204af25863690",
-        "35ec53f6a6620361",
-        "cb469e706315348c"
+        "c902ec5284da8a1e"
       ],
       "tags": [
         "hackernews",
@@ -93,29 +93,29 @@
         "python",
         "cloud-native"
       ],
-      "score": 2562.5
+      "score": 2628.5
     },
     {
       "id": "aws-1a683c",
       "name": "AWS",
       "quadrant": "Platforms",
       "ring": "Adopt",
-      "description": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you…",
-      "articleCount": 139,
-      "recentCount": 59,
+      "description": "AWS has made Elastic Load Balancing for Envoy generally available, a load balancer type that runs open-source Envoy on dedicated Nitro-isolated instances in the customer's VPC. Teams keep their Envoy…",
+      "articleCount": 140,
+      "recentCount": 60,
       "previousCount": 37,
       "trend": "up",
       "firstSeen": "2020-01-28T20:05:18.000Z",
-      "lastSeen": "2026-12-11T16:12:47.000Z",
+      "lastSeen": "2026-12-12T07:54:00.000Z",
       "articleIds": [
+        "ee9b2f56c29457a4",
         "4763bfe7d1fae129",
         "a3d134d1bc0435d8",
         "9a54030e7cf3ff27",
         "d1ec71949d795a51",
         "9e7c3f17fae9b712",
         "c23601ccabe31591",
-        "63e9e8b4aa4ed800",
-        "7e8c98a3fdf39394"
+        "63e9e8b4aa4ed800"
       ],
       "tags": [
         "reading-list",
@@ -124,7 +124,7 @@
         "archive",
         "ai"
       ],
-      "score": 1387.4
+      "score": 1402.4
     },
     {
       "id": "kubernetes-74afb9",
@@ -133,8 +133,8 @@
       "ring": "Adopt",
       "description": "英語版はこちら — AIを活用したフルスタック運用の更なる高度化と、AIエージェント監視を同時に推進 — オープンな可観測性（オブザーバビリティ）クラウドを提供するGrafana Labs（日本法人：グラファナラボ日本合同会社）は本日、パナソニックコネクトが、同社のクラウドエンジニアリングセンター（CEC）が管理する共通SaaS基盤の統合オブザーバビリティプラットフォームとして、Grafana…",
       "articleCount": 133,
-      "recentCount": 38,
-      "previousCount": 32,
+      "recentCount": 36,
+      "previousCount": 34,
       "trend": "steady",
       "firstSeen": "2020-01-11T13:41:19.000Z",
       "lastSeen": "2026-12-11T10:29:14.000Z",
@@ -155,60 +155,29 @@
         "cloud-native",
         "cloud"
       ],
-      "score": 1157.6
-    },
-    {
-      "id": "gemini-90e14d",
-      "name": "Gemini",
-      "quadrant": "Tools",
-      "ring": "Trial",
-      "description": "In this blog, we’ll share why legacy workflows (designed for text agents) struggle with real-time conversations, introduce a reference architecture, and outline best practices for getting started.",
-      "articleCount": 108,
-      "recentCount": 46,
-      "previousCount": 53,
-      "trend": "steady",
-      "firstSeen": "2024-12-05T07:03:29.000Z",
-      "lastSeen": "2026-12-11T17:00:00.000Z",
-      "articleIds": [
-        "aefd46a1a23f9d7e",
-        "118f49169be2a902",
-        "943cb21e642c292e",
-        "f7b6cbc8917176bc",
-        "89231e87da2b7260",
-        "6426c15cebffafeb",
-        "d7538ceea0b2c197",
-        "6343ee64afaf91d6"
-      ],
-      "tags": [
-        "cloud",
-        "hackernews",
-        "ai",
-        "reading-list",
-        "ai & machine learning"
-      ],
-      "score": 1076.8
+      "score": 1139.6
     },
     {
       "id": "openai-api-a8a7c5",
       "name": "OpenAI API",
       "quadrant": "Tools",
       "ring": "Trial",
-      "description": "Watch now (34 mins) | 🎙️ My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why…",
-      "articleCount": 96,
-      "recentCount": 50,
+      "description": "OpenAI’s newest coding model is better at pushing through obstacles to finish a job, but the company’s own evaluations show The post OpenAI’s new coding agent is nearly 70% more likely to ignore…",
+      "articleCount": 99,
+      "recentCount": 53,
       "previousCount": 20,
       "trend": "up",
       "firstSeen": "2023-01-10T11:25:15.000Z",
-      "lastSeen": "2026-12-11T19:15:38.000Z",
+      "lastSeen": "2026-12-12T15:30:00.000Z",
       "articleIds": [
+        "5e34ebea2502d4b3",
+        "b4ac807f8d771cff",
+        "65d9fa73708de2a0",
         "2b1ac00e63ade8c3",
         "0b834f5b87dcc1b5",
         "c902ec5284da8a1e",
         "6038bf24f14a4bd6",
-        "26704865ba4f1c54",
-        "869e6acd58c424da",
-        "36e80fd692010bb2",
-        "d7538ceea0b2c197"
+        "26704865ba4f1c54"
       ],
       "tags": [
         "reading-list",
@@ -217,7 +186,69 @@
         "archive",
         "cloud-native"
       ],
-      "score": 1044.9
+      "score": 1089.9
+    },
+    {
+      "id": "gemini-90e14d",
+      "name": "Gemini",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "description": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher…",
+      "articleCount": 109,
+      "recentCount": 46,
+      "previousCount": 54,
+      "trend": "steady",
+      "firstSeen": "2024-12-05T07:03:29.000Z",
+      "lastSeen": "2026-12-11T22:30:41.000Z",
+      "articleIds": [
+        "65d9fa73708de2a0",
+        "aefd46a1a23f9d7e",
+        "118f49169be2a902",
+        "943cb21e642c292e",
+        "f7b6cbc8917176bc",
+        "89231e87da2b7260",
+        "6426c15cebffafeb",
+        "d7538ceea0b2c197"
+      ],
+      "tags": [
+        "cloud",
+        "ai",
+        "hackernews",
+        "reading-list",
+        "ai & machine learning"
+      ],
+      "score": 1082.8
+    },
+    {
+      "id": "python-0fceff",
+      "name": "Python",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Adopt",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "articleCount": 122,
+      "recentCount": 30,
+      "previousCount": 27,
+      "trend": "steady",
+      "firstSeen": "2020-01-13T16:40:35.000Z",
+      "lastSeen": "2026-12-11T21:58:24.008Z",
+      "articleIds": [
+        "63376e688091a5e2",
+        "b83b7e1695db8c11",
+        "b0f9c652eead2120",
+        "4ca305deafd761e5",
+        "765bba9836a1bb4f",
+        "d1ec71949d795a51",
+        "21219fa58be57ba2",
+        "43c1d64630ad00f7"
+      ],
+      "tags": [
+        "hackernews",
+        "archive",
+        "python",
+        "ai",
+        "reading-list"
+      ],
+      "score": 1020.5
     },
     {
       "id": "google-cloud-c47ea8",
@@ -226,8 +257,8 @@
       "ring": "Adopt",
       "description": "Two of the most mature engineering organizations on the planet went down in 2025, and you probably noticed, if you use Google Cloud and Cloudflare on a daily basis. The interesting part is that both…",
       "articleCount": 107,
-      "recentCount": 41,
-      "previousCount": 54,
+      "recentCount": 40,
+      "previousCount": 55,
       "trend": "steady",
       "firstSeen": "2020-02-23T15:07:24.000Z",
       "lastSeen": "2026-12-11T13:00:00.000Z",
@@ -248,69 +279,38 @@
         "security & identity",
         "hackernews"
       ],
-      "score": 1029.2
-    },
-    {
-      "id": "python-0fceff",
-      "name": "Python",
-      "quadrant": "Languages & Frameworks",
-      "ring": "Adopt",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "articleCount": 121,
-      "recentCount": 30,
-      "previousCount": 26,
-      "trend": "steady",
-      "firstSeen": "2020-01-13T16:40:35.000Z",
-      "lastSeen": "2026-12-11T21:58:24.008Z",
-      "articleIds": [
-        "63376e688091a5e2",
-        "b0f9c652eead2120",
-        "4ca305deafd761e5",
-        "765bba9836a1bb4f",
-        "d1ec71949d795a51",
-        "21219fa58be57ba2",
-        "43c1d64630ad00f7",
-        "b4ca0d8eb153e666"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "python",
-        "ai",
-        "reading-list"
-      ],
-      "score": 1014.5
+      "score": 1020.2
     },
     {
       "id": "rust-1d3fbd",
       "name": "Rust",
       "quadrant": "Languages & Frameworks",
       "ring": "Trial",
-      "description": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.",
-      "articleCount": 108,
-      "recentCount": 25,
+      "description": "macOS 27 ships fm serve, a local server for Apple's on-device model. It speaks the Chat Completions...",
+      "articleCount": 109,
+      "recentCount": 26,
       "previousCount": 32,
       "trend": "steady",
       "firstSeen": "2020-01-15T00:22:16.000Z",
-      "lastSeen": "2026-12-11T14:00:00.000Z",
+      "lastSeen": "2026-12-11T20:23:32.000Z",
       "articleIds": [
+        "b83b7e1695db8c11",
         "e524b05c97aef177",
         "cb469e706315348c",
         "777cc7e77e337e8f",
         "f66b00fa96841f6f",
         "9734d793202d7ccc",
         "c6fc9559d3306599",
-        "64e2572cbed53525",
-        "0ff6fe705a29c0ef"
+        "64e2572cbed53525"
       ],
       "tags": [
         "hackernews",
         "archive",
         "rust",
         "reading-list",
-        "architecture"
+        "devto"
       ],
-      "score": 887.6
+      "score": 902.6
     },
     {
       "id": "go-422077",
@@ -319,8 +319,8 @@
       "ring": "Adopt",
       "description": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio…",
       "articleCount": 121,
-      "recentCount": 15,
-      "previousCount": 8,
+      "recentCount": 14,
+      "previousCount": 9,
       "trend": "up",
       "firstSeen": "2020-01-02T21:19:39.000Z",
       "lastSeen": "2026-12-10T21:29:28.000Z",
@@ -341,7 +341,7 @@
         "devtools",
         "goland"
       ],
-      "score": 882.8
+      "score": 873.8
     },
     {
       "id": "claude-code-dfaa85",
@@ -412,8 +412,8 @@
       "ring": "Adopt",
       "description": "I generated UUIDv7 fast enough that half of consecutive values came out of order, and the resulting Postgres index ended up less dense than one keyed on plain random UUIDs. A 12-bit monotonic counter…",
       "articleCount": 97,
-      "recentCount": 17,
-      "previousCount": 20,
+      "recentCount": 16,
+      "previousCount": 21,
       "trend": "steady",
       "firstSeen": "2020-01-31T06:42:05.000Z",
       "lastSeen": "2026-12-11T13:56:48.000Z",
@@ -434,7 +434,7 @@
         "cloud",
         "postgres"
       ],
-      "score": 752.3
+      "score": 743.3
     },
     {
       "id": "java-081fb5",
@@ -474,8 +474,8 @@
       "ring": "Adopt",
       "description": "The Quarkus team has released Quarkus 4.0, the first major version since 2023. It raises the minimum Java version to 21, moves to Vert.x 5, Netty 4.2, Jackson 3, and Hibernate ORM 8, and introduces…",
       "articleCount": 57,
-      "recentCount": 22,
-      "previousCount": 19,
+      "recentCount": 21,
+      "previousCount": 20,
       "trend": "steady",
       "firstSeen": "2020-10-08T12:32:56.000Z",
       "lastSeen": "2026-12-11T16:09:00.000Z",
@@ -496,7 +496,7 @@
         "archive",
         "cloud"
       ],
-      "score": 555.5
+      "score": 546.5
     },
     {
       "id": "docker-0be35d",
@@ -505,8 +505,8 @@
       "ring": "Adopt",
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "articleCount": 63,
-      "recentCount": 13,
-      "previousCount": 11,
+      "recentCount": 12,
+      "previousCount": 12,
       "trend": "steady",
       "firstSeen": "2020-01-11T06:17:45.000Z",
       "lastSeen": "2026-12-09T18:58:08.172Z",
@@ -527,7 +527,7 @@
         "security",
         "community"
       ],
-      "score": 513.1
+      "score": 504.1
     },
     {
       "id": "cloudflare-a187f4",
@@ -558,7 +558,7 @@
         "hackernews",
         "archive"
       ],
-      "score": 470.8
+      "score": 470.9
     },
     {
       "id": "sre-d53ce4",
@@ -658,53 +658,53 @@
       "name": "RAG",
       "quadrant": "Techniques",
       "ring": "Trial",
-      "description": "MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4–5 GB active RAM).…",
-      "articleCount": 31,
-      "recentCount": 15,
+      "description": "When a RAG assistant gives a confident, wrong answer, the first instinct is to blame the model. Teams swap in The post You deleted the document. Why is your RAG assistant still quoting it? appeared…",
+      "articleCount": 32,
+      "recentCount": 16,
       "previousCount": 5,
       "trend": "up",
       "firstSeen": "2024-02-29T22:43:10.000Z",
-      "lastSeen": "2026-12-09T18:58:10.802Z",
+      "lastSeen": "2026-12-12T16:20:00.000Z",
       "articleIds": [
+        "bf20c2a29d7193ac",
         "04c699abf5af4c67",
         "c289dc3d991e222b",
         "64e056cb7aee7902",
         "baca12967446e75b",
         "2188180bade550f5",
         "249d877cc6d48cdf",
-        "d69b557088622a82",
-        "5331b6c552179829"
+        "d69b557088622a82"
       ],
       "tags": [
         "hackernews",
-        "archive",
         "reading-list",
+        "archive",
         "architecture",
         "ai"
       ],
-      "score": 338.4
+      "score": 353.4
     },
     {
       "id": "graphql-c19cf2",
       "name": "GraphQL",
       "quadrant": "Languages & Frameworks",
       "ring": "Trial",
-      "description": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and…",
-      "articleCount": 47,
-      "recentCount": 2,
+      "description": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries…",
+      "articleCount": 49,
+      "recentCount": 4,
       "previousCount": 0,
       "trend": "up",
       "firstSeen": "2020-01-31T06:42:05.000Z",
-      "lastSeen": "2026-12-03T19:04:57.000Z",
+      "lastSeen": "2026-12-11T23:52:35.000Z",
       "articleIds": [
+        "8582da8610c6bbb2",
+        "a23d0fd29f3078f1",
         "5f7e4623a482e936",
         "bfcaec3d36418ac6",
         "a2e3439e2e7e11b1",
         "ae3fd609a860a1a2",
         "c3a93aaa609ff497",
-        "f49709a049ac8cc5",
-        "5d5fcebf31cebb00",
-        "28401f0761ce8a76"
+        "f49709a049ac8cc5"
       ],
       "tags": [
         "hackernews",
@@ -713,69 +713,7 @@
         "python",
         "architecture"
       ],
-      "score": 317.2
-    },
-    {
-      "id": "azure-3758c2",
-      "name": "Azure",
-      "quadrant": "Platforms",
-      "ring": "Trial",
-      "description": "One problem, especially in hybrid cloud environments, is that a data perimeter drawn for AWS Cloud cannot easily be ported to Azure or GCP because the controls do not map one-to-one across cloud…",
-      "articleCount": 34,
-      "recentCount": 10,
-      "previousCount": 11,
-      "trend": "steady",
-      "firstSeen": "2020-02-21T06:36:14.000Z",
-      "lastSeen": "2026-12-10T16:00:00.000Z",
-      "articleIds": [
-        "c23601ccabe31591",
-        "7e8c98a3fdf39394",
-        "eb21175e43b5ccee",
-        "b963cd2cfd8f5c72",
-        "f6032b15f8632ab5",
-        "812ff83c7362f9db",
-        "d3e1af81492d6466",
-        "9b4505a618ed441c"
-      ],
-      "tags": [
-        "hackernews",
-        "azure",
-        "archive",
-        "devto",
-        "devops"
-      ],
-      "score": 307.2
-    },
-    {
-      "id": "grafana-418c13",
-      "name": "Grafana",
-      "quadrant": "Tools",
-      "ring": "Adopt",
-      "description": "英語版はこちら — AIを活用したフルスタック運用の更なる高度化と、AIエージェント監視を同時に推進 — オープンな可観測性（オブザーバビリティ）クラウドを提供するGrafana Labs（日本法人：グラファナラボ日本合同会社）は本日、パナソニックコネクトが、同社のクラウドエンジニアリングセンター（CEC）が管理する共通SaaS基盤の統合オブザーバビリティプラットフォームとして、Grafana…",
-      "articleCount": 27,
-      "recentCount": 14,
-      "previousCount": 12,
-      "trend": "steady",
-      "firstSeen": "2020-10-28T14:57:10.000Z",
-      "lastSeen": "2026-12-11T10:29:14.000Z",
-      "articleIds": [
-        "5aeb44e46a6c0b4c",
-        "5912efee0aac1a46",
-        "520b0a092f399dfe",
-        "b33d8762c0734075",
-        "beb263f5a8959ceb",
-        "635196ebd6c2f6c6",
-        "f351d9fc19296dd1",
-        "5c257b4c490884b3"
-      ],
-      "tags": [
-        "observability",
-        "reading-list",
-        "hackernews",
-        "cloud-native",
-        "architecture"
-      ],
-      "score": 305.1
+      "score": 347.2
     },
     {
       "id": "serverless-d08ae9",
@@ -807,6 +745,68 @@
         "data analytics"
       ],
       "score": 304
+    },
+    {
+      "id": "azure-3758c2",
+      "name": "Azure",
+      "quadrant": "Platforms",
+      "ring": "Trial",
+      "description": "One problem, especially in hybrid cloud environments, is that a data perimeter drawn for AWS Cloud cannot easily be ported to Azure or GCP because the controls do not map one-to-one across cloud…",
+      "articleCount": 34,
+      "recentCount": 9,
+      "previousCount": 12,
+      "trend": "steady",
+      "firstSeen": "2020-02-21T06:36:14.000Z",
+      "lastSeen": "2026-12-10T16:00:00.000Z",
+      "articleIds": [
+        "c23601ccabe31591",
+        "7e8c98a3fdf39394",
+        "eb21175e43b5ccee",
+        "b963cd2cfd8f5c72",
+        "f6032b15f8632ab5",
+        "812ff83c7362f9db",
+        "d3e1af81492d6466",
+        "9b4505a618ed441c"
+      ],
+      "tags": [
+        "hackernews",
+        "azure",
+        "archive",
+        "devto",
+        "devops"
+      ],
+      "score": 298.2
+    },
+    {
+      "id": "grafana-418c13",
+      "name": "Grafana",
+      "quadrant": "Tools",
+      "ring": "Adopt",
+      "description": "英語版はこちら — AIを活用したフルスタック運用の更なる高度化と、AIエージェント監視を同時に推進 — オープンな可観測性（オブザーバビリティ）クラウドを提供するGrafana Labs（日本法人：グラファナラボ日本合同会社）は本日、パナソニックコネクトが、同社のクラウドエンジニアリングセンター（CEC）が管理する共通SaaS基盤の統合オブザーバビリティプラットフォームとして、Grafana…",
+      "articleCount": 27,
+      "recentCount": 13,
+      "previousCount": 13,
+      "trend": "steady",
+      "firstSeen": "2020-10-28T14:57:10.000Z",
+      "lastSeen": "2026-12-11T10:29:14.000Z",
+      "articleIds": [
+        "5aeb44e46a6c0b4c",
+        "5912efee0aac1a46",
+        "520b0a092f399dfe",
+        "b33d8762c0734075",
+        "beb263f5a8959ceb",
+        "635196ebd6c2f6c6",
+        "f351d9fc19296dd1",
+        "5c257b4c490884b3"
+      ],
+      "tags": [
+        "observability",
+        "reading-list",
+        "hackernews",
+        "cloud-native",
+        "architecture"
+      ],
+      "score": 296.1
     },
     {
       "id": "javascript-818045",
@@ -1023,7 +1023,7 @@
         "github copilot",
         "architecture"
       ],
-      "score": 222.1
+      "score": 222.2
     },
     {
       "id": "spring-boot-b43dbc",
@@ -1211,14 +1211,45 @@
       "score": 181.7
     },
     {
+      "id": "hugging-face-cb5e90",
+      "name": "Hugging Face",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Trial",
+      "description": "I built this because its fun and useful. I hope many of you found it useful as well (pre-reqsuisite: Tampermonkey) dark theme AI Summaries using in built-browser AI or ChatPanel thread insights…",
+      "articleCount": 12,
+      "recentCount": 10,
+      "previousCount": 1,
+      "trend": "up",
+      "firstSeen": "2023-08-12T00:08:13.000Z",
+      "lastSeen": "2026-12-12T17:58:30.000Z",
+      "articleIds": [
+        "b9789c552a0a783e",
+        "347d71f1c41d10e8",
+        "24dfa296ca639314",
+        "2336768c489ae3ab",
+        "ea42761fd10143af",
+        "ebacc5aff535fb1f",
+        "2fab1b5d17b3d0b4",
+        "5939a35e60b54e4a"
+      ],
+      "tags": [
+        "ai",
+        "reading-list",
+        "hackernews",
+        "python",
+        "large language models"
+      ],
+      "score": 181
+    },
+    {
       "id": "figma-1e4ff5",
       "name": "Figma",
       "quadrant": "Tools",
       "ring": "Adopt",
       "description": "Figma’s Director of AI Model Design Emily Campbell joins Head of Insights Andrew Hogan in a conversation about how teams at Figma drive AI adoption that lasts.",
       "articleCount": 15,
-      "recentCount": 7,
-      "previousCount": 7,
+      "recentCount": 6,
+      "previousCount": 8,
       "trend": "steady",
       "firstSeen": "2024-06-22T18:28:32.000Z",
       "lastSeen": "2026-12-09T19:00:00.000Z",
@@ -1239,38 +1270,7 @@
         "open-source",
         "architecture"
       ],
-      "score": 168.3
-    },
-    {
-      "id": "hugging-face-cb5e90",
-      "name": "Hugging Face",
-      "quadrant": "Languages & Frameworks",
-      "ring": "Trial",
-      "description": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "articleCount": 11,
-      "recentCount": 9,
-      "previousCount": 1,
-      "trend": "up",
-      "firstSeen": "2023-08-12T00:08:13.000Z",
-      "lastSeen": "2026-12-11T00:00:00.000Z",
-      "articleIds": [
-        "347d71f1c41d10e8",
-        "24dfa296ca639314",
-        "2336768c489ae3ab",
-        "ea42761fd10143af",
-        "ebacc5aff535fb1f",
-        "2fab1b5d17b3d0b4",
-        "5939a35e60b54e4a",
-        "a47ff2eccf687aa7"
-      ],
-      "tags": [
-        "ai",
-        "reading-list",
-        "python",
-        "large language models",
-        "hackernews"
-      ],
-      "score": 166
+      "score": 159.3
     },
     {
       "id": "github-actions-1c2ae8",
@@ -1304,6 +1304,37 @@
       "score": 156.4
     },
     {
+      "id": "vllm-e33a0a",
+      "name": "vLLM",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "description": "Inkling 2 Mini Base runs its middle 12 layers three times. I measured latency per pass in vLLM on my DGX Spark with Thinking Machines' variable-loop checkpoint.",
+      "articleCount": 15,
+      "recentCount": 6,
+      "previousCount": 6,
+      "trend": "steady",
+      "firstSeen": "2024-08-25T18:50:53.000Z",
+      "lastSeen": "2026-12-12T00:30:44.000Z",
+      "articleIds": [
+        "1fa4d036a99b3b93",
+        "4ca305deafd761e5",
+        "467aee4fdececb11",
+        "f6256ba576b9a87e",
+        "31aaf02b3c96d409",
+        "4aa756f501d5a80b",
+        "845a4a3d593ab023",
+        "e3595568af9a9395"
+      ],
+      "tags": [
+        "architecture",
+        "devto",
+        "hackernews",
+        "ai",
+        "reading-list"
+      ],
+      "score": 151.1
+    },
+    {
       "id": "terraform-9acce5",
       "name": "Terraform",
       "quadrant": "Tools",
@@ -1333,37 +1364,6 @@
         "keycloak"
       ],
       "score": 138.9
-    },
-    {
-      "id": "vllm-e33a0a",
-      "name": "vLLM",
-      "quadrant": "Tools",
-      "ring": "Assess",
-      "description": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched…",
-      "articleCount": 14,
-      "recentCount": 5,
-      "previousCount": 6,
-      "trend": "steady",
-      "firstSeen": "2024-08-25T18:50:53.000Z",
-      "lastSeen": "2026-12-11T08:30:19.000Z",
-      "articleIds": [
-        "4ca305deafd761e5",
-        "467aee4fdececb11",
-        "f6256ba576b9a87e",
-        "31aaf02b3c96d409",
-        "4aa756f501d5a80b",
-        "845a4a3d593ab023",
-        "e3595568af9a9395",
-        "ecf7a899a16f8d25"
-      ],
-      "tags": [
-        "devto",
-        "hackernews",
-        "reading-list",
-        "tpu",
-        "vllm"
-      ],
-      "score": 136.1
     },
     {
       "id": "php-5b44b8",
@@ -2364,7 +2364,7 @@
     }
   ],
   "stats": {
-    "articles": 7016,
+    "articles": 7078,
     "sources": 54,
     "technologies": 78
   }

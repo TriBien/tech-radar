@@ -1,27 +1,27 @@
 {
-  "lastRun": "2026-12-11T21:59:57.179Z",
-  "lastRunMs": 93533,
+  "lastRun": "2026-12-12T20:46:23.012Z",
+  "lastRunMs": 112452,
   "llmUsed": false,
-  "newArticles": 112,
-  "totalArticles": 7016,
+  "newArticles": 62,
+  "totalArticles": 7078,
   "sources": [
     {
       "name": "RSS / Atom feeds",
       "kind": "rss",
-      "fetched": 269,
-      "kept": 1348
+      "fetched": 245,
+      "kept": 1366
     },
     {
       "name": "Hacker News",
       "kind": "hackernews",
       "fetched": 70,
-      "kept": 5028
+      "kept": 5061
     },
     {
       "name": "DEV Community",
       "kind": "devto",
       "fetched": 60,
-      "kept": 415
+      "kept": 423
     },
     {
       "name": "Reddit",
@@ -32,14 +32,14 @@
     {
       "name": "GitHub Trending",
       "kind": "github",
-      "fetched": 15,
-      "kept": 118
+      "fetched": 12,
+      "kept": 120
     },
     {
       "name": "Reading list",
       "kind": "reading",
-      "fetched": 225,
-      "kept": 107
+      "fetched": 202,
+      "kept": 108
     }
   ]
 }
