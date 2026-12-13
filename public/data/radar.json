@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T08:42:34.833Z",
+  "generatedAt": "2026-12-13T09:17:00.990Z",
   "periodDays": 60,
   "items": [
     {
@@ -38,7 +38,7 @@
       "name": "AI agents",
       "quadrant": "Techniques",
       "ring": "Assess",
-      "description": "Scaling Sovereign AI in Banking: From AI Assistance to Agentic Systems",
+      "description": "The presenters outline a staged approach using sovereign AI models and agentic system designs to incrementally increase autonomy.",
       "articleCount": 328,
       "recentCount": 162,
       "previousCount": 136,
@@ -71,9 +71,9 @@
       "ring": "Trial",
       "description": "I was free one day and got bored of the usual work. I did not want to open another client project,...",
       "articleCount": 255,
-      "recentCount": 122,
-      "previousCount": 97,
-      "trend": "up",
+      "recentCount": 121,
+      "previousCount": 98,
+      "trend": "steady",
       "firstSeen": "2023-08-12T00:08:13.000Z",
       "lastSeen": "2026-12-12T13:47:57.000Z",
       "articleIds": [
@@ -93,7 +93,7 @@
         "python",
         "cloud-native"
       ],
-      "score": 2647.5
+      "score": 2634.5
     },
     {
       "id": "aws-1a683c",
@@ -131,7 +131,7 @@
       "name": "Kubernetes",
       "quadrant": "Platforms",
       "ring": "Adopt",
-      "description": "英語版はこちら — AIを活用したフルスタック運用の更なる高度化と、AIエージェント監視を同時に推進 — オープンな可観測性（オブザーバビリティ）クラウドを提供するGrafana Labs（日本法人：グラファナラボ日本合同会社）は本日、パナソニックコネクトが、同社のクラウドエンジニアリングセンター（CEC）が管理する共通SaaS基盤の統合オブザーバビリティプラットフォームとして、Grafana…",
+      "description": "Kubernetes is used as the orchestration platform to containerize, deploy, and manage banking services.",
       "articleCount": 134,
       "recentCount": 36,
       "previousCount": 35,
@@ -282,6 +282,37 @@
       "score": 1026.5
     },
     {
+      "id": "rust-1d3fbd",
+      "name": "Rust",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Trial",
+      "description": "Million PDFs: Building a Modern Document Infrastructure with Rust and Typst (video)",
+      "articleCount": 112,
+      "recentCount": 26,
+      "previousCount": 35,
+      "trend": "steady",
+      "firstSeen": "2020-01-15T00:22:16.000Z",
+      "lastSeen": "2026-12-13T08:40:32.475Z",
+      "articleIds": [
+        "c98b423c77838379",
+        "3c2f00d5815b8cdb",
+        "c82d6cbab92ada49",
+        "b83b7e1695db8c11",
+        "e524b05c97aef177",
+        "cb469e706315348c",
+        "777cc7e77e337e8f",
+        "f66b00fa96841f6f"
+      ],
+      "tags": [
+        "hackernews",
+        "archive",
+        "rust",
+        "reading-list",
+        "devto"
+      ],
+      "score": 920.6
+    },
+    {
       "id": "go-422077",
       "name": "Go",
       "quadrant": "Languages & Frameworks",
@@ -313,37 +344,6 @@
       "score": 918.8
     },
     {
-      "id": "rust-1d3fbd",
-      "name": "Rust",
-      "quadrant": "Languages & Frameworks",
-      "ring": "Trial",
-      "description": "Million PDFs: Building a Modern Document Infrastructure with Rust and Typst (video)",
-      "articleCount": 111,
-      "recentCount": 25,
-      "previousCount": 35,
-      "trend": "steady",
-      "firstSeen": "2020-01-15T00:22:16.000Z",
-      "lastSeen": "2026-12-13T08:40:32.475Z",
-      "articleIds": [
-        "c98b423c77838379",
-        "c82d6cbab92ada49",
-        "b83b7e1695db8c11",
-        "e524b05c97aef177",
-        "cb469e706315348c",
-        "777cc7e77e337e8f",
-        "f66b00fa96841f6f",
-        "9734d793202d7ccc"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "rust",
-        "reading-list",
-        "devto"
-      ],
-      "score": 905.6
-    },
-    {
       "id": "event-driven-architecture-e0d623",
       "name": "Event-driven architecture",
       "quadrant": "Techniques",
@@ -368,9 +368,9 @@
       "tags": [
         "hackernews",
         "archive",
+        "event-driven",
         "fintech",
-        "banking-videos-talks",
-        "cloud"
+        "banking-videos-talks"
       ],
       "score": 830.6
     },
@@ -410,7 +410,7 @@
       "name": "PostgreSQL",
       "quadrant": "Platforms",
       "ring": "Adopt",
-      "description": "Migrating Mission-Critical Payments at Nubank to Amazon Aurora PostgreSQL",
+      "description": "The team moved the payment workloads to Amazon Aurora PostgreSQL, using its managed capabilities to reduce operational overhead.",
       "articleCount": 98,
       "recentCount": 17,
       "previousCount": 21,
@@ -658,7 +658,7 @@
       "name": "Serverless",
       "quadrant": "Techniques",
       "ring": "Trial",
-      "description": "fintech_devcon 2025: Reconciliation at Scale with Serverless Architecture",
+      "description": "A serverless architecture was employed to process reconciliation tasks, leveraging automatic scaling and pay‑as‑you‑go resources.",
       "articleCount": 47,
       "recentCount": 8,
       "previousCount": 7,
@@ -747,37 +747,6 @@
       "score": 344.4
     },
     {
-      "id": "azure-3758c2",
-      "name": "Azure",
-      "quadrant": "Platforms",
-      "ring": "Trial",
-      "description": "How do you keep an application responsive as data, traffic, and background work grow? At Microsoft Ignite 2026, Sitecore’s use of Azure Managed Redis offered a practical example, alongside caching…",
-      "articleCount": 35,
-      "recentCount": 10,
-      "previousCount": 12,
-      "trend": "steady",
-      "firstSeen": "2020-02-21T06:36:14.000Z",
-      "lastSeen": "2026-12-11T00:00:00.000Z",
-      "articleIds": [
-        "7e226d548a510bc4",
-        "c23601ccabe31591",
-        "7e8c98a3fdf39394",
-        "eb21175e43b5ccee",
-        "b963cd2cfd8f5c72",
-        "f6032b15f8632ab5",
-        "812ff83c7362f9db",
-        "d3e1af81492d6466"
-      ],
-      "tags": [
-        "hackernews",
-        "azure",
-        "archive",
-        "devto",
-        "devops"
-      ],
-      "score": 313.2
-    },
-    {
       "id": "javascript-818045",
       "name": "JavaScript",
       "quadrant": "Languages & Frameworks",
@@ -807,6 +776,37 @@
         "architecture"
       ],
       "score": 306.7
+    },
+    {
+      "id": "azure-3758c2",
+      "name": "Azure",
+      "quadrant": "Platforms",
+      "ring": "Trial",
+      "description": "How do you keep an application responsive as data, traffic, and background work grow? At Microsoft Ignite 2026, Sitecore’s use of Azure Managed Redis offered a practical example, alongside caching…",
+      "articleCount": 35,
+      "recentCount": 9,
+      "previousCount": 13,
+      "trend": "down",
+      "firstSeen": "2020-02-21T06:36:14.000Z",
+      "lastSeen": "2026-12-11T00:00:00.000Z",
+      "articleIds": [
+        "7e226d548a510bc4",
+        "c23601ccabe31591",
+        "7e8c98a3fdf39394",
+        "eb21175e43b5ccee",
+        "b963cd2cfd8f5c72",
+        "f6032b15f8632ab5",
+        "812ff83c7362f9db",
+        "d3e1af81492d6466"
+      ],
+      "tags": [
+        "hackernews",
+        "azure",
+        "archive",
+        "devto",
+        "devops"
+      ],
+      "score": 302.2
     },
     {
       "id": "grafana-418c13",
@@ -2371,11 +2371,58 @@
         "cloud-native"
       ],
       "score": 36
+    },
+    {
+      "id": "amazon-aurora-postgresql-efbd70",
+      "name": "Amazon Aurora PostgreSQL",
+      "quadrant": "Platforms",
+      "ring": "Adopt",
+      "description": "The team moved the payment workloads to Amazon Aurora PostgreSQL, using its managed capabilities to reduce operational overhead.",
+      "articleCount": 1,
+      "recentCount": 1,
+      "previousCount": 0,
+      "trend": "up",
+      "firstSeen": "2026-12-13T08:40:32.475Z",
+      "lastSeen": "2026-12-13T08:40:32.475Z",
+      "articleIds": [
+        "d5f613c33220adfe"
+      ],
+      "tags": [
+        "payments",
+        "migration",
+        "database",
+        "fintech",
+        "digital-banks-crypto"
+      ],
+      "score": 33
+    },
+    {
+      "id": "serverless-architecture-84f5cf",
+      "name": "Serverless Architecture",
+      "quadrant": "Platforms",
+      "ring": "Adopt",
+      "description": "A serverless architecture was employed to process reconciliation tasks, leveraging automatic scaling and pay‑as‑you‑go resources.",
+      "articleCount": 1,
+      "recentCount": 1,
+      "previousCount": 0,
+      "trend": "up",
+      "firstSeen": "2026-12-13T08:40:32.475Z",
+      "lastSeen": "2026-12-13T08:40:32.475Z",
+      "articleIds": [
+        "e24ac1a0454b67a1"
+      ],
+      "tags": [
+        "reconciliation",
+        "serverless",
+        "fintech",
+        "banking-videos-talks"
+      ],
+      "score": 33
     }
   ],
   "stats": {
-    "articles": 7471,
+    "articles": 7476,
     "sources": 221,
-    "technologies": 78
+    "technologies": 80
   }
 }
