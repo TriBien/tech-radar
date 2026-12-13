@@ -1,15 +1,45 @@
 {
-  "lastRun": "2026-12-13T06:45:05.754Z",
-  "lastRunMs": 20214,
+  "lastRun": "2026-12-12T20:46:23.012Z",
+  "lastRunMs": 112452,
   "llmUsed": false,
-  "newArticles": 304,
-  "totalArticles": 7053,
+  "newArticles": 62,
+  "totalArticles": 7078,
   "sources": [
     {
-      "name": "Fintech (curated + feeds + HN/DEV search)",
-      "kind": "fintech",
-      "fetched": 381,
-      "kept": 304
+      "name": "RSS / Atom feeds",
+      "kind": "rss",
+      "fetched": 245,
+      "kept": 1366
+    },
+    {
+      "name": "Hacker News",
+      "kind": "hackernews",
+      "fetched": 70,
+      "kept": 5061
+    },
+    {
+      "name": "DEV Community",
+      "kind": "devto",
+      "fetched": 60,
+      "kept": 423
+    },
+    {
+      "name": "Reddit",
+      "kind": "reddit",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "name": "GitHub Trending",
+      "kind": "github",
+      "fetched": 12,
+      "kept": 120
+    },
+    {
+      "name": "Reading list",
+      "kind": "reading",
+      "fetched": 202,
+      "kept": 108
     }
   ]
 }
