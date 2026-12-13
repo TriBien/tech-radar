@@ -66,6 +66,46 @@ export const FEEDS: FeedConfig[] = [
   { name: "Replit Blog", url: "https://replit.com/blog/feed.xml", tags: ["ai", "devtools"] },
 ];
 
+/**
+ * Fintech-focused engineering blogs (verified RSS/Atom endpoints).
+ * Items fetched from these feeds are tagged `fintech` and classified by
+ * shared/fintech.ts. Blogs without a working feed (Coinbase, Monzo,
+ * Feedzai, Flagright, Sardine, Sift, Confluent, …) are still covered via
+ * the curated `fintech_urls.txt` list and the HN/DEV search in
+ * crawler/sources/fintech.ts.
+ */
+export const FINTECH_FEEDS: FeedConfig[] = [
+  { name: "Stripe Engineering", url: "https://stripe.com/blog/feed.rss", tags: ["fintech", "payments"] },
+  { name: "Plaid Blog", url: "https://plaid.com/blog/rss.xml", tags: ["fintech", "payments", "identity"] },
+  { name: "Grab Engineering", url: "https://engineering.grab.com/feed.xml", tags: ["fintech", "risk-fraud"] },
+  { name: "Block Engineering", url: "https://engineering.block.xyz/blog/rss.xml", tags: ["fintech", "payments"] },
+  { name: "Unit21 Blog", url: "https://www.unit21.ai/blog/rss.xml", tags: ["fintech", "aml-kyc"] },
+  { name: "Kai Waehner (Streaming)", url: "https://www.kai-waehner.de/blog/feed/", tags: ["fintech", "streaming-ml", "risk-fraud"] },
+  { name: "Redis Blog", url: "https://redis.io/blog/feed/", tags: ["fintech", "data-platform"] },
+  { name: "Neo4j Blog", url: "https://neo4j.com/blog/feed/", tags: ["fintech", "graph-analytics"] },
+  { name: "ByteByteGo", url: "https://blog.bytebytego.com/feed", tags: ["fintech", "system-design"] },
+];
+
+/** Search queries used by the fintech source against HN's Algolia index. */
+export const FINTECH_HN_QUERIES = [
+  "fraud detection",
+  "payment processing",
+  "payments infrastructure",
+  "core banking",
+  "digital banking",
+  "anti-money laundering",
+  "transaction monitoring",
+  "kyc",
+  "fintech architecture",
+  "ledger",
+  "risk engine",
+  "graph neural network fraud",
+  "real-time payments",
+];
+
+/** DEV.to tags queried by the fintech source. */
+export const FINTECH_DEVTO_TAGS = ["fintech", "payments", "banking", "fraud", "blockchain"];
+
 export const HN = {
   frontPageLimit: 40,
   recentLimit: 40,
@@ -119,6 +159,9 @@ export const RETENTION_DAYS = envNumber("RETENTION_DAYS", 0);
 export const MAX_ARTICLES = envNumber("MAX_ARTICLES", 0);
 
 export const READING_URLS_FILE = process.env.READING_URLS_FILE || "reading_urls.txt";
+
+/** Curated fintech article list (URL | Title | Source | Category per line). */
+export const FINTECH_URLS_FILE = process.env.FINTECH_URLS_FILE || "fintech_urls.txt";
 
 /** Optional list of article URLs/ids that must never be collected again. */
 export const DELETED_URLS_FILE = process.env.DELETED_URLS_FILE || "deleted_urls.txt";

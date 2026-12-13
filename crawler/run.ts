@@ -5,6 +5,7 @@ import type {
   SourceRun,
   TechnologyMention,
 } from "../shared/types.js";
+import { classifyFintech } from "../shared/fintech.js";
 import { classifySystemDesign } from "../shared/system-design.js";
 import { buildRadar } from "./build-radar.js";
 import { MAX_LLM_ARTICLES } from "./config.js";
@@ -19,6 +20,7 @@ import { fetchHackerNews } from "./sources/hackernews.js";
 import { fetchReddit } from "./sources/reddit.js";
 import { fetchRss } from "./sources/rss.js";
 import { fetchReadingArticles } from "./sources/reading.js";
+import { fetchFintechArticles } from "./sources/fintech.js";
 
 interface SourceDef {
   key: SourceKind;
@@ -33,6 +35,7 @@ const SOURCES: SourceDef[] = [
   { key: "reddit", label: "Reddit", run: fetchReddit },
   { key: "github", label: "GitHub Trending", run: fetchGithubTrending },
   { key: "reading", label: "Reading list", run: fetchReadingArticles },
+  { key: "fintech", label: "Fintech (curated + feeds + HN/DEV search)", run: fetchFintechArticles },
 ];
 
 interface Options {
@@ -41,6 +44,7 @@ interface Options {
   sources: Set<SourceKind> | null;
   sinceYear?: number;
   systemDesignOnly: boolean;
+  fintechOnly: boolean;
 }
 
 function parseOptions(): Options {
@@ -67,6 +71,10 @@ function parseOptions(): Options {
       argv.includes("--system-design-only") ||
       argv.includes("--system-design") ||
       process.env.SYSTEM_DESIGN_ONLY === "1",
+    fintechOnly:
+      argv.includes("--fintech-only") ||
+      argv.includes("--fintech") ||
+      process.env.FINTECH_ONLY === "1",
   };
 }
 
@@ -109,6 +117,19 @@ function applySystemDesignTopics(article: Article): void {
   }
 }
 
+function applyFintechTopics(article: Article): void {
+  const match = classifyFintech(article);
+  if (match.isFintech && match.topics.length > 0) {
+    // Union with any topics already stored (e.g. from the curated list).
+    article.fintechTopics = [...new Set([...(article.fintechTopics ?? []), ...match.topics])].slice(0, 5);
+    if (!article.tags.includes("fintech")) {
+      article.tags = [...article.tags, "fintech"].slice(0, 6);
+    }
+  } else {
+    delete article.fintechTopics;
+  }
+}
+
 function applyEnrichment(article: Article, enrichment: Enrichment): void {
   article.summary = enrichment.summary || article.summary;
   article.problem = enrichment.problem ?? article.problem;
@@ -130,6 +151,7 @@ async function main(): Promise<void> {
   log("------------------");
   if (options.sinceYear) log(`Backfill from ${options.sinceYear} onward.`);
   if (options.systemDesignOnly) log("Filtering fetched items to system-design topics.");
+  if (options.fintechOnly) log("Filtering fetched items to fintech topics.");
 
   const existing = await loadArticles();
   const blocklist = await loadBlocklist();
@@ -186,6 +208,12 @@ async function main(): Promise<void> {
     log(`  System-design filter kept ${relevant.length}/${fetched.length} fetched item(s).`);
   }
 
+  if (options.fintechOnly) {
+    for (const article of relevant) applyHeuristic(article);
+    relevant = relevant.filter((article) => classifyFintech(article).isFintech);
+    log(`  Fintech filter kept ${relevant.length}/${fetched.length} fetched item(s).`);
+  }
+
   const freshIds = new Set(relevant.map((article) => article.id));
   const base = [...kept, ...relevant];
   let articles = dedupeArticles(base);
@@ -226,6 +254,7 @@ async function main(): Promise<void> {
   for (const article of articles) {
     applyHeuristic(article);
     applySystemDesignTopics(article);
+    applyFintechTopics(article);
   }
 
   for (const run of runs) {

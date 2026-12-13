@@ -7,6 +7,7 @@ import { EmptyState } from "./components/EmptyState";
 import { Feed } from "./components/Feed";
 import {
   ArchitectureIcon,
+  BankIcon,
   BookmarkIcon,
   CloseIcon,
   FeedIcon,
@@ -16,13 +17,14 @@ import {
   SunIcon,
 } from "./components/Icons";
 import { RadarView } from "./components/RadarView";
+import { FintechView } from "./components/FintechView";
 import { SystemDesignView } from "./components/SystemDesignView";
 import { TechSheet } from "./components/TechSheet";
 import { relativeTime } from "./lib/format";
 import { loadAppData, type AppData } from "./lib/data";
 import { readDeleted, saveDeleted } from "./lib/deletions";
 
-type Tab = "radar" | "system" | "feed" | "saved";
+type Tab = "radar" | "system" | "fintech" | "feed" | "saved";
 type Theme = "light" | "dark";
 
 const SAVED_KEY = "tech-radar:saved";
@@ -230,7 +232,9 @@ export default function App() {
                   ? "Search stories, teams, problems…"
                   : tab === "system"
                     ? "Search architecture, systems, patterns…"
-                    : "Search technologies and topics…"
+                    : tab === "fintech"
+                      ? "Search payments, fraud, AML, banking…"
+                      : "Search technologies and topics…"
               }
               aria-label="Search"
             />
@@ -255,6 +259,13 @@ export default function App() {
               onClick={() => setTab("system")}
             >
               <ArchitectureIcon size={18} /> System Design
+            </button>
+            <button
+              type="button"
+              className={tab === "fintech" ? "is-active" : ""}
+              onClick={() => setTab("fintech")}
+            >
+              <BankIcon size={18} /> Fintech
             </button>
             <button
               type="button"
@@ -293,6 +304,15 @@ export default function App() {
           />
         ) : tab === "system" ? (
           <SystemDesignView
+            articles={articles}
+            query={deferredQuery}
+            savedIds={savedIds}
+            onOpen={openArticle}
+            onToggleSave={toggleSave}
+            onDelete={deleteArticle}
+          />
+        ) : tab === "fintech" ? (
+          <FintechView
             articles={articles}
             query={deferredQuery}
             savedIds={savedIds}
@@ -357,6 +377,14 @@ export default function App() {
         >
           <ArchitectureIcon size={21} />
           <span>System Design</span>
+        </button>
+        <button
+          type="button"
+          className={tab === "fintech" ? "is-active" : ""}
+          onClick={() => setTab("fintech")}
+        >
+          <BankIcon size={21} />
+          <span>Fintech</span>
         </button>
         <button
           type="button"

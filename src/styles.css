@@ -64,6 +64,9 @@
   --src-reading: #0f766e;
   --src-reading-bg: rgba(15, 118, 110, 0.1);
   --src-reading-border: rgba(15, 118, 110, 0.25);
+  --src-fintech: #b45309;
+  --src-fintech-bg: rgba(217, 119, 6, 0.1);
+  --src-fintech-border: rgba(217, 119, 6, 0.25);
   --quad-techniques: #0369a1;
   --quad-tools: #6d28d9;
   --quad-platforms: #047857;
@@ -143,6 +146,9 @@
   --src-reading: #2dd4bf;
   --src-reading-bg: rgba(45, 212, 191, 0.12);
   --src-reading-border: rgba(45, 212, 191, 0.28);
+  --src-fintech: #fbbf24;
+  --src-fintech-bg: rgba(251, 191, 36, 0.12);
+  --src-fintech-border: rgba(251, 191, 36, 0.28);
   --quad-techniques: #38bdf8;
   --quad-tools: #a78bfa;
   --quad-platforms: #34d399;
@@ -791,6 +797,12 @@ img {
   color: var(--src-reading);
   background: var(--src-reading-bg);
   border-color: var(--src-reading-border);
+}
+
+.src-fintech {
+  color: var(--src-fintech);
+  background: var(--src-fintech-bg);
+  border-color: var(--src-fintech-border);
 }
 
 .card-insights {

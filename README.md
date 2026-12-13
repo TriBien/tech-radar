@@ -4,8 +4,9 @@ A mobile-first technology radar that answers a simple question:
 
 > How are real engineering teams using technology to solve real problems?
 
-It crawls engineering blogs, Hacker News, DEV, Reddit, GitHub Trending and the curated
-reading list (`reading_urls.txt`) every day,
+It crawls engineering blogs, Hacker News, DEV, Reddit, GitHub Trending, the curated
+reading list (`reading_urls.txt`) and the curated fintech list (`fintech_urls.txt`, plus
+fintech feeds and HN/DEV topic searches) every day,
 removes duplicate stories, uses an LLM to extract the **problem → approach → outcome**
 behind each story, and plots the technologies on a ThoughtWorks-style radar
 (rings × quadrants). It is a fully static site — no backend — deployed to GitHub Pages.
@@ -20,6 +21,15 @@ behind each story, and plots the technologies on a ThoughtWorks-style radar
   architecture, distributed systems, scaling, data, caching, messaging, reliability,
   security, observability, APIs and cloud infrastructure, collected from popular
   engineering pages.
+- **Fintech tab** — the same library pattern for the fintech domain: blogs, articles,
+  system designs and software architecture about payments, core/digital banking,
+  risk & fraud, AML/KYC/sanctions, trust & safety, streaming/ML infrastructure, graph
+  analytics, data platforms and crypto. It replaces the former standalone `fintech`
+  project: its curated list (281 links) was migrated to `fintech_urls.txt` and is
+  re-imported on every crawl, alongside dedicated fintech RSS feeds (Stripe, Plaid,
+  Grab, Block, Unit21, Kai Waehner, …) and topic searches on Hacker News and DEV.
+  New fintech items in the general feeds (InfoQ, AWS, ThoughtWorks, …) are also
+  classified into the tab automatically.
 - **Historical backfill + unlimited retention** — an optional backfill pulls
   system-design stories from 2020 onward, and the dataset is not capped by default.
 - **Deduplication** — canonical URLs plus title-shingle similarity, so the same article
@@ -74,12 +84,19 @@ npm run crawl:dry -- --sources=hackernews,devto --no-llm
 ### Crawler options
 
 ```bash
-npm run crawl -- --sources=rss,hackernews,devto,reddit,github,reading
+npm run crawl -- --sources=rss,hackernews,devto,reddit,github,reading,fintech
 npm run crawl -- --no-llm        # heuristic enrichment only
 npm run crawl -- --dry-run       # fetch + report, do not write files
 npm run crawl -- --since=2020    # keep items published from 2020 onward
 npm run crawl:backfill           # historical system-design backfill from 2020
+npm run crawl:fintech            # fintech-only crawl (curated list + feeds + HN/DEV search)
+npm run crawl:fintech:dry        # same, dry-run without LLM
 ```
+
+The daily GitHub Actions cron runs the full `npm run crawl`, which includes the
+`fintech` source, so the Fintech tab refreshes with the rest of the site — no separate
+schedule is needed. `--fintech-only` (or `FINTECH_ONLY=1`) restricts a run to
+fintech-classified fetched items, mirroring `--system-design-only`.
 
 `--year=YYYY` is kept as an alias for `--since=YYYY`. The backfill command uses Hacker
 News' Algolia archive to discover architecture stories from 2020 onward, then classifies
@@ -99,6 +116,8 @@ Environment knobs:
 | `RETENTION_DAYS` | `0` | Retention for the local dataset (`0` = unlimited) |
 | `MAX_ARTICLES` | `0` | Maximum retained articles (`0` = unlimited) |
 | `SYSTEM_DESIGN_ONLY` | `0` | Set to `1` to keep only system-design fetched items |
+| `FINTECH_ONLY` | `0` | Set to `1` to keep only fintech fetched items |
+| `FINTECH_URLS_FILE` | `fintech_urls.txt` | Curated fintech list crawled by the fintech source |
 | `READING_URLS_FILE` | `reading_urls.txt` | Curated reading list crawled by the reading source |
 | `DELETED_URLS_FILE` | `deleted_urls.txt` | Articles to permanently exclude from crawls |
 
@@ -157,12 +176,12 @@ LLM_API_KEY=<secret>
 
 ```
 crawler/
-  config.ts               feeds, subreddits, limits
+  config.ts               feeds (incl. FINTECH_FEEDS), subreddits, limits
   run.ts                  pipeline entry point
   build-radar.ts          re-exports shared radar aggregation
   store.ts                read/prune/write public/data
   lib/blocklist.ts        permanent deletion list (deleted_urls.txt)
-  sources/                rss, hackernews, devto, reddit, github, reading
+  sources/                rss, hackernews, devto, reddit, github, reading, fintech
   lib/dedupe.ts           canonical URLs + title similarity
   lib/heuristics.ts       technology dictionary + offline enrichment
   lib/llm.ts              batched, validated LLM enrichment
@@ -170,15 +189,21 @@ shared/types.ts           data model shared by crawler and UI
 shared/build-radar.ts     technology aggregation + ring/trend scoring
 shared/text.ts            text/hash helpers shared by crawler and UI
 shared/system-design.ts   architecture topic taxonomy + relevance classifier
+shared/fintech.ts         fintech topic taxonomy + relevance classifier
 src/                      React + Vite mobile-first UI
 public/data/              generated JSON (committed)
 deleted_urls.txt          permanent article deletion list
+fintech_urls.txt          curated fintech articles (URL | Title | Source | Category)
 .github/workflows/        deploy.yml + crawl.yml
 ```
 
 ## Customization
 
 - **Add a blog:** edit `FEEDS` in `crawler/config.ts`.
+- **Add a fintech blog/feed:** edit `FINTECH_FEEDS` in `crawler/config.ts` (RSS/Atom only —
+  blogs without a feed, e.g. Coinbase/Monzo/Feedzai, are covered by the curated list below).
+- **Add a fintech article:** add a line `URL | Title | Source | Category` to
+  `fintech_urls.txt`; it is imported on the next crawl and mapped to a Fintech-tab topic.
 - **Add a reading source:** add the blog URL to `reading_urls.txt`.
 - **Add subreddits:** edit `REDDIT.subreddits` in `crawler/config.ts`.
 - **Improve offline extraction:** extend `TECH_DICTIONARY` in
@@ -188,6 +213,10 @@ deleted_urls.txt          permanent article deletion list
   future crawl drops it from the generated dataset. Lines starting with `#` are ignored.
 - **Tune the System Design tab:** edit the topic keywords and relevance rules in
   `shared/system-design.ts`; the crawler stores matching `topics` on each article.
+- **Tune the Fintech tab:** edit the topic keywords, core-topic rules and
+  `CATEGORY_TOPIC_MAP` in `shared/fintech.ts`; the crawler stores matching
+  `fintechTopics` on each article, and curated entries keep the topic implied by
+  their category in `fintech_urls.txt`.
 - **Change the radar shape:** edit ring/quadrant definitions in `shared/types.ts` and
   the colors/labels in `src/lib/radar.ts`.
 - **Retention:** `RETENTION_DAYS` and `MAX_ARTICLES` in `crawler/config.ts`.

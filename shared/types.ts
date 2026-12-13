@@ -10,7 +10,14 @@ export const RINGS = ["Adopt", "Trial", "Assess", "Hold"] as const;
 export type Quadrant = (typeof QUADRANTS)[number];
 export type Ring = (typeof RINGS)[number];
 
-export type SourceKind = "rss" | "hackernews" | "devto" | "reddit" | "github" | "reading";
+export type SourceKind =
+  | "rss"
+  | "hackernews"
+  | "devto"
+  | "reddit"
+  | "github"
+  | "reading"
+  | "fintech";
 
 export interface TechnologyMention {
   name: string;
@@ -38,6 +45,8 @@ export interface Article {
   lang?: string;
   enriched: boolean;
   topics?: string[];
+  /** Fintech topic ids (see shared/fintech.ts) when the story is fintech. */
+  fintechTopics?: string[];
 }
 
 export interface RadarItem {

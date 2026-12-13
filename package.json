@@ -10,6 +10,8 @@
     "crawl": "tsx crawler/run.ts",
     "crawl:dry": "tsx crawler/run.ts --dry-run --no-llm",
     "crawl:backfill": "tsx crawler/run.ts --sources=hackernews --since=2020 --system-design-only --no-llm",
+    "crawl:fintech": "tsx crawler/run.ts --sources=fintech --fintech-only",
+    "crawl:fintech:dry": "tsx crawler/run.ts --sources=fintech --fintech-only --dry-run --no-llm",
     "typecheck": "tsc --noEmit",
     "lint": "tsc --noEmit"
   },

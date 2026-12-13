@@ -45,6 +45,7 @@ export const SOURCE_META: Record<SourceKind, { label: string; className: string 
   reddit: { label: "Reddit", className: "src-reddit" },
   github: { label: "GitHub", className: "src-github" },
   reading: { label: "Reading list", className: "src-reading" },
+  fintech: { label: "Fintech", className: "src-fintech" },
 };
 
 // Screen angles (radians, y grows downwards).

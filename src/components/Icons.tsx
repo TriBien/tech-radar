@@ -48,6 +48,27 @@ export function ArchitectureIcon({ size = 22, className }: IconProps) {
   );
 }
 
+export function BankIcon({ size = 22, className }: IconProps) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.7"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+      aria-hidden="true"
+    >
+      <path d="M4 20h16M5 20v-7M9.5 20v-7M14.5 20v-7M19 20v-7" />
+      <path d="M3 9.5 12 4l9 5.5" />
+      <path d="M7.5 10.5h.01M12 10.5h.01M16.5 10.5h.01" />
+    </svg>
+  );
+}
+
 export function FeedIcon({ size = 22, className }: IconProps) {
   return (
     <svg

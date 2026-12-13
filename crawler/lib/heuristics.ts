@@ -251,6 +251,10 @@ const TAG_RULES: { tag: string; aliases: string[] }[] = [
   { tag: "testing", aliases: ["testing", "test", "quality assurance", "e2e"] },
   { tag: "messaging", aliases: ["messaging", "queue", "kafka", "event-driven", "pub/sub"] },
   { tag: "edge", aliases: ["edge", "cdn", "distributed", "global"] },
+  { tag: "fintech", aliases: ["fintech", "payment", "payments", "banking", "ledger", "e-money"] },
+  { tag: "payments", aliases: ["payments", "payment processing", "card payment", "checkout", "settlement"] },
+  { tag: "fraud", aliases: ["fraud detection", "fraud prevention", "risk engine", "risk scoring", "chargeback"] },
+  { tag: "aml", aliases: ["anti-money laundering", "aml", "transaction monitoring", "kyc", "sanctions screening"] },
 ];
 
 export function inferTags(text: string, limit = 5): string[] {

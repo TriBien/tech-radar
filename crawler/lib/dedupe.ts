@@ -195,6 +195,10 @@ function mergeInto(target: Article, duplicate: Article): void {
   const tags = new Set([...target.tags, ...duplicate.tags]);
   target.tags = [...tags];
 
+  if (duplicate.fintechTopics?.length) {
+    target.fintechTopics = [...new Set([...(target.fintechTopics ?? []), ...duplicate.fintechTopics])];
+  }
+
   if (!target.image && duplicate.image) target.image = duplicate.image;
   if (!target.author && duplicate.author) target.author = duplicate.author;
   if (!target.summary || target.summary.length < 80) {

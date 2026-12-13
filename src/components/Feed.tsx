@@ -217,6 +217,8 @@ function labelForSource(kind: SourceKind): string {
       return "GitHub";
     case "reading":
       return "Reading";
+    case "fintech":
+      return "Fintech";
     default:
       return kind;
   }

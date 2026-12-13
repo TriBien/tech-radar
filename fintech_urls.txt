@@ -1,0 +1,286 @@
+# Curated fintech articles migrated from the former `fintech` project
+# (risk_fraud_aml_engineering_urls.txt + Fintech Engineering Reader POSTS).
+# Format per line: URL | Title | Source | Category
+# Consumed by crawler/sources/fintech.ts on every crawl; add new links here.
+
+https://medium.com/@blakelassiter/designing-a-fraud-detection-system-from-requirements-to-architecture-d2225218e402 | Designing a Fraud Detection System: From Requirements to Architecture | Medium - Blake Lassiter | Real-Time Fraud Detection
+https://datavidhya.com/learn/de-system-design/question-breakdowns-advanced/real-time-fraud-detection/ | Fraud Detection Data Engineering System Design | DataVidhya | Real-Time Fraud Detection
+https://systemdr.systemdrd.com/p/fraud-detection-system-architecture | Fraud Detection System Architecture: PayPal & Uber Patterns | SystemDR | Real-Time Fraud Detection
+https://www.uber.com/us/en/blog/project-radar-intelligent-early-fraud-detection/ | Project RADAR: Intelligent Early Fraud Detection System with Humans in the Loop | Uber Engineering | Real-Time Fraud Detection
+https://blog.bytebytego.com/p/how-stripe-detects-fraudulent-transactions | How Stripe Detects Fraudulent Transactions Within 100 ms | ByteByteGo | Real-Time Fraud Detection
+https://stripe.com/guides/primer-on-machine-learning-for-fraud-protection | A Primer on Machine Learning for Fraud Detection | Stripe | Real-Time Fraud Detection
+https://www.tinybird.co/blog/how-to-build-a-real-time-fraud-detection-system | How to Build a Real-Time Fraud Detection System | Tinybird | Real-Time Fraud Detection
+https://www.linkedin.com/top-content/technology/fraud-detection-methods/low-latency-fraud-prevention-architecture/ | Low-Latency Fraud Prevention Architecture | Kai Waehner | Real-Time Fraud Detection
+https://izantechnologies.com/blog/fraud-detection-machine-learning-architecture-reference-design-and-patterns | Fraud Detection Machine Learning Architecture & Patterns | Izan Technologies | Real-Time Fraud Detection
+https://pub.towardsai.net/designing-real-time-features-for-fraud-detection-at-scale-490afd927152 | Designing Real-Time Features for Fraud Detection at Scale | Towards AI | Real-Time Fraud Detection
+https://learn.microsoft.com/en-us/fabric/real-time-intelligence/architectures/fraud-detection | Fraud Detection Architecture with Real-Time Intelligence | Microsoft Learn | Real-Time Fraud Detection
+https://redis.io/blog/transaction-monitoring-system/ | Transaction Monitoring System: Architecture Guide | Redis | AML & Transaction Monitoring
+https://medium.com/@vontamar/building-real-world-aml-systems-a-complete-guide-to-open-source-implementation-and-mlops-5b9e5fb8dd4e | Building Real-World AML Systems: Open Source & MLOps Integration | Medium - Amarnadh Vonteddu | AML & Transaction Monitoring
+https://www.linkedin.com/pulse/architecting-ai-anti-money-laundering-system-momin-ali-grszf | Architecting an AI Anti-Money Laundering System | Momin Ali | AML & Transaction Monitoring
+https://www.feedzai.com/blog/enhancing-anti-money-laundering-systems-architecture/ | Enhancing Anti-Money Laundering Systems Architecture | Feedzai | AML & Transaction Monitoring
+https://www.feedzai.com/blog/ | Feedzai Blog: Financial Crime, AML & AI Technology |  | AML & Transaction Monitoring
+https://saigontechnology.com/blog/kyc-aml-automation/ | KYC/AML Automation: How to Build It Into Your Fintech Product | Saigon Technology | AML & Transaction Monitoring
+https://geekyants.com/blog/aml-anti-money-laundering-software-development-guide-build-secure-fintech-apps | AML Software Development Guide | GeekyAnts | AML & Transaction Monitoring
+https://www.protechtgroup.com/en-us/blog/anti-money-laundering-aml-fraud-detection-and-compliance | Anti-Money Laundering (AML), Fraud Detection & Compliance Architecture | Protecht Group | AML & Transaction Monitoring
+https://www.ssrn.com/abstract=5930535 | Building Effective Anti-Money Laundering Systems | SSRN Paper 5930535 | AML & Transaction Monitoring
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5963374 | Building Effective Anti-Money Laundering Systems | SSRN Paper 5963374 | AML & Transaction Monitoring
+https://engineering.grab.com/graph-for-fraud-detection | Graph for Fraud Detection | Grab Tech Engineering | Graph Analytics & GNN
+https://developer.nvidia.com/blog/supercharging-fraud-detection-in-financial-services-with-graph-neural-networks/ | Supercharging Fraud Detection in Financial Services with Graph Neural Networks | NVIDIA Technical Blog | Graph Analytics & GNN
+https://medium.com/@brian-curry-research/graph-neural-networks-and-network-analysis-to-detect-financial-fraud-ddd636c129db | Graph Neural Networks and Network Analysis to Detect Financial Fraud | Medium - Brian James Curry | Graph Analytics & GNN
+https://www.tigergraph.com/blog/aml-graph-analytics-money-laundering/ | AML with Graph Analytics: Detecting Money Laundering | TigerGraph | Graph Analytics & GNN
+https://neo4j.com/blog/fraud-detection/top-10-use-cases-anti-money-laundering/ | Top 10 Use Cases: Anti-Money Laundering | Neo4j | Graph Analytics & GNN
+https://www.everestgrp.com/blog/tracing-digital-breadcrumbs-how-graph-neural-networks-are-reshaping-fraud-management-blog.html | Tracing Digital Breadcrumbs: How Graph Neural Networks Are Reshaping Fraud Management | Everest Group | Graph Analytics & GNN
+https://journaljerr.com/index.php/JERR/article/view/1787 | Graph Neural Networks for Multi-Layered Financial Crime Detection | JERR | Graph Analytics & GNN
+https://medium.com/@gupta.rajneesh2010/26-risk-scoring-engine-design-bb9e6d3090f9 | Risk Scoring Engine Design | Medium - Rajneesh Gupta | Risk Scoring & Platform Architecture
+https://flexgate.tech/blog/payment-risk-engine-architecture-scoring-logic/ | Payment Risk Engine Architecture: Scoring & Control Logic | Flexgate | Risk Scoring & Platform Architecture
+https://www.pxp.io/payments-glossary/risk-engine | Risk Engine: Definition & How It Works | PXP | Risk Scoring & Platform Architecture
+https://the-power-of.ai/industry/finance-fintech/topic/risk-scoring-engines | Risk Scoring Engines in Finance and FinTech | The Power of AI | Risk Scoring & Platform Architecture
+https://youngandaspire-fastapi_htmx_business_risk_assessment.mintlify.app/architecture/risk-engine | Fintech Risk Monitor: Risk Engine Architecture | Mintlify | Risk Scoring & Platform Architecture
+https://www.coinbase.com/fr/blog/landing/engineering | Coinbase Engineering Blog | Risk ML & Model Retraining | Risk Scoring & Platform Architecture
+https://www.evalueserve.com/blog/the-rise-of-modular-risk-architecture/ | Modular Risk Architecture: Its Rise and Its Benefits | Evalueserve | Risk Scoring & Platform Architecture
+https://prostrive.io/blog/fintech-software-architecture | FinTech Software Architecture Blueprint | Prostrive | Risk Scoring & Platform Architecture
+https://www.irejournals.com/paper-details/1716618 | Designing Resilient Financial Software Platforms | IRE Journals | Risk Scoring & Platform Architecture
+https://www.mdpi.com/1999-4893/19/5/354 | A Survey of Machine Learning and Deep Learning for Financial Fraud Detection | MDPI Algorithms | Risk Scoring & Platform Architecture
+https://techcabal.com/2026/01/09/fraud-detection-in-nigeria/ | Fraud detection in nigeria |  | Research & Other
+https://www.infoq.cn/article/E3OFF8UcN4NQQmGRKd9b | InfoQ China article |  | Research & Other
+https://sphinxhq.com/blog-posts/real-time-aml-monitoring | Real time aml monitoring |  | Research & Other
+https://github.com/Cesco556/aml-transaction-monitoring-engine/blob/main/docs/ARCHITECTURE.md | ARCHITECTURE.md — aml-transaction-monitoring-engine |  | Research & Other
+https://redpanda-data.medium.com/detecting-fraud-in-real-time-using-redpanda-and-pinecone-b0f4d5f3fa1a | Detecting fraud in real time using redpanda and pinecone b0f4d5f3fa1a |  | Research & Other
+https://zenodo.org/records/20131919 | Zenodo record |  | Research & Other
+https://ieeexplore.ieee.org/document/11507565 | IEEE paper |  | Research & Other
+https://ieeexplore.ieee.org/document/11114560 | IEEE paper |  | Research & Other
+https://link.springer.com/article/10.1007/s12083-025-02086-6 | Springer article |  | Research & Other
+https://ieeexplore.ieee.org/abstract/document/11407168 | IEEE paper |  | Research & Other
+https://ieeexplore.ieee.org/abstract/document/11399631 | IEEE paper |  | Research & Other
+https://www.nature.com/articles/s41598-026-66643-6_reference.pdf | Nature article |  | Research & Other
+https://www.nature.com/articles/s41598-026-59642-0_reference.pdf | Nature article |  | Research & Other
+https://patents.google.com/patent/US20260105438A1/en | Google Patents filing |  | Research & Other
+https://stripe.com/blog/a-primer-on-machine-learning-for-fraud-detection | A primer on machine learning for fraud detection (Radar) | Stripe | Payments & Fintech
+https://stripe.dev/blog/how-we-built-it-stripe-radar | How we built it: Stripe Radar | Stripe | Payments & Fintech
+https://stripe.dev/blog/scaling-radar-fighting-fraud-with-agent-assisted-machine-learning | Scaling Radar: Fighting fraud with agent-assisted machine learning | Stripe | Payments & Fintech
+https://medium.com/paypal-tech/machine-learning-model-ci-cd-and-shadow-platform-8c4f44998c78 | Deploying large-scale fraud detection ML models: CI/CD and shadow platform | PayPal | Payments & Fintech
+https://developer.squareup.com/blog/a-peek-into-machine-learning-at-square/ | A peek into machine learning at Square (risk & fraud) | Square | Payments & Fintech
+https://block.xyz/inside/arming-square-customer-service-with-technology-to-detect-fraud-over-the-phone | Voice authentication ML to detect fraud over the phone | Block/Square | Payments & Fintech
+https://shopify.engineering/machine-learning-at-shopify | Augmented commerce: Machine learning at Shopify (incl. fraud) | Shopify | Payments & Fintech
+https://www.shopify.com/enterprise/blog/shopify-payments-pre-authorization | Payments pre-authorization ML: payment success vs fraud chargebacks | Shopify | Payments & Fintech
+https://medium.com/brexeng/using-real-time-log-data-for-fraud-detection-dd63bd8181f5 | Using real-time log data for fraud detection | Brex | Payments & Fintech
+https://engineering.razorpay.com/meet-bumblebee-the-multi-agent-ai-architecture-that-changed-fraud-detection-at-razorpay-c2b6d5704f51 | Meet Bumblebee: multi-agent AI architecture for fraud detection | Razorpay | Payments & Fintech
+https://dev.to/razorpaytech/meet-bumblebee-agentic-ai-flagging-risky-merchants-in-under-90-seconds-2nlf | Bumblebee: agentic AI flagging risky merchants in under 90 seconds (dev.to mirror) | Razorpay | Payments & Fintech
+https://engineering.razorpay.com/how-does-razorpay-capital-detect-duplicate-or-fraud-merchants-5ddc67e1535a | Detecting duplicate or fraud merchants | Razorpay Capital | Payments & Fintech
+https://building.nu.com/practices-to-scale-machine-learning-operations/ | Practices to scale ML operations (real-time fraud detection) | Nubank | Payments & Fintech
+https://www.uber.com/us/en/blog/mastermind/ | Mastermind: rules engine to combat fraud | Uber | Marketplaces & Consumer Platforms
+https://www.uber.com/us/en/blog/risk-entity-watch/ | Risk Entity Watch: anomaly detection to fight fraud | Uber | Marketplaces & Consumer Platforms
+https://www.uber.com/us/en/blog/ubers-payments-platform/ | Zero-Sum by Design: 10 years of Uber's Payments Platform (risk-adjacent architecture) | Uber | Marketplaces & Consumer Platforms
+https://eng.lyft.com/from-shallow-to-deep-learning-in-fraud-9dafcbcef743 | From shallow to deep learning in fraud | Lyft | Marketplaces & Consumer Platforms
+https://eng.lyft.com/building-a-large-scale-unsupervised-model-anomaly-detection-system-part-1-aca4766a823c | Building a large-scale unsupervised anomaly detection system (Part 1) | Lyft | Marketplaces & Consumer Platforms
+https://medium.com/airbnb-engineering/fighting-financial-fraud-with-targeted-friction-82d950d8900e | Fighting financial fraud with targeted friction | Airbnb | Marketplaces & Consumer Platforms
+https://medium.com/airbnb-engineering/architecting-a-machine-learning-system-for-risk-941abbba5a60 | Architecting a machine learning system for risk | Airbnb | Marketplaces & Consumer Platforms
+https://careersatdoordash.com/blog/doordash-fraud-insights-from-building-a-real-time-rules-engine/ | Insights from building a real-time rules engine (fraud) | DoorDash | Marketplaces & Consumer Platforms
+https://careersatdoordash.com/blog/doordash-anomaly-detection-platform-to-catch-fraud-trends/ | Building an anomaly detection platform to catch fraud trends | DoorDash | Marketplaces & Consumer Platforms
+https://deliveryhero.jobs/blog/building-a-real-time-anti-fraud-system/ | Building a real-time anti-fraud system | Delivery Hero | Marketplaces & Consumer Platforms
+https://engineering.grab.com/griffin | Griffin: anti-fraud risk rule engine, billions of predictions daily | Grab | Marketplaces & Consumer Platforms
+https://engineering.grab.com/using-grabs-trust-counter-service-to-detect-fraud-successfully | Trust Counter Service to detect fraud successfully | Grab | Marketplaces & Consumer Platforms
+https://engineering.grab.com/graph-anomaly-model | GraphBEAN: unsupervised graph anomaly detection | Grab | Marketplaces & Consumer Platforms
+https://medium.com/gojekengineering/gosage-how-we-detect-fraud-syndicates-at-gojek-with-graph-neural-networks-d4d0f4890de1 | GoSage: detecting fraud syndicates with graph neural networks | Gojek | Marketplaces & Consumer Platforms
+https://www.gojek.io/blog/introducing-clickstream | Clickstream: real-time analytics platform (driver fraud detection use case) | Gojek | Marketplaces & Consumer Platforms
+https://medium.com/pinterest-engineering/fighting-spam-with-guardian-a-real-time-analytics-and-rules-engine-938e7e61fa27 | Fighting spam with Guardian: real-time analytics and rules engine | Pinterest | Marketplaces & Consumer Platforms
+https://medium.com/pinterest-engineering/fighting-spam-using-clustering-and-automated-rule-creation-1c01d8c11a05 | Fighting spam using clustering and automated rule creation | Pinterest | Marketplaces & Consumer Platforms
+https://medium.com/pinterest-engineering/how-pinterest-fights-spam-using-machine-learning-d0ee2589f00a | How Pinterest fights spam using machine learning | Pinterest | Marketplaces & Consumer Platforms
+https://www.linkedin.com/blog/engineering/trust-and-safety/using-deep-learning-to-detect-abusive-sequences-of-member-activi | Deep learning to detect abusive sequences of member activity | LinkedIn | Marketplaces & Consumer Platforms
+https://www.linkedin.com/blog/engineering/data-management/isolation-forest | Isolation forest for abuse detection | LinkedIn | Marketplaces & Consumer Platforms
+https://www.linkedin.com/blog/engineering/trust-and-safety/automated-fake-account-detection-at-linkedin | Automated fake account detection at LinkedIn | LinkedIn | Marketplaces & Consumer Platforms
+https://www.linkedin.com/blog/engineering/trust-and-safety/building-trust-and-combating-abuse-on-our-platform | Building trust and combating abuse on our platform (anti-abuse infra) | LinkedIn | Marketplaces & Consumer Platforms
+https://engineering.fb.com/2019/12/13/security/fighting-abuse-scale-2019/ | Fighting Abuse @Scale 2019 recap | Meta | Marketplaces & Consumer Platforms
+https://blog.x.com/engineering/en_us/a/2014/fighting-spam-with-botmaker | Fighting spam with BotMaker | Twitter/X | Marketplaces & Consumer Platforms
+https://blog.x.com/en_us/topics/company/2018/how-twitter-is-fighting-spam-and-malicious-automation | How Twitter is fighting spam and malicious automation | Twitter/X | Marketplaces & Consumer Platforms
+https://blog.cloudflare.com/cloudflare-bot-management-machine-learning-and-more | Bot Management: machine learning and more | Cloudflare | Marketplaces & Consumer Platforms
+https://blog.cloudflare.com/monitoring-machine-learning-models-for-bot-detection | Monitoring machine learning models for bot detection | Cloudflare | Marketplaces & Consumer Platforms
+https://blog.cloudflare.com/residential-proxy-bot-detection-using-machine-learning | ML detection of bots leveraging residential proxies | Cloudflare | Marketplaces & Consumer Platforms
+https://blog.cloudflare.com/per-customer-bot-defenses | Per-customer defenses against advanced bots (anomaly detection) | Cloudflare | Marketplaces & Consumer Platforms
+https://blog.cloudflare.com/introducing-adaptive-intelligence | Adaptive intelligence: undermining the economics of bot attacks | Cloudflare | Marketplaces & Consumer Platforms
+https://blog.cloudflare.com/good-and-bad-agentic-behaviors | Good and bad agentic behaviors (Web Integrity & Trust team) | Cloudflare | Marketplaces & Consumer Platforms
+https://blog.google/products/ads-commerce/using-ai-to-fight-invalid-ad-traffic/ | Using AI to fight invalid ad traffic (ad fraud) | Google | Marketplaces & Consumer Platforms
+https://monzo.com/blog/machine-learning-at-monzo-in-2025 | Machine learning at Monzo in 2025 (fraud platform) | Monzo | Digital Banks & Crypto
+https://monzo.com/blog/representation-learning-for-enhanced-fraud-detection | Representation learning for enhanced fraud detection | Monzo | Digital Banks & Crypto
+https://monzo.com/blog/combining-generative-ai-and-predictive-modelling-to-fight-financial-crime | Combining generative AI and predictive modelling to fight financial crime | Monzo | Digital Banks & Crypto
+https://medium.com/data-monzo/machine-learning-at-monzo-d83a7d1a71e1 | Machine learning at Monzo in 2020 | Monzo | Digital Banks & Crypto
+https://nlathia.github.io/2021/10/Monzo-ML.html | Machine learning @ Monzo in 2021 | Neal Lathia | Digital Banks & Crypto
+https://www.infoq.com/news/2025/11/monzo-real-time-fraud-detection/ | Monzo's real-time fraud detection architecture (BigQuery) | InfoQ | Digital Banks & Crypto
+https://medium.com/revolut/building-a-state-of-the-art-card-fraud-detection-system-in-9-months-96463d7f652d | Sherlock: building a state-of-the-art card fraud detection system in 9 months | Revolut | Digital Banks & Crypto
+https://aws.amazon.com/solutions/case-studies/n26-case-study/ | Detecting fraud within 500 ms using Flink on AWS (case study) | N26 | Digital Banks & Crypto
+https://wise.com/gb/blog/preventing-and-combating-financial-crime-at-wise | Preventing and combating financial crime at Wise | Wise | Digital Banks & Crypto
+https://www.coinbase.com/blog/part-one-how-coinbase-built-evaluated-and-post-trained-a-fraud-agent | Owning Intelligence 1/3: building a fraud agent | Coinbase | Digital Banks & Crypto
+https://www.coinbase.com/blog/part-two-owning-intelligence-series | Owning Intelligence 2/3: evaluating fraud models | Coinbase | Digital Banks & Crypto
+https://www.coinbase.com/blog/part-three-owning-intelligence-series | Owning Intelligence 3/3: post-training a fraud agent | Coinbase | Digital Banks & Crypto
+https://www.coinbase.com/blog/automating-risk-model-retrain-loop-with-agentic-skills | Automating risk model retrain loop with agentic skills | Coinbase | Digital Banks & Crypto
+https://www.coinbase.com/blog/agentic-llm-powered-signal-discovery-for-fraud-detection | Search, don't browse: agentic LLM signal discovery for fraud detection | Coinbase | Digital Banks & Crypto
+https://www.databricks.com/customers/coinbase/lakeflow | Real-time fraud detection on Databricks (case study) | Coinbase | Digital Banks & Crypto
+https://www.feedzai.com/blog/sanctions-screening/ | Sanctions screening challenges and best practices | Feedzai | AML, Sanctions & KYC
+https://aws.amazon.com/blogs/big-data/implement-anti-money-laundering-solutions-on-aws/ | Implement anti-money laundering solutions on AWS (transaction monitoring) | AWS | AML, Sanctions & KYC
+https://aws.amazon.com/blogs/architecture/fico-fraud-detection-and-anti-money-laundering-with-aws-lambda-and-aws-step-functions/ | FICO: fraud detection and AML with Lambda and Step Functions | AWS | AML, Sanctions & KYC
+https://aws.amazon.com/blogs/architecture/financial-crime-discovery-using-amazon-eks-and-graph-databases/ | Financial crime discovery using Amazon EKS and graph databases | AWS | AML, Sanctions & KYC
+https://aws.amazon.com/blogs/industries/banking-fraud-detection-with-machine-learning-and-real-time-analytics-on-aws/ | Banking fraud detection with ML and real-time analytics (ATO + AML) | AWS | AML, Sanctions & KYC
+https://docs.cloud.google.com/financial-services/anti-money-laundering/docs/concepts/architectural-overview | Anti Money Laundering AI: architectural overview | Google Cloud | AML, Sanctions & KYC
+https://www.databricks.com/blog/2021/07/16/aml-solutions-at-scale-using-databricks-lakehouse-platform.html | AML solutions at scale with the lakehouse platform | Databricks | AML, Sanctions & KYC
+https://www.schabell.org/2020/10/payments-architecture-anti-money-laundering-example.html | Payments architecture: anti-money laundering example | Eric Schabell | AML, Sanctions & KYC
+https://www.vamsitalkstech.com/aml/anti-money-laundering-aml-industry-insights-reference-architectures/ | AML industry insights & reference architectures (index of 8 posts) | VamsiTalksTech | AML, Sanctions & KYC
+https://www.vamsitalkstech.com/aml/deter-financial-crime-by-creating-an-effective-anti-money-laundering-aml-program-12/ | Deter financial crime: effective AML program (1/2) | VamsiTalksTech | AML, Sanctions & KYC
+https://www.vamsitalkstech.com/transformation/how-big-data-predictive-analytics-transform-aml-compliance-in-banking-payments-22/ | Big data & predictive analytics transform AML compliance (2/2) | VamsiTalksTech | AML, Sanctions & KYC
+https://www.vamsitalkstech.com/risk/big-data-bankings-new-weapon-in-war-against-financial-crime-12/ | Banking's new weapon against financial crime (1/2) | VamsiTalksTech | AML, Sanctions & KYC
+https://www.vamsitalkstech.com/risk/big-data-bankings-new-weapon-in-war-against-financial-crime-22/ | Banking's new weapon against financial crime (2/2, reference architecture) | VamsiTalksTech | AML, Sanctions & KYC
+https://didit.me/blog/sanctions-screening-microservice-architecture/ | Sanctions screening microservice: Go, Kafka, OPA | Didit | AML, Sanctions & KYC
+https://www.sanctions.io/blog/embedding-sanctions-screening-as-a-product-feature | Embedding sanctions screening as a product feature (API architecture) | sanctions.io | AML, Sanctions & KYC
+https://checklynx.com/en/resources/guides/real-time-sanctions-screening-api-architecture | Real-time sanctions screening API architecture guide | Checklynx | AML, Sanctions & KYC
+https://www.unit21.ai/blog/the-complete-guide-to-transaction-monitoring | AML transaction monitoring: complete guide | Unit21 | AML, Sanctions & KYC
+https://www.unit21.ai/blog/the-new-unit21-why-we-rebuilt-everything-around-ai-agents | Why we rebuilt everything around AI agents (detection platform architecture) | Unit21 | AML, Sanctions & KYC
+https://www.unit21.ai/fraud-aml-dictionary/fraud-rules-engine | Fraud rules engine (dictionary / design) | Unit21 | AML, Sanctions & KYC
+https://www.unit21.ai/blog/suspicious-activity-reporting-best-practices | Suspicious activity reporting: 6 best practices | Unit21 | AML, Sanctions & KYC
+https://www.unit21.ai/blog/aml-101-how-to-use-our-advanced-fraud-detection-model | AML 101: using an advanced fraud detection model | Unit21 | AML, Sanctions & KYC
+https://www.flagright.com/bite-sized-compliance/the-art-of-developing-effective-aml-transaction-monitoring-rules | The art of developing effective AML transaction monitoring rules | Flagright | AML, Sanctions & KYC
+https://blog.dataopslabs.com/designing-an-ambient-ai-agent-for-real-time-anti-money-laundering-aml-using-aws-strands-part-1 | Ambient AI agent for real-time AML using AWS Strands (Part 1) | DataOpsLabs | AML, Sanctions & KYC
+https://dev.to/aws/dev-track-spotlight-anti-money-laundering-multi-agent-orchestration-with-aws-strands-dev326-6p8 | AML multi-agent orchestration with AWS Strands (serverless) | dev.to/AWS | AML, Sanctions & KYC
+https://aws.amazon.com/blogs/architecture/modernizing-kyc-with-aws-serverless-solutions-and-agentic-ai-for-financial-services/ | Modernizing KYC with serverless solutions and agentic AI | AWS | AML, Sanctions & KYC
+https://kanopylabs.com/blog/how-to-build-a-kyc-identity-verification-system | How to build a KYC and identity verification system | KanopyLabs | AML, Sanctions & KYC
+https://www.alloy.com/blog/when-and-how-to-file-a-suspicious-activity-report-sar | When and how to file a Suspicious Activity Report (SAR) | Alloy | AML, Sanctions & KYC
+https://www.kai-waehner.de/blog/2022/10/25/fraud-detection-with-apache-kafka-ksql-and-apache-flink/ | Fraud detection with Apache Kafka, ksqlDB and Apache Flink | Kai Waehner | Streaming & Feature Infrastructure
+https://www.kai-waehner.de/blog/2025/04/28/fraud-detection-in-mobility-services-ride-hailing-food-delivery-with-data-streaming-using-apache-kafka-and-flink/ | Fraud detection in mobility services with Kafka and Flink | Kai Waehner | Streaming & Feature Infrastructure
+https://www.kai-waehner.de/blog/2025/07/24/pinterest-fights-spam-and-abuse-with-kafka-and-flink-a-deep-dive-into-the-guardian-rules-engine/ | Pinterest Guardian rules engine deep dive (Kafka + Flink) | Kai Waehner | Streaming & Feature Infrastructure
+https://www.confluent.io/blog/real-time-streaming-prevents-fraud/ | How real-time streaming prevents fraud in banking & payments | Confluent | Streaming & Feature Infrastructure
+https://www.alibabacloud.com/blog/a-guide-to-preventing-fraud-detection-in-real-time-with-apache-flink_602024 | Real-time fraud detection with Apache Flink (Pattern API) | Alibaba Cloud | Streaming & Feature Infrastructure
+https://www.elastic.co/blog/building-fraud-detection-framework | Detecting the undetectable: building a fraud detection framework | Elastic | Streaming & Feature Infrastructure
+https://redis.io/blog/ai-in-payment-processing/ | AI in payment processing: real-time fraud detection (<100ms) | Redis | Streaming & Feature Infrastructure
+https://www.databricks.com/blog/real-time-fraud-detection-feature-views | Real-time fraud detection with Feature Views (Kafka to live score) | Databricks | Streaming & Feature Infrastructure
+https://hazelcast.com/blog/supercharging-real-time-machine-learning-pipelines-with-feature-stores/ | Real-time ML pipelines with feature stores (fraud tutorial) | Hazelcast | Streaming & Feature Infrastructure
+https://www.sardine.ai/engineering/building-a-fincrime-feature-store-how-we-use-golang-and-dataflow-df5c0 | Building a fincrime feature store with Golang and Dataflow | Sardine | Streaming & Feature Infrastructure
+https://eng.lyft.com/ml-feature-serving-infrastructure-at-lyft-d30bf2d3c32a | ML feature serving infrastructure at Lyft | Lyft | Streaming & Feature Infrastructure
+https://aws.amazon.com/blogs/machine-learning/build-a-gnn-based-real-time-fraud-detection-solution-using-amazon-sagemaker-amazon-neptune-and-the-deep-graph-library/ | GNN-based real-time fraud detection (SageMaker + Neptune + DGL) | AWS | Streaming & Feature Infrastructure
+https://www.amazon.science/code-and-datasets/real-time-fraud-detection-with-graph-neural-network-on-dgl | Real-time fraud detection with GNN on DGL (blueprint) | Amazon Science | Streaming & Feature Infrastructure
+https://www.thoughtworks.com/en-us/insights/articles/graph-neural-networks-in-fraud-prevention | GNNs: modernizing fraud prevention in financial services | Thoughtworks | Streaming & Feature Infrastructure
+https://www.cesarsotovalero.net/blog/from-classical-ml-to-dnns-and-gnns-for-real-time-financial-fraud-detection.html | From classical ML to DNNs and GNNs for real-time fraud detection | Cesar Soto Valero | Streaming & Feature Infrastructure
+https://medium.com/yugen-ai-technology-blog/real-time-fraud-detection-using-apache-flink-part-1-f4b1c9d6e952 | Real-time fraud detection using Apache Flink (Part 1) | Yugen AI | Streaming & Feature Infrastructure
+https://dev.to/mongodb/real-time-fraud-detection-in-java-with-kafka-streams-and-vector-similarity-n2a | Real-time fraud detection in Java with Kafka Streams and vector similarity | MongoDB | Streaming & Feature Infrastructure
+https://www.conduktor.io/glossary/real-time-fraud-detection-with-streaming | Real-time fraud detection with streaming (architecture glossary) | Conduktor | Streaming & Feature Infrastructure
+https://xebia.com/blog/real-time-machine-learning-considerations-based-on-fraud-detection-use-case/ | Real-time ML considerations based on a fraud detection use case | Xebia | Streaming & Feature Infrastructure
+https://www.exoscale.com/blog/kafka-managed-proof/ | From 24 hours to 24 milliseconds: real-time fraud prevention with Kafka | Exoscale | Streaming & Feature Infrastructure
+https://tacnode.io/post/real-time-fraud-detection-architecture | Real-time fraud detection architecture: the canonical stack | Tacnode | Streaming & Feature Infrastructure
+https://aws.amazon.com/blogs/machine-learning/real-time-fraud-detection-using-aws-serverless-and-machine-learning-services/ | Real-time fraud detection using serverless and ML services | AWS | Cloud Architectures
+https://aws.amazon.com/blogs/machine-learning/detect-fraudulent-transactions-using-machine-learning-with-amazon-sagemaker/ | Detect fraudulent transactions with SageMaker (self-improving pipeline) | AWS | Cloud Architectures
+https://aws.amazon.com/blogs/machine-learning/prevent-account-takeover-at-login-with-the-new-account-takeover-insights-model-in-amazon-fraud-detector/ | Prevent account takeover at login (Account Takeover Insights model) | AWS | Cloud Architectures
+https://aws.amazon.com/blogs/machine-learning/detect-fraud-in-mobile-oriented-businesses-using-grabdefence-device-intelligence-and-amazon-fraud-detector/ | GrabDefence device intelligence + Amazon Fraud Detector | AWS | Cloud Architectures
+https://aws.amazon.com/blogs/apn/how-wipro-improves-financial-fraud-detection-with-real-time-fraud-detection-using-iffd/ | Wipro Intelligent Financial Fraud Detection (IFFD) | AWS | Cloud Architectures
+https://aws.amazon.com/blogs/big-data/how-razorpay-built-real-time-anomaly-detection-with-amazon-msk/ | Razorpay ADA: real-time anomaly detection with Amazon MSK | AWS | Cloud Architectures
+https://aws.amazon.com/blogs/machine-learning/modernize-and-migrate-on-premises-fraud-detection-machine-learning-workflows-to-amazon-sagemaker/ | Modernize/migrate on-prem fraud detection ML workflows to SageMaker (Radial) | AWS | Cloud Architectures
+https://aws.amazon.com/blogs/machine-learning/catching-fraud-faster-by-building-a-proof-of-concept-in-amazon-fraud-detector/ | Catching fraud faster: proof of concept in Amazon Fraud Detector | AWS | Cloud Architectures
+https://cloud.google.com/blog/products/data-analytics/how-to-build-a-fraud-detection-solution | How to build a fraud detection solution (smart analytics pattern) | Google Cloud | Cloud Architectures
+https://cloud.google.com/blog/products/data-analytics/how-sift-delivers-fraud-detection-workflow-backtesting-at-scale | How Sift delivers fraud detection workflow backtesting at scale | Google Cloud | Cloud Architectures
+https://builder.aws.com/content/3JaxY34j1OeKihQplwZwdwRoBIq/building-an-ai-powered-anti-money-laundering-detection-system-with-aws | Building an AI-powered AML detection system with AWS | AWS Builder | Cloud Architectures
+https://blog.bytebytego.com/p/how-nubank-uses-ai-models-to-analyze | How Nubank uses AI models to analyze transaction data | ByteByteGo | System Design
+https://blog.bytebytego.com/p/how-lyft-built-an-ml-platform-that | How Lyft built an ML platform that serves millions | ByteByteGo | System Design
+https://www.bugfree.ai/system-design/real-time-fraud-detection | Design a real-time fraud detection system | BugFree.ai | System Design
+https://desiarchitect.com/system-design-notes/case-files/fraud-detection.html | Design PhonePe/Paytm real-time fraud detection engine (<50ms) | DesiArchitect | System Design
+https://manishmazumder5.substack.com/p/real-time-fraud-detection-ml-system | Real-time fraud detection: ML system design interviews | Manish Mazumder | System Design
+https://ai.plainenglish.io/real-time-fraud-detection-in-banking-ml-system-design-use-case-1-e84a15483d16 | Real-time fraud detection in banking: ML system design use case | AI Plain English | System Design
+https://medium.com/@infinitylearnings1201/100-days-of-data-engineering-day-67-data-engineering-for-real-time-fraud-detection-66c090aeaaff | Data engineering for real-time fraud detection (100 Days of DE, Day 67) | Medium | System Design
+https://groverpr.github.io/detection/2023-05-02-fraud-detection-frameworks | Different design frameworks for ML-based fraud detection | Prateek Grover | System Design
+https://pub.towardsai.net/fraud-detection-algorithms-and-when-to-use-them-3dd2f4f61dab | Fraud detection algorithms and when to use them | Towards AI | System Design
+https://merchantriskcouncil.org/learning/resource-center/member-news/blog/2024/discover-data-engineering-challenges-in-handling-large-volumes-of-fraud-detection-data | Data engineering challenges of large-volume fraud data | Merchant Risk Council | System Design
+https://developer.nvidia.com/blog/leveraging-machine-learning-to-detect-fraud-tips-to-developing-a-winning-kaggle-solution/ | Leveraging ML to detect fraud: winning Kaggle IEEE-CIS solution | NVIDIA | System Design
+https://sift.com/engineering/serving-requests-to-thousands-of-ml-models/ | Serving requests to thousands of ML models (inference architecture) | Sift | Vendor Engineering & Applied ML
+https://sift.com/engineering/fraud-attack-defense-suite-part-1/ | Fraud Attack Defense Suite: catching fraud attacks in real time (Part 1) | Sift | Vendor Engineering & Applied ML
+https://sift.com/engineering/fraud-attack-defense-suite-part-2/ | Fraud Attack Defense Suite: catching fraud attacks in real time (Part 2) | Sift | Vendor Engineering & Applied ML
+https://sift.com/engineering/sift-apache-airflow/ | Training thousands of ML models with Apache Airflow | Sift | Vendor Engineering & Applied ML
+https://engineering.sift.com/deep-learning-fraud-detection/ | Deep learning for fraud detection | Sift | Vendor Engineering & Applied ML
+https://www.sardine.ai/engineering/fake-job-candidate-detection-system | Building a fake job candidate detection system in 4 hours | Sardine | Vendor Engineering & Applied ML
+https://www.socure.com/blog/machine-learning-fundamentals-for-fraud-prevention | Machine learning fundamentals for fraud prevention (feature engineering) | Socure | Vendor Engineering & Applied ML
+https://fingerprint.com/blog/device-fingerprinting/ | Device fingerprinting: what it is, how it works | Fingerprint | Vendor Engineering & Applied ML
+https://stytch.com/blog/what-is-device-fingerprinting/ | What is device fingerprinting and how does it work | Stytch | Vendor Engineering & Applied ML
+https://plaid.com/resources/identity/device-fingerprinting/ | How device fingerprinting improves fraud prevention | Plaid | Vendor Engineering & Applied ML
+https://www.feedzai.com/blog/what-is-ai-fraud-detection/ | AI for fraud detection: how it works & why it matters | Feedzai | Vendor Engineering & Applied ML
+https://www.feedzai.com/blog/the-comprehensive-guide-to-account-takeover-fraud-prevention-and-detection/ | Comprehensive guide to account takeover fraud prevention & detection | Feedzai | Vendor Engineering & Applied ML
+https://www.datavisor.com/blog/the-5-minute-fraud-strategy-how-ai-is-redefining-feature-engineering-for-fraud-detection | How AI is redefining feature engineering for fraud detection | DataVisor | Vendor Engineering & Applied ML
+https://imply.io/blog/how-sift-is-accurately-identifying-anomalies-in-real-time-by-using-imply-druid/ | How Sift identifies anomalies in real time with Druid | Imply | Vendor Engineering & Applied ML
+https://www.infoq.com/presentations/paypal-data-service-fraud/ | Data pipelines for real-time fraud prevention at scale (PayPal) | InfoQ | Talks & Case Studies
+https://www.infoq.com/presentations/paypal-data-analysis-ml-fraud/ | Real-time data analysis and ML for fraud prevention (PayPal) | InfoQ | Talks & Case Studies
+https://www.infoq.com/presentations/coinbase-risk-machine-learning/ | Solving payment fraud and user security with ML (Coinbase) | InfoQ | Talks & Case Studies
+https://www.infoq.com/news/2018/03/financial-fraud-ml-airbnb/ | Fighting financial fraud with machine learning at Airbnb | InfoQ | Talks & Case Studies
+https://www.infoq.com/presentations/fraud-prevention-generative-ai/ | Generative AI: shaping a new future for fraud prevention (Neha Narkhede) | InfoQ | Talks & Case Studies
+https://www.zenml.io/mlops-database/doordash-doordashs-ml-platform-dark-shipping-rollout-for-ml-fraud-detection-models-with-shadow-traffic-fault-isolation-a | DoorDash: dark shipping rollout for ML fraud models (shadow traffic) | ZenML | Talks & Case Studies
+https://www.zenml.io/llmops-database/ai-powered-fraud-detection-using-mixture-of-experts-and-federated-learning | Feedzai TrustScore: mixture of experts and federated learning | ZenML | Talks & Case Studies
+https://softwareengineeringdaily.com/podcasts/implementing-kyc-and-user-verification-with-alex-grinman/ | Implementing KYC and user verification (Footprint) | Software Engineering Daily | Talks & Case Studies
+https://home.mlops.community/public/videos/monzo-machine-learning-case-study | Monzo machine learning case study (video) | MLOps Community | Talks & Case Studies
+https://arxiv.org/abs/2411.05815 | Graph neural networks for financial fraud detection (survey) | arXiv | Research & Open Source
+https://www.amazon.science/code-and-datasets/fdb-fraud-dataset-benchmark | FDB: Fraud Dataset Benchmark | Amazon Science | Research & Open Source
+https://www.amazon.science/publications/profraudguard-proactive-adversarial-fine-tuning-of-fraud-detectors-with-inverse-reinforcement-learning | ProFraudGuard: proactive adversarial fine-tuning of fraud detectors | Amazon Science | Research & Open Source
+https://research.feedzai.com/wp-content/uploads/2022/08/Branco_Interleaved_RNNs_KDD2020.pdf | Interleaved sequence RNNs for fraud detection (KDD 2020, PDF) | Feedzai Research | Research & Open Source
+https://dl.acm.org/doi/pdf/10.1145/3604237.3626856 | GoSage: heterogeneous GNN for fraud syndicate detection (Gojek, PDF) | ACM | Research & Open Source
+https://github.com/grab/GraphBEAN | Grab/GraphBEAN: anomaly detection on bipartite graphs | GitHub | Research & Open Source
+https://research.netflix.com/publication/abuse-and-fraud-detection-in-streaming-services-using-heuristic-aware | Abuse and fraud detection in streaming services | Netflix Research | Research & Open Source
+https://www.infoq.com/fraud-detection/ | Fraud Detection topic hub | InfoQ | Blog Hubs & Indexes
+https://engineering.grab.com/ | Grab Tech Blog |  | Blog Hubs & Indexes
+https://medium.com/grab/tagged/fraud-detection | Fraud Detection tag | Grab on Medium | Blog Hubs & Indexes
+https://engineering.sift.com/articles/ | Articles index | Sift Engineering | Blog Hubs & Indexes
+https://www.sardine.ai/engineering | Sardine Engineering Blog |  | Blog Hubs & Indexes
+https://www.coinbase.com/blog/landing/engineering | Coinbase Engineering Blog |  | Blog Hubs & Indexes
+https://www.flagright.com/blog | Flagright Blog (fincrime engineering deep-dives) |  | Blog Hubs & Indexes
+https://www.unit21.ai/category/aml | Unit21 AML Blog |  | Blog Hubs & Indexes
+https://www.feedzai.com/resource/ | Feedzai Resources Archive |  | Blog Hubs & Indexes
+https://plaid.com/blog/ | Plaid Blog |  | Blog Hubs & Indexes
+https://www.brex.com/journal/engineering-blog | Brex Engineering Blog |  | Blog Hubs & Indexes
+https://medium.com/revolut/tagged/machine-learning | Machine Learning tag | Revolut Tech on Medium | Blog Hubs & Indexes
+https://airbnb.tech/ | Airbnb Engineering & Data Science |  | Blog Hubs & Indexes
+https://monzo.com/blog/topic/technology | Technology | Monzo Blog | Blog Hubs & Indexes
+https://www.uber.com/us/en/blog/engineering/ | Uber Engineering Blog |  | Blog Hubs & Indexes
+https://engineering.razorpay.com/ | Razorpay Engineering |  | Blog Hubs & Indexes
+https://blog.booking.com/ | Booking.com Tech Blog (fraud detection research agenda etc.) |  | Blog Hubs & Indexes
+https://engineering.block.xyz/blog | Block Engineering Blog |  | Blog Hubs & Indexes
+https://bancos.com/en/blog/core-banking-architecture-from-technical-debt-to-future-proof-solutions | Core Banking Architecture: From Technical Debt to Future-Proof Solutions | BANCOS | Banking Architecture
+https://www.euclidinnovations.com/articles/insights/core-banking-modernization | The Future of Core Banking Modernization | Euclid Innovations | Banking Architecture
+https://www.10xbanking.com/insights/the-magnificent-seven-principles-behind-a-4th-gen-core-banking-platform | Seven Design Principles of a 4th-Generation Core Banking Platform | 10x Banking | Banking Architecture
+https://vedcraft.com/architecture-center/cloud-native-core-banking-platform/ | Cloud-Native Core Banking Platform: Reference Architecture | Vedcraft | Banking Architecture
+https://crassula.io/guides/banking-architecture | Digital Banking Architecture in 2026: Layers, Patterns and Best Practices | Crassula | Banking Architecture
+https://codedecoders.io/blog/core-banking-architecture-event-sourcing-cqrs | Core Banking Architecture: Event Sourcing and CQRS | CodeDecoders | Banking Architecture
+https://fimple.co.uk/what-is-core-banking-platform/ | What Is a Core Banking Platform? The Complete Guide for 2026 | Fimple | Banking Architecture
+https://bastionresearch.com/insights/digital-banking-platform-architecture | Digital Banking Platform Architecture: How the Main Layers Fit Together | Bastion Research | Banking Architecture
+https://stripe.com/blog/ledger-stripe-system-for-tracking-and-validating-money-movement | Ledger: Stripe's System for Tracking and Validating Money Movement | Stripe Engineering | Banking Architecture
+https://energizeglobal.com/blog/fintech-infrastructure-engineering | Fintech Infrastructure Engineering: Building Systems That Move Money at Scale | Energize Global | Banking Architecture
+https://intersog.co.il/blog/payment-ledger-architecture-for-fintech-products-what-to-design-before-you-scale | Payment Ledger Architecture for Fintech Products: What to Design Before You Scale | Intersog | Banking Architecture
+https://fintechmall.com/insights/core-banking-vs-ledger-vs-payment-hub | Core Banking vs Ledger vs Payment Hub: Fintech Architecture Guide | FintechMall | Banking Architecture
+https://monzo.com/blog/the-engineering-behind-the-platform | The Engineering Behind the Platform | Monzo Blog | Digital Banks & Crypto
+https://aws.amazon.com/blogs/database/migrating-mission-critical-payments-at-nubank-to-amazon-aurora-postgresql | Migrating Mission-Critical Payments at Nubank to Amazon Aurora PostgreSQL | AWS Database Blog | Digital Banks & Crypto
+https://monzo.com/blog/delightful-payments | Delightful Payments | Monzo Blog | Digital Banks & Crypto
+https://www.youtube.com/watch?v=E6SzKpeGTlc | Banking Transformation Summit 2026: How Banks Are Turning AI into ROI | The London Fintech Podcast (YouTube) | Banking Videos & Talks
+https://www.youtube.com/watch?v=ZFhx3iftCLc | Scaling Sovereign AI in Banking: From AI Assistance to Agentic Systems | Rise of AI Conference (YouTube) | Banking Videos & Talks
+https://www.youtube.com/watch?v=r9KQKTP7x_w | fintech_devcon 2025: Transaction Integrity for Distributed Systems | Moov Financial (YouTube) | Banking Videos & Talks
+https://www.youtube.com/watch?v=knnSIKCsX34 | fintech_devcon 2023: Double-Entry Accounting at Scale | Moov Financial (YouTube) | Banking Videos & Talks
+https://www.youtube.com/watch?v=WwjoBY3e3iw | fintech_devcon 2022: Building Neobanks Using Open Source APIs | Moov Financial (YouTube) | Banking Videos & Talks
+https://www.youtube.com/watch?v=fdAlnDYvnM0 | fintech_devcon 2024: Exploring the Boundaries of a Core Banking System | Moov Financial (YouTube) | Banking Videos & Talks
+https://www.youtube.com/watch?v=vBUBJlb2yu4 | Scaling a Core Ledger for Neobanks, Processors, Brokerages, and Payment Providers | Fintech Nexus (YouTube) | Banking Videos & Talks
+https://www.youtube.com/watch?v=Yn74YP-rE1s | fintech_devcon 2025: Reconciliation at Scale with Serverless Architecture | Moov Financial (YouTube) | Banking Videos & Talks
+https://www.youtube.com/watch?v=YkOY7DgXKyw | Building a Bank with Kubernetes | CNCF (YouTube) | Banking Videos & Talks
+https://www.youtube.com/watch?v=VDsfztmPLAo | fintech_devcon 2022: Building a Payments System on Open Source | Moov Financial (YouTube) | Banking Videos & Talks
+https://www.youtube.com/watch?v=WKdL6enk9aI | fintech_devcon 2025: Agentic Payments: Lessons in Flexibility, Control and Scale | Moov Financial (YouTube) | Banking Videos & Talks
+https://www.youtube.com/watch?v=bFG5eKaAQ1c | fintech_devcon 2025: Agentic Payments with Fiat, Crypto and Compliance | Moov Financial (YouTube) | Banking Videos & Talks
+https://www.youtube.com/watch?v=CnwNUCXpVaU | fintech_devcon 2025: The Color of Money: Rethinking Fungibility in Digital Ledgers | Moov Financial (YouTube) | Banking Videos & Talks
+https://www.youtube.com/watch?v=2rsPHhqapVg | fintech_devcon 2025: Securing a Banking System's UI and API | Moov Financial (YouTube) | Banking Videos & Talks
+https://www.youtube.com/watch?v=-zdPEyo7Ejc | fintech_devcon 2025: Event-Driven Architecture in Payments: Scaling a Digital Twin | Moov Financial (YouTube) | Banking Videos & Talks
+https://www.youtube.com/watch?v=Vu6Ww-zDnlQ | fintech_devcon 2025: Ledgers Made of Lightning: Reinventing Finance | Moov Financial (YouTube) | Banking Videos & Talks
+https://www.youtube.com/watch?v=fThETagbAtE | fintech_devcon 2025 Keynote: The Anatomy of Agentic Commerce | Moov Financial (YouTube) | Banking Videos & Talks
+https://www.youtube.com/watch?v=rYfKCbau0m8 | Advancing DLT in Central Banking: The Trigger Solution and Beyond | LF Decentralized Trust (YouTube) | Banking Videos & Talks
+https://qconsf.com/presentation/nov2026/architecting-nubanks-global-financial-infrastructure | Architecting Nubank's Global Financial Infrastructure (QCon SF 2026) | QCon San Francisco | Banking Videos & Talks
+https://qconlondon.com/track/mar2026/tech-finance-industry | Tech of Finance Industry track (QCon London 2026) | QCon London | Banking Videos & Talks
+https://qconlondon.com/presentation/mar2026/realities-building-ai-native-fintech-startup | The Realities of Building an AI Native Fintech Startup (QCon London 2026) | QCon London | Banking Videos & Talks
+https://qconlondon.com/presentation/mar2026/one-many-products-one-many-countries-scaling-nubank-127-million-customers | One-to-Many Products, One-to-Many Countries: Scaling Nubank to 127 Million Customers (QCon London 2026) | QCon London | Banking Videos & Talks
+https://www.qorusglobal.com/webinar/31785-next-gen-banking-architecture-the-make-or-break-technology-blueprint-for-banks-of-tomorrow | Next-Gen Banking Architecture: The Make-or-Break Technology Blueprint for Banks of Tomorrow (webinar) | Qorus Global | Banking Videos & Talks
+https://www.qorusglobal.com/webinar/28804-next-gen-banking-architecture-shaping-banks-of-tomorrow | Next-Gen Banking Architecture: Shaping Banks of Tomorrow (webinar) | Qorus Global | Banking Videos & Talks
+https://www.qorusglobal.com/index.php/webinar/29936-next-gen-banking-architecture-technology-foundations-for-2030s | Next-Gen Banking Architecture: Technology Foundations for 2030s (webinar) | Qorus Global | Banking Videos & Talks
+https://www.conf42.com/Database_DevOps_2026_Priyatham_Nagaiya_Seenu_Naidu_kafka_pipelines_clusters | Real-Time Payments for Database DevOps: Scalable, Secure Systems (Conf42 2026) | Conf42 | Banking Videos & Talks
+https://www.infoq.com/presentations/patterns-payment-system | Event-Driven Patterns for Cloud-Native Banking: What Works, What Hurts? (video) | InfoQ | Banking Videos & Talks
+https://www.infoq.com/presentations/monzo-microservices-devex | Move Fast, Don't Break Trust: Shipping Constantly with Humans and Beyond (Monzo, video) | InfoQ / QCon London | Banking Videos & Talks
+https://www.infoq.com/presentations/chase-scale-cloud-distributed | Scaling Cloud and Distributed Applications: Lessons from chase.com (video) | InfoQ / QCon London | Banking Videos & Talks
+https://www.infoq.com/presentations/docdb-online-database | Stripe's Docdb: How Zero-Downtime Data Movement Powers Trillion-Dollar Payment Processing (video) | InfoQ / QCon SF | Banking Videos & Talks
+https://www.infoq.com/presentations/card-processor-microservices | How Starling Built Their Own Card Processor (video) | InfoQ | Banking Videos & Talks
+https://www.infoq.com/presentations/banking-thousands-microservices | Banking on Thousands of Microservices (Monzo, video) | InfoQ | Banking Videos & Talks
+https://www.infoq.com/presentations/event-driven-multi-cloud | Building Distributed Event-Driven Architectures across Multi-Cloud Boundaries (video) | InfoQ | Banking Videos & Talks
+https://www.infoq.com/presentations/data-architectures-challenges | Reliable Data Flows and Scalable Platforms: Tackling Key Data Challenges (video) | InfoQ | Banking Videos & Talks
+https://www.infoq.com/presentations/monzo-microservices | Modern Banking in 1500 Microservices (video) | InfoQ | Banking Videos & Talks
+https://www.infoq.com/presentations/document-infrastructure-rust-typst | Million PDFs: Building a Modern Document Infrastructure with Rust and Typst (video) | InfoQ | Banking Videos & Talks
