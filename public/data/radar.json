@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T09:17:00.990Z",
+  "generatedAt": "2026-12-13T19:59:49.906Z",
   "periodDays": 60,
   "items": [
     {
@@ -38,22 +38,22 @@
       "name": "AI agents",
       "quadrant": "Techniques",
       "ring": "Assess",
-      "description": "The presenters outline a staged approach using sovereign AI models and agentic system designs to incrementally increase autonomy.",
-      "articleCount": 328,
-      "recentCount": 162,
-      "previousCount": 136,
+      "description": "The campaign was identified and documented to raise awareness.",
+      "articleCount": 332,
+      "recentCount": 165,
+      "previousCount": 137,
       "trend": "steady",
       "firstSeen": "2024-01-29T18:28:18.000Z",
-      "lastSeen": "2026-12-13T08:40:32.475Z",
+      "lastSeen": "2026-12-13T18:47:49.000Z",
       "articleIds": [
+        "146a1428f8039ee8",
+        "57456b4ba9440033",
+        "06beb0b6e2e146ef",
+        "4d20679985f61e98",
         "b0c088ff6965f1a1",
         "2b073630341a3368",
         "327965013ecee77a",
-        "8ef974f9df38010a",
-        "ad8fd444b4f7650e",
-        "6a4906a7c560de0d",
-        "6c84d61e4a24a7e4",
-        "ea2582ac6000ff17"
+        "8ef974f9df38010a"
       ],
       "tags": [
         "reading-list",
@@ -62,29 +62,29 @@
         "architecture",
         "hackernews"
       ],
-      "score": 3435.8
+      "score": 3486.8
     },
     {
       "id": "anthropic-claude-cc3f96",
       "name": "Anthropic Claude",
       "quadrant": "Tools",
       "ring": "Trial",
-      "description": "I was free one day and got bored of the usual work. I did not want to open another client project,...",
-      "articleCount": 255,
-      "recentCount": 121,
-      "previousCount": 98,
+      "description": "They combined the Claude language model with Blender for visual demo assets and leveraged four laptops and a crowd of strangers to run the demo.",
+      "articleCount": 257,
+      "recentCount": 120,
+      "previousCount": 101,
       "trend": "steady",
       "firstSeen": "2023-08-12T00:08:13.000Z",
-      "lastSeen": "2026-12-12T13:47:57.000Z",
+      "lastSeen": "2026-12-13T17:11:33.000Z",
       "articleIds": [
+        "77dded83d0e98842",
+        "4f7feb7db79646f8",
         "acbcd380f303ae42",
         "c22e2c8e437a6716",
         "65d9fa73708de2a0",
         "3b1a8741b8ddc1c0",
         "f6c93cd5158f58d4",
-        "8176e92ea46f9b60",
-        "ecd947f27e2cd6b6",
-        "4763bfe7d1fae129"
+        "8176e92ea46f9b60"
       ],
       "tags": [
         "hackernews",
@@ -93,7 +93,7 @@
         "python",
         "cloud-native"
       ],
-      "score": 2634.5
+      "score": 2637.5
     },
     {
       "id": "aws-1a683c",
@@ -102,8 +102,8 @@
       "ring": "Adopt",
       "description": "Building an AI-powered AML detection system with AWS",
       "articleCount": 148,
-      "recentCount": 67,
-      "previousCount": 38,
+      "recentCount": 66,
+      "previousCount": 39,
       "trend": "up",
       "firstSeen": "2020-01-28T20:05:18.000Z",
       "lastSeen": "2026-12-13T08:40:32.473Z",
@@ -124,7 +124,7 @@
         "archive",
         "ai"
       ],
-      "score": 1513.4
+      "score": 1504.4
     },
     {
       "id": "kubernetes-74afb9",
@@ -164,8 +164,8 @@
       "ring": "Trial",
       "description": "It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.",
       "articleCount": 101,
-      "recentCount": 55,
-      "previousCount": 20,
+      "recentCount": 53,
+      "previousCount": 22,
       "trend": "up",
       "firstSeen": "2023-01-10T11:25:15.000Z",
       "lastSeen": "2026-12-12T23:35:39.000Z",
@@ -186,7 +186,7 @@
         "archive",
         "cloud-native"
       ],
-      "score": 1119.9
+      "score": 1101.9
     },
     {
       "id": "gemini-90e14d",
@@ -195,8 +195,8 @@
       "ring": "Trial",
       "description": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher…",
       "articleCount": 110,
-      "recentCount": 47,
-      "previousCount": 54,
+      "recentCount": 46,
+      "previousCount": 55,
       "trend": "steady",
       "firstSeen": "2024-12-05T07:03:29.000Z",
       "lastSeen": "2026-12-11T22:30:41.000Z",
@@ -217,7 +217,38 @@
         "reading-list",
         "ai & machine learning"
       ],
-      "score": 1097.8
+      "score": 1088.8
+    },
+    {
+      "id": "python-0fceff",
+      "name": "Python",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Adopt",
+      "description": "It offers a CLI that queries a compatibility database across providers to match models to the available hardware.",
+      "articleCount": 125,
+      "recentCount": 32,
+      "previousCount": 28,
+      "trend": "steady",
+      "firstSeen": "2020-01-13T16:40:35.000Z",
+      "lastSeen": "2026-12-13T19:56:24.183Z",
+      "articleIds": [
+        "9eb0b2fa15a14778",
+        "e27a28e5dc6e1388",
+        "3e9ff8804c4a50cc",
+        "63376e688091a5e2",
+        "b83b7e1695db8c11",
+        "b0f9c652eead2120",
+        "4ca305deafd761e5",
+        "765bba9836a1bb4f"
+      ],
+      "tags": [
+        "hackernews",
+        "archive",
+        "python",
+        "ai",
+        "reading-list"
+      ],
+      "score": 1056.5
     },
     {
       "id": "google-cloud-c47ea8",
@@ -226,8 +257,8 @@
       "ring": "Adopt",
       "description": "Two of the most mature engineering organizations on the planet went down in 2025, and you probably noticed, if you use Google Cloud and Cloudflare on a daily basis. The interesting part is that both…",
       "articleCount": 108,
-      "recentCount": 41,
-      "previousCount": 55,
+      "recentCount": 40,
+      "previousCount": 56,
       "trend": "steady",
       "firstSeen": "2020-02-23T15:07:24.000Z",
       "lastSeen": "2026-12-11T13:00:00.000Z",
@@ -248,38 +279,7 @@
         "security & identity",
         "hackernews"
       ],
-      "score": 1035.2
-    },
-    {
-      "id": "python-0fceff",
-      "name": "Python",
-      "quadrant": "Languages & Frameworks",
-      "ring": "Adopt",
-      "description": "Hey HN! When I was 16 I posted CSV.js here ( https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=7794684 ) and was floored with the positive feedback I got =) 12 years later, I decided to throw the…",
-      "articleCount": 123,
-      "recentCount": 30,
-      "previousCount": 28,
-      "trend": "steady",
-      "firstSeen": "2020-01-13T16:40:35.000Z",
-      "lastSeen": "2026-12-12T18:51:31.000Z",
-      "articleIds": [
-        "3e9ff8804c4a50cc",
-        "63376e688091a5e2",
-        "b83b7e1695db8c11",
-        "b0f9c652eead2120",
-        "4ca305deafd761e5",
-        "765bba9836a1bb4f",
-        "d1ec71949d795a51",
-        "21219fa58be57ba2"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "python",
-        "ai",
-        "reading-list"
-      ],
-      "score": 1026.5
+      "score": 1026.2
     },
     {
       "id": "rust-1d3fbd",
@@ -287,21 +287,21 @@
       "quadrant": "Languages & Frameworks",
       "ring": "Trial",
       "description": "Million PDFs: Building a Modern Document Infrastructure with Rust and Typst (video)",
-      "articleCount": 112,
-      "recentCount": 26,
+      "articleCount": 113,
+      "recentCount": 27,
       "previousCount": 35,
       "trend": "steady",
       "firstSeen": "2020-01-15T00:22:16.000Z",
-      "lastSeen": "2026-12-13T08:40:32.475Z",
+      "lastSeen": "2026-12-13T15:46:35.000Z",
       "articleIds": [
+        "88d2f0568a25d78c",
         "c98b423c77838379",
         "3c2f00d5815b8cdb",
         "c82d6cbab92ada49",
         "b83b7e1695db8c11",
         "e524b05c97aef177",
         "cb469e706315348c",
-        "777cc7e77e337e8f",
-        "f66b00fa96841f6f"
+        "777cc7e77e337e8f"
       ],
       "tags": [
         "hackernews",
@@ -310,38 +310,38 @@
         "reading-list",
         "devto"
       ],
-      "score": 920.6
+      "score": 935.6
     },
     {
       "id": "go-422077",
       "name": "Go",
       "quadrant": "Languages & Frameworks",
       "ring": "Adopt",
-      "description": "Building a fincrime feature store with Golang and Dataflow",
-      "articleCount": 124,
-      "recentCount": 17,
+      "description": "The project provides a single‑binary application that can be run on‑premises, eliminating external dependencies.",
+      "articleCount": 125,
+      "recentCount": 18,
       "previousCount": 9,
       "trend": "up",
       "firstSeen": "2020-01-02T21:19:39.000Z",
-      "lastSeen": "2026-12-13T08:40:32.473Z",
+      "lastSeen": "2026-12-13T19:56:24.183Z",
       "articleIds": [
+        "b3fef23eb75bb233",
         "e66fe40f546a949a",
         "7c146ad0db54bc4a",
         "20e6707108595a9b",
         "8d1d48ee03e46f29",
         "b55dd0cb5bebed31",
         "8d0e53f3f93d921c",
-        "de029f1ca1bbe7d6",
-        "68dd968dac791b3e"
+        "de029f1ca1bbe7d6"
       ],
       "tags": [
         "hackernews",
         "archive",
         "reading-list",
         "devtools",
-        "goland"
+        "go"
       ],
-      "score": 918.8
+      "score": 933.8
     },
     {
       "id": "event-driven-architecture-e0d623",
@@ -381,8 +381,8 @@
       "ring": "Assess",
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "articleCount": 79,
-      "recentCount": 36,
-      "previousCount": 30,
+      "recentCount": 35,
+      "previousCount": 31,
       "trend": "steady",
       "firstSeen": "2025-12-21T12:57:10.000Z",
       "lastSeen": "2026-12-11T21:58:24.008Z",
@@ -403,7 +403,7 @@
         "ai agents",
         "archive"
       ],
-      "score": 807.8
+      "score": 798.8
     },
     {
       "id": "postgresql-2ee91e",
@@ -412,8 +412,8 @@
       "ring": "Adopt",
       "description": "The team moved the payment workloads to Amazon Aurora PostgreSQL, using its managed capabilities to reduce operational overhead.",
       "articleCount": 98,
-      "recentCount": 17,
-      "previousCount": 21,
+      "recentCount": 16,
+      "previousCount": 22,
       "trend": "steady",
       "firstSeen": "2020-01-31T06:42:05.000Z",
       "lastSeen": "2026-12-13T08:40:32.475Z",
@@ -434,7 +434,7 @@
         "cloud",
         "postgres"
       ],
-      "score": 758.3
+      "score": 749.3
     },
     {
       "id": "java-081fb5",
@@ -778,37 +778,6 @@
       "score": 306.7
     },
     {
-      "id": "azure-3758c2",
-      "name": "Azure",
-      "quadrant": "Platforms",
-      "ring": "Trial",
-      "description": "How do you keep an application responsive as data, traffic, and background work grow? At Microsoft Ignite 2026, Sitecore’s use of Azure Managed Redis offered a practical example, alongside caching…",
-      "articleCount": 35,
-      "recentCount": 9,
-      "previousCount": 13,
-      "trend": "down",
-      "firstSeen": "2020-02-21T06:36:14.000Z",
-      "lastSeen": "2026-12-11T00:00:00.000Z",
-      "articleIds": [
-        "7e226d548a510bc4",
-        "c23601ccabe31591",
-        "7e8c98a3fdf39394",
-        "eb21175e43b5ccee",
-        "b963cd2cfd8f5c72",
-        "f6032b15f8632ab5",
-        "812ff83c7362f9db",
-        "d3e1af81492d6466"
-      ],
-      "tags": [
-        "hackernews",
-        "azure",
-        "archive",
-        "devto",
-        "devops"
-      ],
-      "score": 302.2
-    },
-    {
       "id": "grafana-418c13",
       "name": "Grafana",
       "quadrant": "Tools",
@@ -838,6 +807,37 @@
         "architecture"
       ],
       "score": 296.1
+    },
+    {
+      "id": "azure-3758c2",
+      "name": "Azure",
+      "quadrant": "Platforms",
+      "ring": "Trial",
+      "description": "How do you keep an application responsive as data, traffic, and background work grow? At Microsoft Ignite 2026, Sitecore’s use of Azure Managed Redis offered a practical example, alongside caching…",
+      "articleCount": 35,
+      "recentCount": 8,
+      "previousCount": 14,
+      "trend": "down",
+      "firstSeen": "2020-02-21T06:36:14.000Z",
+      "lastSeen": "2026-12-11T00:00:00.000Z",
+      "articleIds": [
+        "7e226d548a510bc4",
+        "c23601ccabe31591",
+        "7e8c98a3fdf39394",
+        "eb21175e43b5ccee",
+        "b963cd2cfd8f5c72",
+        "f6032b15f8632ab5",
+        "812ff83c7362f9db",
+        "d3e1af81492d6466"
+      ],
+      "tags": [
+        "hackernews",
+        "azure",
+        "archive",
+        "devto",
+        "devops"
+      ],
+      "score": 293.2
     },
     {
       "id": "kotlin-9d8cf0",
@@ -1435,7 +1435,7 @@
       "description": "Modern AI workflows demand instant access to operational data. Earlier this year, Google Cloud announced Conversational Analytics in Google Data Cloud, bringing autonomous data agents and natural…",
       "articleCount": 17,
       "recentCount": 1,
-      "previousCount": 3,
+      "previousCount": 2,
       "trend": "down",
       "firstSeen": "2020-05-06T01:22:28.000Z",
       "lastSeen": "2026-12-02T17:00:00.000Z",
@@ -2346,6 +2346,31 @@
       "score": 51.3
     },
     {
+      "id": "kaptra-d62576",
+      "name": "Kaptra",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "description": "They integrated hash‑based and lattice‑based signature schemes into the platform.",
+      "articleCount": 2,
+      "recentCount": 2,
+      "previousCount": 0,
+      "trend": "up",
+      "firstSeen": "2026-12-13T18:17:01.000Z",
+      "lastSeen": "2026-12-13T18:20:32.000Z",
+      "articleIds": [
+        "321c4efd889448d6",
+        "57456b4ba9440033"
+      ],
+      "tags": [
+        "blockchain",
+        "post-quantum",
+        "crypto",
+        "security",
+        "cryptography"
+      ],
+      "score": 39
+    },
+    {
       "id": "opensearch-6867f5",
       "name": "OpenSearch",
       "quadrant": "Platforms",
@@ -2373,55 +2398,31 @@
       "score": 36
     },
     {
-      "id": "amazon-aurora-postgresql-efbd70",
-      "name": "Amazon Aurora PostgreSQL",
+      "id": "verizon-5g-2f6d33",
+      "name": "Verizon 5G",
       "quadrant": "Platforms",
       "ring": "Adopt",
-      "description": "The team moved the payment workloads to Amazon Aurora PostgreSQL, using its managed capabilities to reduce operational overhead.",
+      "description": "Google Fi integrated Verizon's 5G infrastructure alongside its existing network.",
       "articleCount": 1,
       "recentCount": 1,
       "previousCount": 0,
       "trend": "up",
-      "firstSeen": "2026-12-13T08:40:32.475Z",
-      "lastSeen": "2026-12-13T08:40:32.475Z",
+      "firstSeen": "2026-12-13T18:56:23.000Z",
+      "lastSeen": "2026-12-13T18:56:23.000Z",
       "articleIds": [
-        "d5f613c33220adfe"
+        "fe4aa110542702e3"
       ],
       "tags": [
-        "payments",
-        "migration",
-        "database",
-        "fintech",
-        "digital-banks-crypto"
+        "5g",
+        "mobile-network",
+        "carrier",
+        "hackernews"
       ],
-      "score": 33
-    },
-    {
-      "id": "serverless-architecture-84f5cf",
-      "name": "Serverless Architecture",
-      "quadrant": "Platforms",
-      "ring": "Adopt",
-      "description": "A serverless architecture was employed to process reconciliation tasks, leveraging automatic scaling and pay‑as‑you‑go resources.",
-      "articleCount": 1,
-      "recentCount": 1,
-      "previousCount": 0,
-      "trend": "up",
-      "firstSeen": "2026-12-13T08:40:32.475Z",
-      "lastSeen": "2026-12-13T08:40:32.475Z",
-      "articleIds": [
-        "e24ac1a0454b67a1"
-      ],
-      "tags": [
-        "reconciliation",
-        "serverless",
-        "fintech",
-        "banking-videos-talks"
-      ],
-      "score": 33
+      "score": 34.8
     }
   ],
   "stats": {
-    "articles": 7476,
+    "articles": 7554,
     "sources": 221,
     "technologies": 80
   }
