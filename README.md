@@ -118,6 +118,8 @@ Environment knobs:
 | `SYSTEM_DESIGN_ONLY` | `0` | Set to `1` to keep only system-design fetched items |
 | `FINTECH_ONLY` | `0` | Set to `1` to keep only fintech fetched items |
 | `FINTECH_URLS_FILE` | `fintech_urls.txt` | Curated fintech list crawled by the fintech source |
+| `REDDIT_CLIENT_ID` / `REDDIT_CLIENT_SECRET` | _(unset)_ | Reddit OAuth app credentials (from reddit.com/prefs/apps); enables authenticated Reddit collection |
+| `REDDIT_USER_AGENT` | `tech-radar-crawler:1.0 (by /u/TriBien)` | User-Agent sent to Reddit |
 | `READING_URLS_FILE` | `reading_urls.txt` | Curated reading list crawled by the reading source |
 | `DELETED_URLS_FILE` | `deleted_urls.txt` | Articles to permanently exclude from crawls |
 
@@ -227,9 +229,14 @@ fintech_urls.txt          curated fintech articles (URL | Title | Source | Categ
 
 ## Limitations & next steps
 
-- **Reddit** frequently blocks datacenter IPs (including CI runners). The source is
-  implemented and fails gracefully; if you hit 403s, disable it or point it at a
-  permitted endpoint. RSS, Hacker News, DEV and GitHub Trending are unaffected.
+- **Reddit** shut down unauthenticated `.json` access in 2026, so anonymous
+  requests return HTTP 403 (always from datacenter IPs such as CI runners).
+  To collect Reddit in CI, register an app at <https://www.reddit.com/prefs/apps>
+  and set the repo secrets `REDDIT_CLIENT_ID` / `REDDIT_CLIENT_SECRET` — the
+  crawler then uses application-only OAuth (`oauth.reddit.com`). Without
+  credentials it still tries anonymous access and, if blocked, logs a single
+  summary warning and continues without Reddit. RSS, Hacker News, DEV and
+  GitHub Trending are unaffected.
 - Summaries are based on RSS excerpts, not full article text; adding readability
   extraction would improve `approach`/`outcome` quality.
 - Deduping is lexical. Embedding-based near-duplicate detection would catch

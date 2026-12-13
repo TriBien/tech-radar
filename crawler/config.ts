@@ -62,7 +62,9 @@ export const FEEDS: FeedConfig[] = [
   { name: "Answer.AI", url: "https://www.answer.ai/index.xml", tags: ["ai", "devtools"] },
   { name: "Interconnects", url: "https://www.interconnects.ai/feed", tags: ["ai", "llm"] },
   { name: "One Useful Thing", url: "https://www.oneusefulthing.org/feed", tags: ["ai", "agents"] },
-  { name: "Cursor Blog", url: "https://cursor.com/rss.xml", tags: ["ai", "agents", "devtools"] },
+  // NOTE: cursor.com/rss.xml now serves the Next.js HTML app shell (parsing it
+  // as XML fails); the blog's actual Atom feed lives at /atom.xml.
+  { name: "Cursor Blog", url: "https://cursor.com/atom.xml", tags: ["ai", "agents", "devtools"] },
   { name: "Replit Blog", url: "https://replit.com/blog/feed.xml", tags: ["ai", "devtools"] },
 ];
 
@@ -136,6 +138,23 @@ export const REDDIT = {
   subreddits: ["programming", "devops", "softwarearchitecture", "kubernetes", "dataengineering"],
   limit: 20,
   timeframe: "week",
+  /**
+   * Reddit requires authenticated (OAuth) API access: anonymous .json
+   * requests 403 from datacenter IPs. Set REDDIT_CLIENT_ID /
+   * REDDIT_CLIENT_SECRET (from an app at reddit.com/prefs/apps) to use
+   * application-only OAuth against oauth.reddit.com; without them the
+   * source attempts anonymous access and skips Reddit if blocked.
+   */
+  clientId: (process.env.REDDIT_CLIENT_ID || "").trim(),
+  clientSecret: (process.env.REDDIT_CLIENT_SECRET || "").trim(),
+  /** Reddit expects `<platform>:<app>:<version> (by /u/<user>)`. */
+  userAgent:
+    (process.env.REDDIT_USER_AGENT || "").trim() || "tech-radar-crawler:1.0 (by /u/TriBien)",
+  tokenUrl: (process.env.REDDIT_TOKEN_URL || "").trim() || "https://www.reddit.com/api/v1/access_token",
+  oauthBaseUrl:
+    ((process.env.REDDIT_OAUTH_BASE_URL || "").trim() || "https://oauth.reddit.com").replace(/\/$/, ""),
+  anonymousBaseUrl:
+    ((process.env.REDDIT_ANONYMOUS_BASE_URL || "").trim() || "https://www.reddit.com").replace(/\/$/, ""),
 };
 
 export const GITHUB_TRENDING = {

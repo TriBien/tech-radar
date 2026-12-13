@@ -23,12 +23,35 @@ interface RssItem {
 
 const parser: Parser<unknown, RssItem> = new Parser();
 
+/**
+ * Some feed URLs now return an HTML app shell with HTTP 200 (SPA fallback,
+ * bot wall, moved feed — e.g. cursor.com/rss.xml). Feeding that to the XML
+ * parser surfaces a cryptic SAX error ("Invalid character in entity name …
+ * Char: &" from inline JavaScript). Detect it up front and fail with a
+ * message that names the actual problem.
+ */
+function assertLooksLikeFeed(xml: string, feed: FeedConfig): void {
+  const head = xml.replace(/^\uFEFF/, "").trimStart().slice(0, 512).toLowerCase();
+  const looksLikeFeed =
+    head.startsWith("<?xml") ||
+    head.startsWith("<rss") ||
+    head.startsWith("<feed") ||
+    head.startsWith("<rdf");
+  if (!looksLikeFeed) {
+    const kind = head.startsWith("<!doctype") || head.startsWith("<html") ? "HTML" : "non-XML";
+    throw new Error(
+      `Not an XML feed — ${feed.url} returned ${kind} instead of RSS/Atom (feed moved or removed?)`,
+    );
+  }
+}
+
 export async function parseFeed(
   feed: FeedConfig,
   source: SourceKind = "rss",
   sourceName: string = feed.name,
 ): Promise<Article[]> {
   const xml = await fetchText(feed.url, { timeoutMs: 25_000, retries: 1 });
+  assertLooksLikeFeed(xml, feed);
   const parsed = await parser.parseString(xml);
   const cutoff = daysAgo(crawlLookbackDays() + 1).getTime();
   const articles: Article[] = [];

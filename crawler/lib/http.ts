@@ -49,6 +49,55 @@ export async function fetchJson<T>(url: string, options: FetchOptions = {}): Pro
   return JSON.parse(text) as T;
 }
 
+/** POST an application/x-www-form-urlencoded body and parse a JSON response. */
+export async function postForm<T>(
+  url: string,
+  form: Record<string, string>,
+  options: FetchOptions = {},
+): Promise<T> {
+  const { timeoutMs = 30_000, retries = 0, headers = {} } = options;
+  let lastError: unknown;
+
+  for (let attempt = 0; attempt <= retries; attempt++) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
+    try {
+      const response = await fetch(url, {
+        method: "POST",
+        signal: controller.signal,
+        headers: {
+          "content-type": "application/x-www-form-urlencoded",
+          "user-agent": USER_AGENT,
+          ...headers,
+        },
+        body: new URLSearchParams(form).toString(),
+      });
+      const text = await response.text();
+      if (!response.ok) {
+        throw new Error(`HTTP ${response.status}: ${text.slice(0, 300)}`);
+      }
+      try {
+        return JSON.parse(text) as T;
+      } catch {
+        throw new Error(
+          `Non-JSON response from ${url} (HTTP ${response.status}, ` +
+            `content-type: ${response.headers.get("content-type") ?? "unknown"}): ` +
+            `${JSON.stringify(text.slice(0, 120))}`,
+        );
+      }
+    } catch (error) {
+      lastError = error;
+      if (attempt < retries) {
+        await sleep(1500 * (attempt + 1));
+      }
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  throw lastError instanceof Error ? lastError : new Error(String(lastError));
+}
+
 export async function postJson<T>(
   url: string,
   body: unknown,
