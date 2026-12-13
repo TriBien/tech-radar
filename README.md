@@ -38,8 +38,8 @@ behind each story, and plots the technologies on a ThoughtWorks-style radar
   library (no restore). Deletions are remembered on-device and filtered out after every
   future crawl. Add URLs to `deleted_urls.txt` to exclude them permanently from the
   crawler output for everyone.
-- **Daily enrichment** — OpenAI-compatible LLM (GitHub Models by default) with a
-  heuristic fallback when no credentials are available.
+- **Daily enrichment** — optional OpenAI-compatible LLM (configure
+  `LLM_API_KEY`/`LLM_BASE_URL`/`LLM_MODEL`) with a heuristic fallback otherwise.
 - **Mobile-first UX** — interactive SVG radar, list alternative, filter chips, search,
   bottom-sheet details, and on-device bookmarks.
 - **Zero backend** — data is generated JSON committed by the crawler and served by
@@ -107,9 +107,9 @@ Environment knobs:
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `LLM_API_KEY` | `GITHUB_TOKEN` | OpenAI-compatible API key |
-| `LLM_BASE_URL` | `https://models.github.ai/inference` | API base URL |
-| `LLM_MODEL` | `openai/gpt-4o-mini` | Model name |
+| `LLM_API_KEY` | _(unset)_ | OpenAI-compatible API key; LLM is off unless all three `LLM_*` vars are set |
+| `LLM_BASE_URL` | _(unset)_ | API base URL, e.g. `https://api.groq.com/openai/v1` |
+| `LLM_MODEL` | _(unset)_ | Model name, e.g. `llama-3.3-70b-versatile` |
 | `MAX_LLM_ARTICLES` | `40` | Max articles enriched per run (`0` = unlimited) |
 | `CRAWL_DAYS` | `3` | Lookback window for new source items |
 | `INITIAL_CRAWL_YEAR` | _off_ | Backfill from this year onward (e.g. `2020`) |
@@ -122,16 +122,19 @@ Environment knobs:
 | `DELETED_URLS_FILE` | `deleted_urls.txt` | Articles to permanently exclude from crawls |
 
 The LLM is used to produce `summary`, `problem`, `approach`, `outcome`, technologies with
-quadrant/ring suggestions, and tags. Without credentials, a built-in dictionary extracts
-technologies and tags so the app still works.
+quadrant/ring suggestions, and tags. Without a configured provider, a built-in dictionary
+extracts technologies and tags so the app still works. (Formerly the crawler defaulted to
+GitHub Models with the workflow `GITHUB_TOKEN`; GitHub Models was retired on 2026-07-30
+and `models.github.ai` now returns plain-text `OK` to every request, so the LLM is
+opt-in only and that endpoint is explicitly rejected.)
 
 ## Deploy to GitHub Pages
 
 1. Push this repository to GitHub.
 2. **Settings → Pages → Build and deployment → Source: GitHub Actions.**
-3. (Optional) Add a repository secret `LLM_API_KEY` for a provider of your choice. If it
-   is absent, the workflow uses GitHub Models through the built-in `GITHUB_TOKEN`
-   (`models: read` permission is already configured).
+3. (Optional) To enable LLM enrichment, add a repository secret `LLM_API_KEY` and repo
+   variables `LLM_BASE_URL` and `LLM_MODEL` for any OpenAI-compatible provider. If they
+   are absent, the crawler uses heuristic enrichment only.
 4. Run **Actions → Daily crawl → Run workflow** to populate data on demand.
 
 The deploy workflow computes `BASE_PATH` automatically:
@@ -145,7 +148,8 @@ The daily crawl runs at **05:17 UTC**. Edit `.github/workflows/crawl.yml` to cha
 
 ### Using another LLM provider
 
-Any OpenAI-compatible chat-completions endpoint works. Example (Groq):
+Any OpenAI-compatible chat-completions endpoint that supports
+`response_format: { "type": "json_object" }` works. Example (Groq):
 
 ```
 LLM_BASE_URL=https://api.groq.com/openai/v1

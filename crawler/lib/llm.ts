@@ -9,15 +9,53 @@ import {
 } from "./heuristics.js";
 import { mapLimit, stripHtml, truncate } from "./util.js";
 
-const BASE_URL = (process.env.LLM_BASE_URL || "https://models.github.ai/inference").replace(/\/$/, "");
-const MODEL = process.env.LLM_MODEL || "openai/gpt-4o-mini";
-const API_KEY = process.env.LLM_API_KEY || process.env.GITHUB_TOKEN || "";
+// The LLM is strictly opt-in: an OpenAI-compatible provider must be configured
+// explicitly via LLM_API_KEY + LLM_BASE_URL + LLM_MODEL. There is deliberately
+// no built-in default provider and no GITHUB_TOKEN fallback — the former
+// default, GitHub Models (models.github.ai), was retired on 2026-07-30 and now
+// answers every request with HTTP 200 + plain-text "OK", which used to surface
+// as a cryptic `Unexpected token 'O', "OK" is not valid JSON` per batch.
+const BASE_URL = (process.env.LLM_BASE_URL || "").trim().replace(/\/$/, "");
+const MODEL = (process.env.LLM_MODEL || "").trim();
+const API_KEY = (process.env.LLM_API_KEY || "").trim();
 
 const BATCH_SIZE = 5;
 const MAX_EXCERPT = 1100;
 
+function isRetiredGithubModelsEndpoint(): boolean {
+  try {
+    return new URL(BASE_URL).hostname === "models.github.ai";
+  } catch {
+    return false;
+  }
+}
+
 export function llmAvailable(): boolean {
-  return Boolean(API_KEY);
+  return Boolean(API_KEY && BASE_URL && MODEL) && !isRetiredGithubModelsEndpoint();
+}
+
+/** Human-readable reason the LLM is disabled, for run logging. */
+export function llmUnavailableReason(): string {
+  if (!BASE_URL && !MODEL && !API_KEY) {
+    return (
+      "No LLM provider configured (set LLM_API_KEY, LLM_BASE_URL and LLM_MODEL); " +
+      "using heuristic enrichment."
+    );
+  }
+  if (isRetiredGithubModelsEndpoint()) {
+    return (
+      "LLM_BASE_URL points at models.github.ai, but GitHub Models was retired on " +
+      "2026-07-30 and the endpoint now returns plain-text \"OK\" for every request. " +
+      "Point LLM_BASE_URL/LLM_MODEL at another OpenAI-compatible provider " +
+      "(e.g. Groq, OpenRouter, OpenAI, Azure AI Foundry); using heuristic enrichment."
+    );
+  }
+  const missing = [
+    !API_KEY && "LLM_API_KEY",
+    !BASE_URL && "LLM_BASE_URL",
+    !MODEL && "LLM_MODEL",
+  ].filter(Boolean);
+  return `LLM provider incomplete (missing ${missing.join(", ")}); using heuristic enrichment.`;
 }
 
 export interface Enrichment {
@@ -202,11 +240,21 @@ export async function enrichWithLlm(articles: Article[]): Promise<Map<string, En
     batches.push(articles.slice(i, i + BATCH_SIZE));
   }
 
+  // Endpoint-level failures (non-JSON body, dead provider) will fail every
+  // remaining batch identically — stop after the first instead of repeating
+  // the same warning once per batch.
+  let endpointDead = false;
   const results = await mapLimit(batches, 2, async (batch) => {
+    if (endpointDead) return new Map<string, Enrichment>();
     try {
       return await requestBatch(batch);
     } catch (error) {
-      console.warn(`  ! LLM batch failed: ${(error as Error).message}`);
+      const message = (error as Error).message;
+      console.warn(`  ! LLM batch failed: ${message}`);
+      if (message.startsWith("Non-JSON response") || isRetiredGithubModelsEndpoint()) {
+        endpointDead = true;
+        console.warn("  ! LLM endpoint appears unavailable; skipping remaining LLM batches.");
+      }
       return new Map<string, Enrichment>();
     }
   });

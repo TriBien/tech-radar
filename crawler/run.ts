@@ -12,7 +12,7 @@ import { MAX_LLM_ARTICLES } from "./config.js";
 import { loadBlocklist, isBlocked } from "./lib/blocklist.js";
 import { dedupeArticles } from "./lib/dedupe.js";
 import { heuristicEnrich } from "./lib/heuristics.js";
-import { enrichWithLlm, llmAvailable, type Enrichment } from "./lib/llm.js";
+import { enrichWithLlm, llmAvailable, llmUnavailableReason, type Enrichment } from "./lib/llm.js";
 import { loadArticles, pruneArticles, saveData } from "./store.js";
 import { fetchDevTo } from "./sources/devto.js";
 import { fetchGithubTrending } from "./sources/github.js";
@@ -245,7 +245,7 @@ async function main(): Promise<void> {
   } else if (options.noLlm) {
     log("LLM disabled (--no-llm); using heuristic enrichment.");
   } else if (!llmAvailable()) {
-    log("No LLM credentials found; using heuristic enrichment.");
+    log(llmUnavailableReason());
   }
 
   articles = pruneArticles(dedupeArticles(articles)).filter(

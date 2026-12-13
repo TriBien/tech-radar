@@ -10,7 +10,6 @@ permissions:
   contents: write
   pages: write
   id-token: write
-  models: read
 
 concurrency:
   group: crawl
@@ -35,9 +34,11 @@ jobs:
       - name: Run crawler
         run: npm run crawl
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          # Optional overrides. If LLM_API_KEY is unset, the crawler uses
-          # GitHub Models with the workflow token (models: read permission).
+          # Optional LLM enrichment (any OpenAI-compatible provider). Set the
+          # LLM_API_KEY secret plus LLM_BASE_URL / LLM_MODEL repo variables to
+          # enable it; unset, the crawler uses heuristic enrichment only.
+          # (GitHub Models was retired 2026-07-30 — models.github.ai now
+          # returns plain-text "OK" and must not be used as the base URL.)
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
           LLM_MODEL: ${{ vars.LLM_MODEL }}

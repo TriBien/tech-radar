@@ -75,11 +75,25 @@ export async function postJson<T>(
       if (!response.ok) {
         throw new Error(`HTTP ${response.status}: ${text.slice(0, 300)}`);
       }
-      return JSON.parse(text) as T;
+      try {
+        return JSON.parse(text) as T;
+      } catch {
+        // A 200 with a non-JSON body (e.g. GitHub Models' post-retirement
+        // plain-text "OK") is a dead/misconfigured endpoint, not a transient
+        // failure — say so plainly and don't retry it.
+        throw new Error(
+          `Non-JSON response from ${url} (HTTP ${response.status}, ` +
+            `content-type: ${response.headers.get("content-type") ?? "unknown"}): ` +
+            `${JSON.stringify(text.slice(0, 120))} — check the provider base URL and model`,
+        );
+      }
     } catch (error) {
       lastError = error;
-      if (attempt < retries) {
+      const nonRetryable = error instanceof Error && error.message.startsWith("Non-JSON response");
+      if (!nonRetryable && attempt < retries) {
         await sleep(1500 * (attempt + 1));
+      } else if (nonRetryable) {
+        break;
       }
     } finally {
       clearTimeout(timer);
