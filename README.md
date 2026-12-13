@@ -67,7 +67,7 @@ workflow, so the Pages site updates immediately after each crawl.
 
 ## Quick start
 
-Requires Node 20+.
+Requires Node 20+ locally; GitHub Actions runs use Node 24.
 
 ```bash
 npm install
