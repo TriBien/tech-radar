@@ -105,8 +105,10 @@ export async function postJson<T>(
 ): Promise<T> {
   const { timeoutMs = 60_000, retries = 1, headers = {} } = options;
   let lastError: unknown;
+  let retryAfterMs: number | null = null;
 
   for (let attempt = 0; attempt <= retries; attempt++) {
+    retryAfterMs = null;
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), timeoutMs);
     try {
@@ -122,6 +124,15 @@ export async function postJson<T>(
       });
       const text = await response.text();
       if (!response.ok) {
+        if (response.status === 429) {
+          // Free tiers rate-limit aggressively (e.g. tokens/minute): honour
+          // Retry-After instead of hammering with a fixed short backoff.
+          const seconds = Number(response.headers.get("retry-after"));
+          retryAfterMs =
+            Number.isFinite(seconds) && seconds >= 0
+              ? Math.min(seconds * 1000, 30_000)
+              : Math.min(5000 * (attempt + 1), 30_000);
+        }
         throw new Error(`HTTP ${response.status}: ${text.slice(0, 300)}`);
       }
       try {
@@ -140,7 +151,7 @@ export async function postJson<T>(
       lastError = error;
       const nonRetryable = error instanceof Error && error.message.startsWith("Non-JSON response");
       if (!nonRetryable && attempt < retries) {
-        await sleep(1500 * (attempt + 1));
+        await sleep(retryAfterMs ?? 1500 * (attempt + 1));
       } else if (nonRetryable) {
         break;
       }

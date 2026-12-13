@@ -9,15 +9,23 @@ import {
 } from "./heuristics.js";
 import { mapLimit, stripHtml, truncate } from "./util.js";
 
-// The LLM is strictly opt-in: an OpenAI-compatible provider must be configured
-// explicitly via LLM_API_KEY + LLM_BASE_URL + LLM_MODEL. There is deliberately
-// no built-in default provider and no GITHUB_TOKEN fallback — the former
-// default, GitHub Models (models.github.ai), was retired on 2026-07-30 and now
-// answers every request with HTTP 200 + plain-text "OK", which used to surface
-// as a cryptic `Unexpected token 'O', "OK" is not valid JSON` per batch.
-const BASE_URL = (process.env.LLM_BASE_URL || "").trim().replace(/\/$/, "");
-const MODEL = (process.env.LLM_MODEL || "").trim();
-const API_KEY = (process.env.LLM_API_KEY || "").trim();
+// Default provider: Groq's free tier (no credit card; ~1,000 requests/day,
+// far above this crawler's ~8 batch requests/day). Only an API key is
+// required — set LLM_API_KEY (or GROQ_API_KEY). LLM_BASE_URL / LLM_MODEL can
+// override the defaults for any other OpenAI-compatible provider (e.g.
+// OpenRouter's free router). There is deliberately no GITHUB_TOKEN fallback:
+// the former default, GitHub Models (models.github.ai), was retired on
+// 2026-07-30 and now answers every request with HTTP 200 + plain-text "OK",
+// which used to surface as a cryptic `Unexpected token 'O', "OK" is not
+// valid JSON` per batch.
+const DEFAULT_BASE_URL = "https://api.groq.com/openai/v1";
+const DEFAULT_MODEL = "openai/gpt-oss-120b";
+
+const configuredBaseUrl = (process.env.LLM_BASE_URL || "").trim().replace(/\/$/, "");
+const BASE_URL = configuredBaseUrl || DEFAULT_BASE_URL;
+const MODEL =
+  (process.env.LLM_MODEL || "").trim() || (configuredBaseUrl ? "" : DEFAULT_MODEL);
+const API_KEY = ((process.env.LLM_API_KEY || process.env.GROQ_API_KEY || "").trim());
 
 const BATCH_SIZE = 5;
 const MAX_EXCERPT = 1100;
@@ -36,26 +44,28 @@ export function llmAvailable(): boolean {
 
 /** Human-readable reason the LLM is disabled, for run logging. */
 export function llmUnavailableReason(): string {
-  if (!BASE_URL && !MODEL && !API_KEY) {
-    return (
-      "No LLM provider configured (set LLM_API_KEY, LLM_BASE_URL and LLM_MODEL); " +
-      "using heuristic enrichment."
-    );
-  }
+  if (llmAvailable()) return "";
   if (isRetiredGithubModelsEndpoint()) {
     return (
       "LLM_BASE_URL points at models.github.ai, but GitHub Models was retired on " +
       "2026-07-30 and the endpoint now returns plain-text \"OK\" for every request. " +
-      "Point LLM_BASE_URL/LLM_MODEL at another OpenAI-compatible provider " +
-      "(e.g. Groq, OpenRouter, OpenAI, Azure AI Foundry); using heuristic enrichment."
+      "Unset LLM_BASE_URL/LLM_MODEL to use the free Groq default, or point them at " +
+      "another OpenAI-compatible provider; using heuristic enrichment."
     );
   }
-  const missing = [
-    !API_KEY && "LLM_API_KEY",
-    !BASE_URL && "LLM_BASE_URL",
-    !MODEL && "LLM_MODEL",
-  ].filter(Boolean);
-  return `LLM provider incomplete (missing ${missing.join(", ")}); using heuristic enrichment.`;
+  if (!API_KEY) {
+    return (
+      "No LLM API key configured — set LLM_API_KEY (a free Groq key from " +
+      "console.groq.com works with the default Groq endpoint/model); " +
+      "using heuristic enrichment."
+    );
+  }
+  if (!MODEL) {
+    return (
+      "LLM_MODEL is not set for the configured LLM_BASE_URL; using heuristic enrichment."
+    );
+  }
+  return "LLM unavailable; using heuristic enrichment.";
 }
 
 export interface Enrichment {
@@ -203,7 +213,8 @@ async function requestBatch(articles: Article[]): Promise<Map<string, Enrichment
 
   const response = await postJson<ChatResponse>(`${BASE_URL}/chat/completions`, body, {
     timeoutMs: 90_000,
-    retries: 1,
+    // Free tiers 429 on tokens/minute — retry a few times (Retry-After aware).
+    retries: 3,
     headers: { authorization: `Bearer ${API_KEY}` },
   });
 
@@ -251,7 +262,11 @@ export async function enrichWithLlm(articles: Article[]): Promise<Map<string, En
     } catch (error) {
       const message = (error as Error).message;
       console.warn(`  ! LLM batch failed: ${message}`);
-      if (message.startsWith("Non-JSON response") || isRetiredGithubModelsEndpoint()) {
+      if (
+        message.startsWith("Non-JSON response") ||
+        /HTTP (401|403)\b/.test(message) ||
+        isRetiredGithubModelsEndpoint()
+      ) {
         endpointDead = true;
         console.warn("  ! LLM endpoint appears unavailable; skipping remaining LLM batches.");
       }
