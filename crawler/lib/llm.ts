@@ -9,43 +9,111 @@ import {
 } from "./heuristics.js";
 import { mapLimit, stripHtml, truncate } from "./util.js";
 
-// Default provider: Groq's free tier (no credit card; ~1,000 requests/day,
-// far above this crawler's ~8 batch requests/day). Only an API key is
-// required — set LLM_API_KEY (or GROQ_API_KEY). LLM_BASE_URL / LLM_MODEL can
-// override the defaults for any other OpenAI-compatible provider (e.g.
-// OpenRouter's free router). There is deliberately no GITHUB_TOKEN fallback:
-// the former default, GitHub Models (models.github.ai), was retired on
-// 2026-07-30 and now answers every request with HTTP 200 + plain-text "OK",
-// which used to surface as a cryptic `Unexpected token 'O', "OK" is not
-// valid JSON` per batch.
+// Free-provider fallback chain (all OpenAI-compatible chat-completions APIs;
+// only keys — no credit cards — are required):
+//   1. Groq (default): LLM_API_KEY or GROQ_API_KEY, model openai/gpt-oss-120b.
+//      LLM_BASE_URL / LLM_MODEL override this primary provider (a custom
+//      LLM_BASE_URL without LLM_MODEL leaves the primary unconfigured).
+//   2. OpenRouter free router: OPENROUTER_API_KEY, model openrouter/free
+//      (auto-selects a free model supporting response_format).
+//   3. Google Gemini: GEMINI_API_KEY (or GOOGLE_API_KEY), model
+//      gemini-3.8-flash via the OpenAI-compatible endpoint.
+// Optional per-provider overrides: OPENROUTER_BASE_URL / OPENROUTER_MODEL,
+// GEMINI_BASE_URL / GEMINI_MODEL. A batch that fails on one provider is
+// retried on the next configured provider.
+//
+// There is deliberately no GITHUB_TOKEN fallback: the former default, GitHub
+// Models (models.github.ai), was retired on 2026-07-30 and now answers every
+// request with HTTP 200 + plain-text "OK", which used to surface as a cryptic
+// `Unexpected token 'O', "OK" is not valid JSON` per batch. That endpoint is
+// explicitly rejected below.
 const DEFAULT_BASE_URL = "https://api.groq.com/openai/v1";
 const DEFAULT_MODEL = "openai/gpt-oss-120b";
-
-const configuredBaseUrl = (process.env.LLM_BASE_URL || "").trim().replace(/\/$/, "");
-const BASE_URL = configuredBaseUrl || DEFAULT_BASE_URL;
-const MODEL =
-  (process.env.LLM_MODEL || "").trim() || (configuredBaseUrl ? "" : DEFAULT_MODEL);
-const API_KEY = ((process.env.LLM_API_KEY || process.env.GROQ_API_KEY || "").trim());
+const OPENROUTER_DEFAULT_BASE_URL = "https://openrouter.ai/api/v1";
+const OPENROUTER_DEFAULT_MODEL = "openrouter/free";
+const GEMINI_DEFAULT_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai";
+const GEMINI_DEFAULT_MODEL = "gemini-3.8-flash";
 
 const BATCH_SIZE = 5;
 const MAX_EXCERPT = 1100;
 
-function isRetiredGithubModelsEndpoint(): boolean {
+interface LlmProvider {
+  name: string;
+  baseUrl: string;
+  model: string;
+  apiKey: string;
+}
+
+function envTrim(name: string): string {
+  return (process.env[name] || "").trim();
+}
+
+function normalizeBaseUrl(value: string): string {
+  return value.replace(/\/$/, "");
+}
+
+function isRetiredGithubModelsEndpoint(baseUrl: string): boolean {
   try {
-    return new URL(BASE_URL).hostname === "models.github.ai";
+    return new URL(baseUrl).hostname === "models.github.ai";
   } catch {
     return false;
   }
 }
 
+function buildProviders(): LlmProvider[] {
+  const providers: LlmProvider[] = [];
+
+  const customBaseUrl = normalizeBaseUrl(envTrim("LLM_BASE_URL"));
+  providers.push({
+    name: customBaseUrl ? "custom" : "Groq (free)",
+    baseUrl: customBaseUrl || DEFAULT_BASE_URL,
+    model: envTrim("LLM_MODEL") || (customBaseUrl ? "" : DEFAULT_MODEL),
+    apiKey: envTrim("LLM_API_KEY") || envTrim("GROQ_API_KEY"),
+  });
+
+  const openRouterKey = envTrim("OPENROUTER_API_KEY");
+  if (openRouterKey) {
+    providers.push({
+      name: "OpenRouter (free)",
+      baseUrl: normalizeBaseUrl(envTrim("OPENROUTER_BASE_URL")) || OPENROUTER_DEFAULT_BASE_URL,
+      model: envTrim("OPENROUTER_MODEL") || OPENROUTER_DEFAULT_MODEL,
+      apiKey: openRouterKey,
+    });
+  }
+
+  const geminiKey = envTrim("GEMINI_API_KEY") || envTrim("GOOGLE_API_KEY");
+  if (geminiKey) {
+    providers.push({
+      name: "Gemini (free)",
+      baseUrl: normalizeBaseUrl(envTrim("GEMINI_BASE_URL")) || GEMINI_DEFAULT_BASE_URL,
+      model: envTrim("GEMINI_MODEL") || GEMINI_DEFAULT_MODEL,
+      apiKey: geminiKey,
+    });
+  }
+
+  return providers.filter(
+    (provider) =>
+      Boolean(provider.apiKey && provider.baseUrl && provider.model) &&
+      !isRetiredGithubModelsEndpoint(provider.baseUrl),
+  );
+}
+
+const PROVIDERS: LlmProvider[] = buildProviders();
+const primaryBaseUrl = normalizeBaseUrl(envTrim("LLM_BASE_URL")) || DEFAULT_BASE_URL;
+
 export function llmAvailable(): boolean {
-  return Boolean(API_KEY && BASE_URL && MODEL) && !isRetiredGithubModelsEndpoint();
+  return PROVIDERS.length > 0;
+}
+
+/** Configured provider names, for run logging/diagnostics. */
+export function llmProviderNames(): string[] {
+  return PROVIDERS.map((provider) => provider.name);
 }
 
 /** Human-readable reason the LLM is disabled, for run logging. */
 export function llmUnavailableReason(): string {
   if (llmAvailable()) return "";
-  if (isRetiredGithubModelsEndpoint()) {
+  if (isRetiredGithubModelsEndpoint(primaryBaseUrl)) {
     return (
       "LLM_BASE_URL points at models.github.ai, but GitHub Models was retired on " +
       "2026-07-30 and the endpoint now returns plain-text \"OK\" for every request. " +
@@ -53,19 +121,11 @@ export function llmUnavailableReason(): string {
       "another OpenAI-compatible provider; using heuristic enrichment."
     );
   }
-  if (!API_KEY) {
-    return (
-      "No LLM API key configured — set LLM_API_KEY (a free Groq key from " +
-      "console.groq.com works with the default Groq endpoint/model); " +
-      "using heuristic enrichment."
-    );
-  }
-  if (!MODEL) {
-    return (
-      "LLM_MODEL is not set for the configured LLM_BASE_URL; using heuristic enrichment."
-    );
-  }
-  return "LLM unavailable; using heuristic enrichment.";
+  return (
+    "No LLM API key configured — set any free key: LLM_API_KEY/GROQ_API_KEY (Groq, " +
+    "console.groq.com), OPENROUTER_API_KEY (openrouter.ai) or GEMINI_API_KEY " +
+    "(Google AI Studio); using heuristic enrichment."
+  );
 }
 
 export interface Enrichment {
@@ -199,9 +259,12 @@ function toEnrichment(raw: LlmArticle, article: Article): Enrichment {
   };
 }
 
-async function requestBatch(articles: Article[]): Promise<Map<string, Enrichment>> {
+async function requestBatch(
+  articles: Article[],
+  provider: LlmProvider,
+): Promise<Map<string, Enrichment>> {
   const body = {
-    model: MODEL,
+    model: provider.model,
     temperature: 0.2,
     max_tokens: 3000,
     response_format: { type: "json_object" },
@@ -211,11 +274,12 @@ async function requestBatch(articles: Article[]): Promise<Map<string, Enrichment
     ],
   };
 
-  const response = await postJson<ChatResponse>(`${BASE_URL}/chat/completions`, body, {
+  const response = await postJson<ChatResponse>(`${provider.baseUrl}/chat/completions`, body, {
     timeoutMs: 90_000,
-    // Free tiers 429 on tokens/minute — retry a few times (Retry-After aware).
-    retries: 3,
-    headers: { authorization: `Bearer ${API_KEY}` },
+    // Free tiers 429 on tokens/minute — retry (Retry-After aware), then let
+    // enrichWithLlm fall through to the next provider in the chain.
+    retries: 2,
+    headers: { authorization: `Bearer ${provider.apiKey}` },
   });
 
   const content = response.choices?.[0]?.message?.content;
@@ -225,6 +289,9 @@ async function requestBatch(articles: Article[]): Promise<Map<string, Enrichment
 
   const parsed = extractJson(content) as { articles?: LlmArticle[] };
   const list = Array.isArray(parsed.articles) ? parsed.articles : [];
+  if (list.length === 0) {
+    throw new Error(`${provider.name} returned no articles`);
+  }
   const byId = new Map(articles.map((article) => [article.id, article]));
   const result = new Map<string, Enrichment>();
 
@@ -243,6 +310,16 @@ async function requestBatch(articles: Article[]): Promise<Map<string, Enrichment
  * articles that were successfully processed; callers should fall back to
  * heuristics for the rest.
  */
+/** Errors that will fail identically for the rest of the run on this provider. */
+function isProviderFatal(message: string): boolean {
+  // 400 included: e.g. Gemini reports an invalid key as HTTP 400
+  // INVALID_ARGUMENT, and a shape the provider rejects fails every batch.
+  return (
+    message.startsWith("Non-JSON response") ||
+    /HTTP (400|401|403|404|429)\b/.test(message)
+  );
+}
+
 export async function enrichWithLlm(articles: Article[]): Promise<Map<string, Enrichment>> {
   if (!llmAvailable() || articles.length === 0) return new Map();
 
@@ -251,27 +328,50 @@ export async function enrichWithLlm(articles: Article[]): Promise<Map<string, En
     batches.push(articles.slice(i, i + BATCH_SIZE));
   }
 
-  // Endpoint-level failures (non-JSON body, dead provider) will fail every
-  // remaining batch identically — stop after the first instead of repeating
-  // the same warning once per batch.
-  let endpointDead = false;
-  const results = await mapLimit(batches, 2, async (batch) => {
-    if (endpointDead) return new Map<string, Enrichment>();
-    try {
-      return await requestBatch(batch);
-    } catch (error) {
-      const message = (error as Error).message;
-      console.warn(`  ! LLM batch failed: ${message}`);
-      if (
-        message.startsWith("Non-JSON response") ||
-        /HTTP (401|403)\b/.test(message) ||
-        isRetiredGithubModelsEndpoint()
-      ) {
-        endpointDead = true;
-        console.warn("  ! LLM endpoint appears unavailable; skipping remaining LLM batches.");
+  // Try providers in order per batch. A provider that fails fatally (bad key,
+  // model gone, rate-limited after retries, non-JSON body) is skipped for the
+  // rest of the run; when every configured provider is dead, remaining
+  // batches are skipped instead of repeating identical warnings.
+  const deadProviders = new Set<string>();
+  let fallbackLogged = false;
+  let allDeadLogged = false;
+
+  async function requestBatchWithFallback(
+    batch: Article[],
+  ): Promise<Map<string, Enrichment>> {
+    for (const [index, provider] of PROVIDERS.entries()) {
+      if (deadProviders.has(provider.name)) continue;
+      try {
+        const result = await requestBatch(batch, provider);
+        if (index > 0 && !fallbackLogged) {
+          fallbackLogged = true;
+          console.log(`  LLM fallback succeeded via ${provider.name}.`);
+        }
+        return result;
+      } catch (error) {
+        const message = (error as Error).message;
+        if (isProviderFatal(message)) deadProviders.add(provider.name);
+        const moreProviders = PROVIDERS.some(
+          (candidate) => !deadProviders.has(candidate.name),
+        );
+        console.warn(
+          `  ! LLM ${provider.name} batch failed: ${message}` +
+            (moreProviders ? " — trying next provider" : ""),
+        );
       }
-      return new Map<string, Enrichment>();
     }
+    if (deadProviders.size >= PROVIDERS.length && !allDeadLogged) {
+      allDeadLogged = true;
+      console.warn(
+        "  ! All configured LLM providers unavailable; skipping remaining LLM batches.",
+      );
+    }
+    return new Map<string, Enrichment>();
+  }
+
+  const results = await mapLimit(batches, 2, async (batch) => {
+    if (deadProviders.size >= PROVIDERS.length) return new Map<string, Enrichment>();
+    return requestBatchWithFallback(batch);
   });
 
   const merged = new Map<string, Enrichment>();

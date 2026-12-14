@@ -5,7 +5,6 @@ import {
   RADAR_MAX_RADIUS,
   RADAR_SIZE,
   QUADRANT_META,
-  RING_META,
   layoutRadar,
 } from "../lib/radar";
 
@@ -44,13 +43,6 @@ function sectorPath(start: number, end: number, radius: number): string {
 
 export function RadarMap({ items, selectedId, onSelect }: RadarMapProps) {
   const placed = useMemo(() => layoutRadar(items), [items]);
-
-  const labelled = useMemo(() => {
-    const top = [...placed].sort((a, b) => b.item.score - a.item.score).slice(0, 8);
-    const ids = new Set(top.map((entry) => entry.item.id));
-    if (selectedId) ids.add(selectedId);
-    return ids;
-  }, [placed, selectedId]);
 
   const rings = [0.25, 0.5, 0.75, 1];
 
@@ -108,10 +100,10 @@ export function RadarMap({ items, selectedId, onSelect }: RadarMapProps) {
         {QUADRANT_ORDER.map((quadrant) => {
           const [start, end] = ANGLE_RANGES[quadrant];
           const mid = (start + end) / 2;
-          const radius = RADAR_MAX_RADIUS * 0.9;
+          const radius = RADAR_MAX_RADIUS * 0.93;
           const x = RADAR_CENTER + Math.cos(mid) * radius;
           const y = RADAR_CENTER + Math.sin(mid) * radius;
-          const anchor = Math.cos(mid) > 0.3 ? "start" : Math.cos(mid) < -0.3 ? "end" : "middle";
+          const anchor = "middle";
           return (
             <text
               key={quadrant}
@@ -123,22 +115,6 @@ export function RadarMap({ items, selectedId, onSelect }: RadarMapProps) {
               style={{ fill: QUADRANT_META[quadrant].color }}
             >
               {QUADRANT_META[quadrant].short}
-            </text>
-          );
-        })}
-
-        {(["Adopt", "Trial", "Assess", "Hold"] as const).map((ring, index) => {
-          const mid = RADAR_MAX_RADIUS * ((index * 0.25 + (index + 1) * 0.25) / 2);
-          return (
-            <text
-              key={ring}
-              x={RADAR_CENTER + mid}
-              y={RADAR_CENTER - 9}
-              textAnchor="middle"
-              className="radar-ring-label"
-              style={{ fill: RING_META[ring].color }}
-            >
-              {ring}
             </text>
           );
         })}
@@ -190,24 +166,6 @@ export function RadarMap({ items, selectedId, onSelect }: RadarMapProps) {
           );
         })}
 
-        {placed
-          .filter(({ item }) => labelled.has(item.id))
-          .map(({ item, x, y, dotRadius }) => {
-            const anchor = x < RADAR_CENTER ? "end" : "start";
-            const labelX = x < RADAR_CENTER ? x - dotRadius - 6 : x + dotRadius + 6;
-            const label = item.name.length > 22 ? `${item.name.slice(0, 21)}…` : item.name;
-            return (
-              <text
-                key={`label-${item.id}`}
-                x={labelX}
-                y={y + 3.5}
-                textAnchor={anchor}
-                className={`radar-dot-label ${item.id === selectedId ? "is-selected" : ""}`}
-              >
-                {label}
-              </text>
-            );
-          })}
       </svg>
     </div>
   );

@@ -31,10 +31,12 @@ export function Sheet({ onClose, labelledBy, children }: SheetProps) {
         aria-labelledby={labelledBy}
         onClick={(event) => event.stopPropagation()}
       >
-        <div className="sheet-grip" aria-hidden="true" />
-        <button type="button" className="sheet-close" onClick={onClose} aria-label="Close" autoFocus>
-          <CloseIcon />
-        </button>
+        <div className="sheet-bar">
+          <span className="sheet-grip" aria-hidden="true" />
+          <button type="button" className="sheet-close" onClick={onClose} aria-label="Close" autoFocus>
+            <CloseIcon size={18} />
+          </button>
+        </div>
         {children}
       </div>
     </div>,

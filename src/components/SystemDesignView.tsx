@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useState } from "react";
 import type { Article } from "../../shared/types";
+import { fintechMembership } from "../../shared/fintech";
 import {
   SYSTEM_DESIGN_TOPICS,
   SYSTEM_DESIGN_TOPIC_META,
-  classifySystemDesign,
+  systemDesignMembership,
   type SystemDesignTopic,
 } from "../../shared/system-design";
 import { ArchitectureIcon } from "./Icons";
@@ -26,7 +27,7 @@ interface SystemDesignViewProps {
   savedIds: Set<string>;
   onOpen: (article: Article) => void;
   onToggleSave: (id: string) => void;
-  onDelete: (article: Article) => void;
+  onRemove: (article: Article) => void;
 }
 
 interface Entry {
@@ -35,17 +36,13 @@ interface Entry {
   score: number;
 }
 
-function isTopic(value: string): value is SystemDesignTopic {
-  return (SYSTEM_DESIGN_TOPICS as readonly string[]).includes(value);
-}
-
 export function SystemDesignView({
   articles,
   query,
   savedIds,
   onOpen,
   onToggleSave,
-  onDelete,
+  onRemove,
 }: SystemDesignViewProps) {
   const [topic, setTopic] = useState<TopicFilter>("all");
   const [sort, setSort] = useState<SortKey>("latest");
@@ -54,12 +51,13 @@ export function SystemDesignView({
   const entries = useMemo<Entry[]>(() => {
     const result: Entry[] = [];
     for (const article of articles) {
+      // Each curated collection owns its posts: repo links stay out of the
+      // architecture library, and fintech posts live only in the Fintech tab.
       if (article.source === "github") continue;
-      const stored = (article.topics ?? []).filter(isTopic);
-      const match = classifySystemDesign(article);
-      const topics = stored.length > 0 ? stored : match.topics;
-      if (!match.isSystemDesign && topics.length === 0) continue;
-      result.push({ article, topics, score: match.score });
+      if (fintechMembership(article).isFintech) continue;
+      const match = systemDesignMembership(article);
+      if (!match.isSystemDesign) continue;
+      result.push({ article, topics: match.topics, score: match.score });
     }
     return result;
   }, [articles]);
@@ -126,7 +124,7 @@ export function SystemDesignView({
           <p>
             Posts, articles and blogs about how real teams design distributed systems, scale
             infrastructure and make architectural trade-offs — collected from popular engineering
-            pages.
+            pages. Fintech posts are kept separately in the Fintech tab.
           </p>
         </div>
         <div className="sd-stats" aria-label="Collection stats">
@@ -220,7 +218,7 @@ export function SystemDesignView({
                   saved={savedIds.has(article.id)}
                   onOpen={onOpen}
                   onToggleSave={onToggleSave}
-                  onDelete={onDelete}
+                  onRemove={onRemove}
                 />
                 {topics.length > 0 && (
                   <div className="sd-card-topics" aria-label="System design topics">

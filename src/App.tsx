@@ -1,4 +1,4 @@
-import { useDeferredValue, useEffect, useMemo, useState } from "react";
+import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import type { Article, RadarItem } from "../shared/types";
 import { buildRadar } from "../shared/build-radar";
 import { ArticleCard } from "./components/ArticleCard";
@@ -23,9 +23,19 @@ import { TechSheet } from "./components/TechSheet";
 import { relativeTime } from "./lib/format";
 import { loadAppData, type AppData } from "./lib/data";
 import { readDeleted, saveDeleted } from "./lib/deletions";
+import { fintechMembership } from "../shared/fintech";
+import { systemDesignMembership } from "../shared/system-design";
 
 type Tab = "radar" | "system" | "fintech" | "feed" | "saved";
 type Theme = "light" | "dark";
+
+const TABS: { id: Tab; label: string; Icon: typeof RadarIcon }[] = [
+  { id: "radar", label: "Radar", Icon: RadarIcon },
+  { id: "system", label: "System Design", Icon: ArchitectureIcon },
+  { id: "fintech", label: "Fintech", Icon: BankIcon },
+  { id: "feed", label: "Feed", Icon: FeedIcon },
+  { id: "saved", label: "Saved", Icon: BookmarkIcon },
+];
 
 const SAVED_KEY = "tech-radar:saved";
 const THEME_KEY = "tech-radar:theme";
@@ -60,11 +70,15 @@ export default function App() {
   const [theme, setTheme] = useState<Theme>(readTheme);
   const [selectedArticleId, setSelectedArticleId] = useState<string | null>(null);
   const [selectedTechId, setSelectedTechId] = useState<string | null>(null);
+  const [notice, setNotice] = useState<
+    { kind: "removed" | "saved"; id: string; title: string } | null
+  >(null);
+  const tabsRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", theme === "dark" ? "#070b16" : "#f4f7fb");
+    if (meta) meta.setAttribute("content", theme === "dark" ? "#0b1220" : "#f6f7f9");
     try {
       localStorage.setItem(THEME_KEY, theme);
     } catch {
@@ -96,6 +110,19 @@ export default function App() {
     saveDeleted(deletedIds);
   }, [deletedIds]);
 
+  useEffect(() => {
+    if (!notice) return;
+    const timer = window.setTimeout(() => setNotice(null), 7000);
+    return () => window.clearTimeout(timer);
+  }, [notice]);
+
+  // The tab bar scrolls sideways on narrow screens; keep the active tab visible.
+  useEffect(() => {
+    tabsRef.current
+      ?.querySelector<HTMLElement>(".is-active")
+      ?.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+  }, [tab]);
+
   const allArticles = data?.articles;
   const articles = useMemo(
     () => (allArticles ?? []).filter((article) => !deletedIds.has(article.id)),
@@ -114,22 +141,37 @@ export default function App() {
     () => articles.filter((article) => savedIds.has(article.id)),
     [articles, savedIds],
   );
+  const removedArticles = useMemo(
+    () => (allArticles ?? []).filter((article) => deletedIds.has(article.id)),
+    [allArticles, deletedIds],
+  );
+  // Feed is the general list: fintech and system-design posts live in their
+  // own tabs only. Same membership rules as those tabs, so nothing is lost.
+  const feedArticles = useMemo(
+    () =>
+      articles.filter(
+        (article) =>
+          !fintechMembership(article).isFintech &&
+          !systemDesignMembership(article).isSystemDesign,
+      ),
+    [articles],
+  );
 
   const toggleSave = (id: string) => {
+    const wasSaved = savedIds.has(id);
     setSavedIds((current) => {
       const next = new Set(current);
       if (next.has(id)) next.delete(id);
       else next.add(id);
       return next;
     });
+    if (!wasSaved) {
+      const article = (allArticles ?? []).find((candidate) => candidate.id === id);
+      setNotice({ kind: "saved", id, title: article?.title ?? "Story" });
+    }
   };
 
-  const deleteArticle = (article: Article) => {
-    const confirmed = window.confirm(
-      `Permanently delete “${article.title}”?\n\nThis cannot be undone. The story will be hidden from the radar and excluded from future crawls on this device.`,
-    );
-    if (!confirmed) return;
-
+  const removeArticle = (article: Article) => {
     setDeletedIds((current) => {
       const next = new Set(current);
       next.add(article.id);
@@ -142,6 +184,21 @@ export default function App() {
       return next;
     });
     setSelectedArticleId((current) => (current === article.id ? null : current));
+    setNotice({ kind: "removed", id: article.id, title: article.title });
+  };
+
+  const restoreArticle = (id: string) => {
+    setDeletedIds((current) => {
+      if (!current.has(id)) return current;
+      const next = new Set(current);
+      next.delete(id);
+      return next;
+    });
+    setNotice((current) => (current?.id === id ? null : current));
+  };
+
+  const undoRemove = () => {
+    if (notice?.kind === "removed") restoreArticle(notice.id);
   };
 
   const openArticle = (article: Article) => {
@@ -186,24 +243,23 @@ export default function App() {
     <div className="app">
       <header className="topbar">
         <div className="topbar-inner">
-          <div className="brand">
-            <span className="brand-mark">
-              <RadarIcon size={24} />
-            </span>
-            <div className="brand-text">
+          <div className="topbar-row">
+            <div className="brand">
+              <span className="brand-mark" aria-hidden="true">
+                <RadarIcon size={22} />
+              </span>
               <h1>Tech Radar</h1>
-              <p>How teams use technology to solve real problems</p>
             </div>
-          </div>
-
-          <div className="header-meta">
-            <div className="header-actions">
+            <div className="header-meta">
               {lastRun && (
                 <span className="updated">
                   <span className="live-dot" aria-hidden="true" />
                   Updated {relativeTime(lastRun)}
                 </span>
               )}
+              <span className="header-stats">
+                {articles.length} stories · {radarItems.length} technologies
+              </span>
               <button
                 type="button"
                 className="theme-toggle"
@@ -214,13 +270,8 @@ export default function App() {
                 {theme === "light" ? <MoonIcon size={17} /> : <SunIcon size={17} />}
               </button>
             </div>
-            <span className="header-stats">
-              {articles.length} stories · {radarItems.length} technologies
-            </span>
           </div>
-        </div>
 
-        <div className="search-row">
           <div className="search">
             <SearchIcon />
             <input
@@ -245,43 +296,22 @@ export default function App() {
             )}
           </div>
 
-          <nav className="desktop-tabs" aria-label="Sections">
-            <button
-              type="button"
-              className={tab === "radar" ? "is-active" : ""}
-              onClick={() => setTab("radar")}
-            >
-              <RadarIcon size={18} /> Radar
-            </button>
-            <button
-              type="button"
-              className={tab === "system" ? "is-active" : ""}
-              onClick={() => setTab("system")}
-            >
-              <ArchitectureIcon size={18} /> System Design
-            </button>
-            <button
-              type="button"
-              className={tab === "fintech" ? "is-active" : ""}
-              onClick={() => setTab("fintech")}
-            >
-              <BankIcon size={18} /> Fintech
-            </button>
-            <button
-              type="button"
-              className={tab === "feed" ? "is-active" : ""}
-              onClick={() => setTab("feed")}
-            >
-              <FeedIcon size={18} /> Feed
-            </button>
-            <button
-              type="button"
-              className={tab === "saved" ? "is-active" : ""}
-              onClick={() => setTab("saved")}
-            >
-              <BookmarkIcon size={18} /> Saved
-              {savedIds.size > 0 && <span className="nav-badge">{savedIds.size}</span>}
-            </button>
+          <nav className="tabs" aria-label="Sections" ref={tabsRef}>
+            {TABS.map(({ id, label, Icon }) => (
+              <button
+                key={id}
+                type="button"
+                className={tab === id ? "is-active" : ""}
+                onClick={() => setTab(id)}
+                aria-current={tab === id ? "page" : undefined}
+              >
+                <Icon size={17} />
+                <span>{label}</span>
+                {id === "saved" && savedIds.size > 0 && (
+                  <span className="nav-badge">{savedIds.size}</span>
+                )}
+              </button>
+            ))}
           </nav>
         </div>
       </header>
@@ -309,7 +339,7 @@ export default function App() {
             savedIds={savedIds}
             onOpen={openArticle}
             onToggleSave={toggleSave}
-            onDelete={deleteArticle}
+            onRemove={removeArticle}
           />
         ) : tab === "fintech" ? (
           <FintechView
@@ -318,16 +348,16 @@ export default function App() {
             savedIds={savedIds}
             onOpen={openArticle}
             onToggleSave={toggleSave}
-            onDelete={deleteArticle}
+            onRemove={removeArticle}
           />
         ) : tab === "feed" ? (
           <Feed
-            articles={articles}
+            articles={feedArticles}
             query={deferredQuery}
             savedIds={savedIds}
             onOpen={openArticle}
             onToggleSave={toggleSave}
-            onDelete={deleteArticle}
+            onRemove={removeArticle}
           />
         ) : (
           <section className="feed" aria-label="Saved stories">
@@ -336,7 +366,8 @@ export default function App() {
             </p>
             {savedArticles.length === 0 ? (
               <EmptyState title="No saved stories yet">
-                Tap the bookmark on any story to keep it here. Bookmarks are stored on this device.
+                Tap <strong>Save</strong> on any story to keep it here. Saved posts stay on this
+                device and survive reloads.
               </EmptyState>
             ) : (
               <div className="card-list">
@@ -347,63 +378,48 @@ export default function App() {
                     saved
                     onOpen={openArticle}
                     onToggleSave={toggleSave}
-                    onDelete={deleteArticle}
+                    onRemove={removeArticle}
                   />
                 ))}
               </div>
+            )}
+
+            {removedArticles.length > 0 && (
+              <details className="removed-panel">
+                <summary>
+                  Removed posts <span className="removed-count">{removedArticles.length}</span>
+                </summary>
+                <p className="removed-hint">
+                  Removed posts are hidden on this device. Restore any post to bring it back into
+                  the Feed, System Design and Fintech lists.
+                </p>
+                <ul className="removed-list">
+                  {removedArticles.map((article) => (
+                    <li key={article.id}>
+                      <span className="removed-title" title={article.title}>
+                        {article.title}
+                      </span>
+                      <button
+                        type="button"
+                        className="restore-btn"
+                        onClick={() => restoreArticle(article.id)}
+                        aria-label={`Restore “${article.title}”`}
+                      >
+                        Restore
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </details>
             )}
           </section>
         )}
       </main>
 
       <footer className="site-footer">
-        <span>Built for solution architects · Data refreshed daily via GitHub Actions</span>
-        <span>Bookmarks and deletions stay on this device</span>
+        <p>How teams use technology to solve real problems. Saved and removed posts stay on this device.</p>
       </footer>
 
-      <nav className="bottom-nav" aria-label="Sections">
-        <button
-          type="button"
-          className={tab === "radar" ? "is-active" : ""}
-          onClick={() => setTab("radar")}
-        >
-          <RadarIcon size={21} />
-          <span>Radar</span>
-        </button>
-        <button
-          type="button"
-          className={tab === "system" ? "is-active" : ""}
-          onClick={() => setTab("system")}
-        >
-          <ArchitectureIcon size={21} />
-          <span>System Design</span>
-        </button>
-        <button
-          type="button"
-          className={tab === "fintech" ? "is-active" : ""}
-          onClick={() => setTab("fintech")}
-        >
-          <BankIcon size={21} />
-          <span>Fintech</span>
-        </button>
-        <button
-          type="button"
-          className={tab === "feed" ? "is-active" : ""}
-          onClick={() => setTab("feed")}
-        >
-          <FeedIcon size={21} />
-          <span>Feed</span>
-        </button>
-        <button
-          type="button"
-          className={tab === "saved" ? "is-active" : ""}
-          onClick={() => setTab("saved")}
-        >
-          <BookmarkIcon size={21} />
-          <span>Saved</span>
-          {savedIds.size > 0 && <span className="nav-badge">{savedIds.size}</span>}
-        </button>
-      </nav>
 
       {selectedArticle && (
         <ArticleSheet
@@ -411,7 +427,7 @@ export default function App() {
           saved={savedIds.has(selectedArticle.id)}
           onClose={() => setSelectedArticleId(null)}
           onToggleSave={toggleSave}
-          onDelete={deleteArticle}
+          onRemove={removeArticle}
           onTechClick={openTechByName}
         />
       )}
@@ -423,6 +439,38 @@ export default function App() {
           onClose={() => setSelectedTechId(null)}
           onOpenArticle={openArticleFromTech}
         />
+      )}
+
+      {notice && (
+        <div className="toast" role="status" aria-live="polite">
+          <span className="toast-text">
+            {notice.kind === "removed" ? "Removed " : "Saved "}“{notice.title}”
+          </span>
+          {notice.kind === "removed" ? (
+            <button type="button" className="toast-action" onClick={undoRemove}>
+              Undo
+            </button>
+          ) : (
+            <button
+              type="button"
+              className="toast-action"
+              onClick={() => {
+                setTab("saved");
+                setNotice(null);
+              }}
+            >
+              View Saved
+            </button>
+          )}
+          <button
+            type="button"
+            className="toast-close"
+            aria-label="Dismiss"
+            onClick={() => setNotice(null)}
+          >
+            <CloseIcon size={14} />
+          </button>
+        </div>
       )}
     </div>
   );

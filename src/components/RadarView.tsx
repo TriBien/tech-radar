@@ -151,7 +151,46 @@ export function RadarView({ items, query, selectedId, onOpenTech }: RadarViewPro
             )}
             <p className="radar-hint">
               Tap a dot to see the problem teams solved and how they used the technology.
+              Switch to List if you prefer names over the map.
             </p>
+            <div className="radar-legend" aria-label="Radar legend">
+              <div className="legend-group">
+                <h3>Quadrants</h3>
+                <ul>
+                  {QUADRANTS.map((quadrant) => (
+                    <li key={quadrant}>
+                      <span
+                        className="tech-dot"
+                        style={{ background: QUADRANT_META[quadrant].color }}
+                        aria-hidden="true"
+                      />
+                      <span>
+                        <strong>{QUADRANT_META[quadrant].short}</strong>
+                        <span className="legend-desc"> — {QUADRANT_META[quadrant].description}</span>
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="legend-group">
+                <h3>Rings — centre to edge</h3>
+                <ul>
+                  {RINGS.map((ring) => (
+                    <li key={ring}>
+                      <span
+                        className="tech-dot"
+                        style={{ background: RING_META[ring].color }}
+                        aria-hidden="true"
+                      />
+                      <span>
+                        <strong>{ring}</strong>
+                        <span className="legend-desc"> — {RING_META[ring].description}</span>
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
           </div>
 
           <aside className="radar-aside" aria-label="Top signals">

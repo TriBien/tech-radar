@@ -107,9 +107,11 @@ Environment knobs:
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `LLM_API_KEY` (or `GROQ_API_KEY`) | _(unset)_ | API key for the LLM provider; free Groq key works with the defaults |
-| `LLM_BASE_URL` | `https://api.groq.com/openai/v1` | API base URL (Groq free tier by default) |
-| `LLM_MODEL` | `openai/gpt-oss-120b` | Model name (free on Groq; required if `LLM_BASE_URL` is overridden) |
+| `LLM_API_KEY` (or `GROQ_API_KEY`) | _(unset)_ | Primary provider key; free Groq key works with the defaults |
+| `LLM_BASE_URL` | `https://api.groq.com/openai/v1` | Primary provider base URL (Groq free tier by default; required to override) |
+| `LLM_MODEL` | `openai/gpt-oss-120b` | Primary provider model (free on Groq; required if `LLM_BASE_URL` is overridden) |
+| `OPENROUTER_API_KEY` | _(unset)_ | Fallback #1 key (free router at openrouter.ai); `OPENROUTER_BASE_URL`/`OPENROUTER_MODEL` override its endpoint/model |
+| `GEMINI_API_KEY` (or `GOOGLE_API_KEY`) | _(unset)_ | Fallback #2 key (free in Google AI Studio); `GEMINI_BASE_URL`/`GEMINI_MODEL` override its endpoint/model |
 | `MAX_LLM_ARTICLES` | `40` | Max articles enriched per run (`0` = unlimited) |
 | `CRAWL_DAYS` | `3` | Lookback window for new source items |
 | `INITIAL_CRAWL_YEAR` | _off_ | Backfill from this year onward (e.g. `2020`) |
@@ -124,23 +126,27 @@ Environment knobs:
 | `DELETED_URLS_FILE` | `deleted_urls.txt` | Articles to permanently exclude from crawls |
 
 The LLM is used to produce `summary`, `problem`, `approach`, `outcome`, technologies with
-quadrant/ring suggestions, and tags. The default provider is **Groq's free tier**
-(`openai/gpt-oss-120b`, JSON mode supported, ~1,000 requests/day — this crawler needs
-~8/day at the default cap of 40 articles); just add a free API key. Without a key, a
-built-in dictionary extracts technologies and tags so the app still works. (Formerly
-the crawler defaulted to GitHub Models with the workflow `GITHUB_TOKEN`; GitHub Models
-was retired on 2026-07-30 and `models.github.ai` now returns plain-text `OK` to every
-request, so that endpoint is explicitly rejected.)
+quadrant/ring suggestions, and tags. Providers are tried in a **free fallback chain**,
+per batch: **Groq** (`openai/gpt-oss-120b`, ~1,000 requests/day free) → **OpenRouter**
+free router (`openrouter/free`, 50 free requests/day) → **Google Gemini**
+(`gemini-3.8-flash`, free in AI Studio). This crawler needs ~8 requests/day at the
+default cap of 40 articles, so any one free key is normally enough and the others only
+kick in when a provider rate-limits or errors. Without any key, a built-in dictionary
+extracts technologies and tags so the app still works. (Formerly the crawler defaulted
+to GitHub Models with the workflow `GITHUB_TOKEN`; GitHub Models was retired on
+2026-07-30 and `models.github.ai` now returns plain-text `OK` to every request, so
+that endpoint is explicitly rejected.)
 
 ## Deploy to GitHub Pages
 
 1. Push this repository to GitHub.
 2. **Settings → Pages → Build and deployment → Source: GitHub Actions.**
-3. (Optional) To enable LLM enrichment on the free Groq tier: create a free API key at
-   <https://console.groq.com> (API Keys → Create; no credit card) and add it as the repo
-   secret `LLM_API_KEY` (or `GROQ_API_KEY`). No other configuration is needed — the
-   workflow passes empty `LLM_BASE_URL`/`LLM_MODEL` variables through and the crawler
-   falls back to its Groq defaults. If no key secret is set, the crawler uses heuristic
+3. (Optional) To enable LLM enrichment, add any subset of these free-key repo secrets
+   (all issuable without a credit card): `LLM_API_KEY`/`GROQ_API_KEY` from
+   <https://console.groq.com>, `OPENROUTER_API_KEY` from <https://openrouter.ai>, and/or
+   `GEMINI_API_KEY` from <https://aistudio.google.com/apikey>. They form a fallback
+   chain (Groq → OpenRouter → Gemini) tried per batch. No other configuration is
+   needed for the defaults. If no key secret is set, the crawler uses heuristic
    enrichment only.
 4. Run **Actions → Daily crawl → Run workflow** to populate data on demand.
 
@@ -153,22 +159,21 @@ The deploy workflow computes `BASE_PATH` automatically:
 
 The daily crawl runs at **05:17 UTC**. Edit `.github/workflows/crawl.yml` to change it.
 
-### Using another LLM provider
+### LLM provider fallback chain
 
-Any OpenAI-compatible chat-completions endpoint that supports
-`response_format: { "type": "json_object" }` works. Groq (the default) is free
-with a signup key. Another free option is OpenRouter's free router
-(50 requests/day without purchased credits — enough for the default cap):
-
-```
-LLM_BASE_URL=https://openrouter.ai/api/v1
-LLM_MODEL=openrouter/free
-LLM_API_KEY=<openrouter secret>
-```
+The crawler tries providers in order — Groq (default) → OpenRouter free →
+Gemini free — skipping any whose key is unset, and falls through to the next
+provider when one fails (rate limit, auth/model error, non-JSON response).
+A provider that fails fatally is skipped for the rest of the run. Each
+provider's endpoint/model can be overridden (`LLM_BASE_URL`/`LLM_MODEL` for
+the primary, `OPENROUTER_*`, `GEMINI_*` for the fallbacks); any
+OpenAI-compatible endpoint must support
+`response_format: { "type": "json_object" }`.
 
 Note free-tier model catalogs churn (e.g. Groq retired
-`llama-3.3-70b-versatile` in Aug 2026); if enrichment suddenly fails with a
-model error, update `LLM_MODEL` to a currently-free model.
+`llama-3.3-70b-versatile` in Aug 2026); if a provider suddenly fails with a
+model error, the chain moves on automatically — update its `*_MODEL`
+variable to a currently-free model to restore it.
 
 ## How the radar is computed
 

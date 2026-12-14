@@ -149,7 +149,11 @@ export async function postJson<T>(
       }
     } catch (error) {
       lastError = error;
-      const nonRetryable = error instanceof Error && error.message.startsWith("Non-JSON response");
+      // Non-JSON bodies and auth/not-found errors won't fix themselves on a
+      // retry — fail fast so callers can fall through to the next provider.
+      const nonRetryable =
+        error instanceof Error &&
+        (error.message.startsWith("Non-JSON response") || /^HTTP (400|401|403|404)\b/.test(error.message));
       if (!nonRetryable && attempt < retries) {
         await sleep(retryAfterMs ?? 1500 * (attempt + 1));
       } else if (nonRetryable) {

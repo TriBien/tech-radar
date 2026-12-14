@@ -34,15 +34,20 @@ jobs:
       - name: Run crawler
         run: npm run crawl
         env:
-          # Optional LLM enrichment on Groq's free tier (default endpoint and
-          # model in crawler/lib/llm.ts). Add a free API key from
-          # console.groq.com as the LLM_API_KEY (or GROQ_API_KEY) secret;
-          # LLM_BASE_URL / LLM_MODEL variables can override the provider.
-          # (GitHub Models was retired 2026-07-30 — models.github.ai now
-          # returns plain-text "OK" and must not be used as the base URL.)
+          # Optional LLM enrichment with a free-provider fallback chain
+          # (crawler/lib/llm.ts): Groq -> OpenRouter free -> Gemini free.
+          # Add any subset of these free-key secrets (no credit card):
+          #   LLM_API_KEY / GROQ_API_KEY   https://console.groq.com
+          #   OPENROUTER_API_KEY           https://openrouter.ai
+          #   GEMINI_API_KEY               https://aistudio.google.com/apikey
+          # LLM_BASE_URL / LLM_MODEL repo variables can override the primary
+          # provider. (GitHub Models was retired 2026-07-30 — models.github.ai
+          # now returns plain-text "OK" and must not be used as the base URL.)
           LLM_API_KEY: ${{ secrets.LLM_API_KEY || secrets.GROQ_API_KEY }}
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
           LLM_MODEL: ${{ vars.LLM_MODEL }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GOOGLE_API_KEY }}
           MAX_LLM_ARTICLES: ${{ vars.MAX_LLM_ARTICLES }}
           # Reddit needs OAuth (anonymous .json 403s from datacenter IPs).
           # Optional: set both secrets from an app at reddit.com/prefs/apps.

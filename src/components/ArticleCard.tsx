@@ -8,7 +8,7 @@ interface ArticleCardProps {
   saved: boolean;
   onOpen: (article: Article) => void;
   onToggleSave: (id: string) => void;
-  onDelete: (article: Article) => void;
+  onRemove: (article: Article) => void;
 }
 
 export function ArticleCard({
@@ -16,60 +16,49 @@ export function ArticleCard({
   saved,
   onOpen,
   onToggleSave,
-  onDelete,
+  onRemove,
 }: ArticleCardProps) {
   const source = SOURCE_META[article.source] ?? { label: article.sourceName, className: "src-rss" };
   const host = hostname(article.url);
 
   return (
-    <article
-      className="card"
-      role="button"
-      tabIndex={0}
-      onClick={() => onOpen(article)}
-      onKeyDown={(event) => {
-        if (event.key === "Enter" || event.key === " ") {
-          event.preventDefault();
-          onOpen(article);
-        }
-      }}
-      aria-label={article.title}
-    >
-      <button
-        type="button"
-        className={`save-btn ${saved ? "is-saved" : ""}`}
-        aria-label={saved ? "Remove bookmark" : "Save article"}
-        aria-pressed={saved}
-        onClick={(event) => {
-          event.stopPropagation();
-          onToggleSave(article.id);
-        }}
-      >
-        {saved ? <BookmarkFilledIcon size={18} /> : <BookmarkIcon size={18} />}
-      </button>
-
-      <button
-        type="button"
-        className="save-btn card-delete"
-        aria-label="Delete article"
-        title="Delete article"
-        onClick={(event) => {
-          event.stopPropagation();
-          onDelete(article);
-        }}
-      >
-        <TrashIcon size={17} />
-      </button>
-
-      <div className="card-meta">
-        <span className={`source-badge ${source.className}`}>{source.label}</span>
-        <span className="dot-sep" aria-hidden="true" />
-        <span>{article.sourceName}</span>
-        <span className="dot-sep" aria-hidden="true" />
-        <time dateTime={article.publishedAt}>{relativeTime(article.publishedAt)}</time>
+    <article className="card">
+      <div className="card-top">
+        <div className="card-meta">
+          <span className={`source-badge ${source.className}`}>{source.label}</span>
+          <span className="card-source-name">{article.sourceName}</span>
+          <time dateTime={article.publishedAt}>{relativeTime(article.publishedAt)}</time>
+        </div>
+        <div className="card-actions">
+          <button
+            type="button"
+            className={`card-save ${saved ? "is-saved" : ""}`}
+            aria-label={saved ? `Remove “${article.title}” from Saved` : `Save “${article.title}”`}
+            aria-pressed={saved}
+            title={saved ? "Remove from Saved" : "Save to the Saved tab"}
+            onClick={() => onToggleSave(article.id)}
+          >
+            {saved ? <BookmarkFilledIcon size={15} /> : <BookmarkIcon size={15} />}
+            {saved ? "Saved" : "Save"}
+          </button>
+          <button
+            type="button"
+            className="card-remove"
+            aria-label={`Remove “${article.title}” from the list`}
+            title="Remove from the list"
+            onClick={() => onRemove(article)}
+          >
+            <TrashIcon size={14} />
+            Remove
+          </button>
+        </div>
       </div>
 
-      <h2 className="card-title">{article.title}</h2>
+      <h2 className="card-title">
+        <button type="button" className="card-title-btn" onClick={() => onOpen(article)}>
+          {article.title}
+        </button>
+      </h2>
 
       {article.summary && <p className="card-summary">{article.summary}</p>}
 
@@ -103,7 +92,7 @@ export function ArticleCard({
             </span>
           ))}
         </div>
-        <span className="card-host">{host}</span>
+        {host && <span className="card-host">{host}</span>}
       </div>
     </article>
   );

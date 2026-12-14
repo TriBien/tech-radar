@@ -125,12 +125,18 @@ export const SYSTEM_DESIGN_TOPIC_META: Record<SystemDesignTopic, TopicMeta> = {
       "database architecture",
       "database internals",
       "distributed database",
+      "distributed databases",
       "database scaling",
       "database sharding",
       "data store",
       "datastore",
       "storage layer",
       "storage architecture",
+      "distributed storage",
+      "distributed file system",
+      "distributed file systems",
+      "blob storage",
+      "object storage",
       "nosql",
       "relational database",
       "document database",
@@ -292,21 +298,23 @@ function escapeRegex(value: string): string {
   return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 
-const COMPILED: { id: SystemDesignTopic; patterns: RegExp[] }[] = SYSTEM_DESIGN_TOPICS.map(
-  (id) => ({
-    id,
-    patterns: SYSTEM_DESIGN_TOPIC_META[id].keywords.map(
-      (keyword) => new RegExp(`(^|[^a-z0-9])${escapeRegex(keyword)}([^a-z0-9]|$)`, "i"),
-    ),
-  }),
-);
+/**
+ * One alternation regex per topic instead of one regex per keyword — the
+ * classifier runs over thousands of articles whenever a collection is built.
+ */
+const COMPILED: { id: SystemDesignTopic; pattern: RegExp }[] = SYSTEM_DESIGN_TOPICS.map((id) => ({
+  id,
+  pattern: new RegExp(
+    `(^|[^a-z0-9])(?:${[...SYSTEM_DESIGN_TOPIC_META[id].keywords]
+      .sort((a, b) => b.length - a.length)
+      .map(escapeRegex)
+      .join("|")})([^a-z0-9]|$)`,
+    "i",
+  ),
+}));
 
 function normalize(value: string | undefined): string {
   return (value ?? "").toLowerCase().trim();
-}
-
-function matchesAny(patterns: RegExp[], value: string): boolean {
-  return value.length > 0 && patterns.some((pattern) => pattern.test(value));
 }
 
 export function classifySystemDesign(input: SystemDesignInput): SystemDesignMatch {
@@ -321,19 +329,19 @@ export function classifySystemDesign(input: SystemDesignInput): SystemDesignMatc
   let hasStrongSignal = false;
   let total = 0;
 
-  for (const { id, patterns } of COMPILED) {
+  for (const { id, pattern } of COMPILED) {
     let score = 0;
 
-    if (matchesAny(patterns, title)) {
+    if (title.length > 0 && pattern.test(title)) {
       score += 3;
       hasStrongSignal = true;
     }
-    if (matchesAny(patterns, body)) score += 1;
-    if (tags.some((tag) => matchesAny(patterns, tag))) {
+    if (body.length > 0 && pattern.test(body)) score += 1;
+    if (tags.some((tag) => pattern.test(tag))) {
       score += 2.5;
       hasStrongSignal = true;
     }
-    if (technologies.some((technology) => matchesAny(patterns, technology))) {
+    if (technologies.some((technology) => pattern.test(technology))) {
       score += 2.5;
     }
 
@@ -359,4 +367,34 @@ export function classifySystemDesign(input: SystemDesignInput): SystemDesignMatc
     topics: isSystemDesign ? ranked.slice(0, 5) : [],
     score: Math.round(total * 10) / 10,
   };
+}
+
+/**
+ * Single definition of "this post belongs to the System Design collection",
+ * shared by the System Design and Feed views. A post qualifies when the
+ * classifier matches it or when the crawler already stored SD topics on it.
+ *
+ * Results are memoized per article object: a collection build classifies
+ * thousands of posts, and the dataset is immutable in the app, so a cache hit
+ * is always valid.
+ */
+const MEMBERSHIP_CACHE = new WeakMap<SystemDesignInput, SystemDesignMatch>();
+
+export function systemDesignMembership(input: SystemDesignInput): SystemDesignMatch {
+  const cached = MEMBERSHIP_CACHE.get(input);
+  if (cached) return cached;
+  const match = classifySystemDesign(input);
+  const stored = (input.topics ?? []).filter((topic): topic is SystemDesignTopic =>
+    (SYSTEM_DESIGN_TOPICS as readonly string[]).includes(topic),
+  );
+  const result: SystemDesignMatch =
+    stored.length === 0
+      ? match
+      : {
+          ...match,
+          isSystemDesign: true,
+          topics: stored,
+        };
+  MEMBERSHIP_CACHE.set(input, result);
+  return result;
 }

@@ -19,7 +19,7 @@ interface FeedProps {
   savedIds: Set<string>;
   onOpen: (article: Article) => void;
   onToggleSave: (id: string) => void;
-  onDelete: (article: Article) => void;
+  onRemove: (article: Article) => void;
 }
 
 export function Feed({
@@ -28,7 +28,7 @@ export function Feed({
   savedIds,
   onOpen,
   onToggleSave,
-  onDelete,
+  onRemove,
 }: FeedProps) {
   const [source, setSource] = useState<SourceKind | "all">("all");
   const [sort, setSort] = useState<SortKey>("latest");
@@ -171,6 +171,10 @@ export function Feed({
         {query ? ` matching “${query}”` : ""}
         {selectedTags.size > 0 ? ` in ${[...selectedTags].map((t) => `#${t}`).join(", ")}` : ""}
       </p>
+      <p className="feed-note">
+        Fintech and System Design posts are listed in their own tabs, so they are not repeated
+        here.
+      </p>
 
       {filtered.length === 0 ? (
         <EmptyState title="No stories found">Try a different search or source.</EmptyState>
@@ -184,7 +188,7 @@ export function Feed({
                 saved={savedIds.has(article.id)}
                 onOpen={onOpen}
                 onToggleSave={onToggleSave}
-                onDelete={onDelete}
+                onRemove={onRemove}
               />
             ))}
           </div>

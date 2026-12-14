@@ -15,7 +15,7 @@ interface ArticleSheetProps {
   saved: boolean;
   onClose: () => void;
   onToggleSave: (id: string) => void;
-  onDelete: (article: Article) => void;
+  onRemove: (article: Article) => void;
   onTechClick: (name: string) => void;
 }
 
@@ -24,7 +24,7 @@ export function ArticleSheet({
   saved,
   onClose,
   onToggleSave,
-  onDelete,
+  onRemove,
   onTechClick,
 }: ArticleSheetProps) {
   const source = SOURCE_META[article.source] ?? { label: article.sourceName, className: "src-rss" };
@@ -149,10 +149,10 @@ export function ArticleSheet({
         <button
           type="button"
           className="btn btn-ghost btn-danger"
-          onClick={() => onDelete(article)}
+          onClick={() => onRemove(article)}
         >
           <TrashIcon size={17} />
-          Delete
+          Remove
         </button>
       </div>
     </Sheet>

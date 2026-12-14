@@ -12,7 +12,13 @@ import { MAX_LLM_ARTICLES } from "./config.js";
 import { loadBlocklist, isBlocked } from "./lib/blocklist.js";
 import { dedupeArticles } from "./lib/dedupe.js";
 import { heuristicEnrich } from "./lib/heuristics.js";
-import { enrichWithLlm, llmAvailable, llmUnavailableReason, type Enrichment } from "./lib/llm.js";
+import {
+  enrichWithLlm,
+  llmAvailable,
+  llmProviderNames,
+  llmUnavailableReason,
+  type Enrichment,
+} from "./lib/llm.js";
 import { loadArticles, pruneArticles, saveData } from "./store.js";
 import { fetchDevTo } from "./sources/devto.js";
 import { fetchGithubTrending } from "./sources/github.js";
@@ -232,7 +238,10 @@ async function main(): Promise<void> {
 
   let llmCount = 0;
   if (!options.noLlm && llmAvailable() && candidates.length > 0) {
-    log(`Enriching ${candidates.length} article(s) with LLM…`);
+    log(
+      `Enriching ${candidates.length} article(s) with LLM ` +
+        `(providers: ${llmProviderNames().join(" → ")}; free-tier fallback chain)…`,
+    );
     const enrichments = await enrichWithLlm(candidates);
     for (const article of candidates) {
       const enrichment = enrichments.get(article.id);

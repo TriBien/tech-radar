@@ -3,7 +3,7 @@ import type { Article } from "../../shared/types";
 import {
   FINTECH_TOPICS,
   FINTECH_TOPIC_META,
-  classifyFintech,
+  fintechMembership,
   type FintechTopic,
 } from "../../shared/fintech";
 import { BankIcon } from "./Icons";
@@ -26,7 +26,7 @@ interface FintechViewProps {
   savedIds: Set<string>;
   onOpen: (article: Article) => void;
   onToggleSave: (id: string) => void;
-  onDelete: (article: Article) => void;
+  onRemove: (article: Article) => void;
 }
 
 interface Entry {
@@ -35,17 +35,13 @@ interface Entry {
   score: number;
 }
 
-function isTopic(value: string): value is FintechTopic {
-  return (FINTECH_TOPICS as readonly string[]).includes(value);
-}
-
 export function FintechView({
   articles,
   query,
   savedIds,
   onOpen,
   onToggleSave,
-  onDelete,
+  onRemove,
 }: FintechViewProps) {
   const [topic, setTopic] = useState<TopicFilter>("all");
   const [sort, setSort] = useState<SortKey>("latest");
@@ -55,11 +51,11 @@ export function FintechView({
     const result: Entry[] = [];
     for (const article of articles) {
       if (article.source === "github") continue;
-      const stored = (article.fintechTopics ?? []).filter(isTopic);
-      const match = classifyFintech(article);
-      const topics = [...new Set([...stored, ...match.topics])];
-      if (!match.isFintech && topics.length === 0) continue;
-      result.push({ article, topics, score: match.score });
+      // Curated fintech sources are fintech by definition, even when the
+      // keyword classifier finds no money/risk terms.
+      const match = fintechMembership(article);
+      if (!match.isFintech) continue;
+      result.push({ article, topics: match.topics, score: match.score });
     }
     return result;
   }, [articles]);
@@ -220,7 +216,7 @@ export function FintechView({
                   saved={savedIds.has(article.id)}
                   onOpen={onOpen}
                   onToggleSave={onToggleSave}
-                  onDelete={onDelete}
+                  onRemove={onRemove}
                 />
                 {topics.length > 0 && (
                   <div className="sd-card-topics" aria-label="Fintech topics">
