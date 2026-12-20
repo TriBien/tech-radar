@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:50:14.559Z",
+  "generatedAt": "2026-12-20T10:52:55.165Z",
   "periodDays": 60,
   "items": [
     {
@@ -10,8 +10,8 @@
       "description": "In modern business, speed is the ultimate differentiator. Across every sector, organizations are rapidly adopting agents, workflows, and dynamic cloud architectures to outpace competition. However,…",
       "articleCount": 1179,
       "recentCount": 12,
-      "previousCount": 10,
-      "trend": "steady",
+      "previousCount": 9,
+      "trend": "up",
       "firstSeen": "2020-01-02T21:19:39.000Z",
       "lastSeen": "2026-12-18T20:30:00.000Z",
       "articleIds": [
@@ -31,7 +31,7 @@
         "developers & practitioners",
         "fintech"
       ],
-      "score": 7196.8
+      "score": 7200.8
     },
     {
       "id": "ai-agents-ac421d",
@@ -40,8 +40,8 @@
       "ring": "Assess",
       "description": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
       "articleCount": 412,
-      "recentCount": 211,
-      "previousCount": 170,
+      "recentCount": 210,
+      "previousCount": 171,
       "trend": "steady",
       "firstSeen": "2024-01-29T18:28:18.000Z",
       "lastSeen": "2026-12-19T10:47:16.114Z",
@@ -62,29 +62,29 @@
         "architecture",
         "cloud-native"
       ],
-      "score": 4380.8
+      "score": 4371.8
     },
     {
       "id": "anthropic-claude-cc3f96",
       "name": "Anthropic Claude",
       "quadrant": "Tools",
       "ring": "Trial",
-      "description": "They built the HexStrike AI MCP Agents platform, enabling LLM agents to invoke and orchestrate many security tools automatically.",
-      "articleCount": 289,
-      "recentCount": 123,
-      "previousCount": 130,
+      "description": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar…",
+      "articleCount": 296,
+      "recentCount": 129,
+      "previousCount": 131,
       "trend": "steady",
       "firstSeen": "2023-08-12T00:08:13.000Z",
-      "lastSeen": "2026-12-19T10:47:12.569Z",
+      "lastSeen": "2026-12-19T23:56:01.000Z",
       "articleIds": [
-        "519ff9d3faffb488",
-        "909786c7698d64c2",
-        "550f5b152a1e19b5",
-        "0aac0c93d4c43cad",
-        "51792dbb71571bf7",
-        "5f03231128f5608e",
-        "5a77f8cdd42ca010",
-        "5bb9cee4e8659bc1"
+        "b34e890b7dde0a76",
+        "7bbd39d1de256f50",
+        "dbac23fc743de97b",
+        "d608a5b0482f64b6",
+        "5351cbed6d4225c5",
+        "947910fc3df94a37",
+        "c8674f293dc35d69",
+        "519ff9d3faffb488"
       ],
       "tags": [
         "hackernews",
@@ -93,7 +93,7 @@
         "cloud-native",
         "python"
       ],
-      "score": 2856.5
+      "score": 2952.5
     },
     {
       "id": "aws-1a683c",
@@ -133,8 +133,8 @@
       "ring": "Trial",
       "description": "Implement closed‑loop evaluation architectures with safety gates and bounded feedback loops on the Gemini Agent Platform to govern recursive self‑improvement.",
       "articleCount": 148,
-      "recentCount": 79,
-      "previousCount": 59,
+      "recentCount": 78,
+      "previousCount": 60,
       "trend": "up",
       "firstSeen": "2024-12-05T07:03:29.000Z",
       "lastSeen": "2026-12-19T10:47:16.114Z",
@@ -155,29 +155,29 @@
         "hackernews",
         "ai & machine learning"
       ],
-      "score": 1617.8
+      "score": 1608.8
     },
     {
       "id": "openai-api-a8a7c5",
       "name": "OpenAI API",
       "quadrant": "Tools",
       "ring": "Trial",
-      "description": "The three companies launched live interaction models to demonstrate low‑latency conversational AI.",
-      "articleCount": 133,
-      "recentCount": 72,
+      "description": "https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;82134501e62799757b9ca899...",
+      "articleCount": 136,
+      "recentCount": 75,
       "previousCount": 35,
       "trend": "up",
       "firstSeen": "2023-01-10T11:25:15.000Z",
-      "lastSeen": "2026-12-19T06:17:33.000Z",
+      "lastSeen": "2026-12-20T00:59:15.000Z",
       "articleIds": [
+        "3148487d40a91e90",
+        "dbac23fc743de97b",
+        "aa9608e0865461ba",
         "6ec7d4fe59984e00",
         "51792dbb71571bf7",
         "16a7f88c432703a2",
         "a02d95410808f71d",
-        "73071262db2bb280",
-        "c9345b2a966765c4",
-        "7937d54a3be5daec",
-        "d7e1ba763c15f50e"
+        "73071262db2bb280"
       ],
       "tags": [
         "reading-list",
@@ -186,29 +186,29 @@
         "archive",
         "llm"
       ],
-      "score": 1464.9
+      "score": 1509.9
     },
     {
       "id": "python-0fceff",
       "name": "Python",
       "quadrant": "Languages & Frameworks",
       "ring": "Adopt",
-      "description": "Developed agents that crawl sources, extract ML papers and opinions, and publish them on mlnews.fyi.",
-      "articleCount": 145,
-      "recentCount": 48,
+      "description": "Hello 👋! So there I was, staring at Python 3.15's brand new native frozendict, feeling that...",
+      "articleCount": 146,
+      "recentCount": 49,
       "previousCount": 31,
       "trend": "up",
       "firstSeen": "2020-01-13T16:40:35.000Z",
-      "lastSeen": "2026-12-19T07:25:36.000Z",
+      "lastSeen": "2026-12-19T15:34:55.000Z",
       "articleIds": [
+        "b9026e9231977fc0",
         "8e43121a6f6e3f78",
         "3c4dd7c478e469eb",
         "e8a3a402c6ac52f2",
         "545cacf34dc7e4c1",
         "c9d28d8e52b98baf",
         "e8fe24fe37bf5532",
-        "c114127e08ce519d",
-        "06b031cf0cb44ce4"
+        "c114127e08ce519d"
       ],
       "tags": [
         "hackernews",
@@ -217,7 +217,7 @@
         "ai",
         "reading-list"
       ],
-      "score": 1324.5
+      "score": 1339.5
     },
     {
       "id": "google-cloud-c47ea8",
@@ -257,8 +257,8 @@
       "ring": "Adopt",
       "description": "The problem Many popular software requires strict file ownerships, such as MongoDB replica set key files and SSHD host keys.",
       "articleCount": 148,
-      "recentCount": 44,
-      "previousCount": 41,
+      "recentCount": 43,
+      "previousCount": 42,
       "trend": "steady",
       "firstSeen": "2020-01-11T13:41:19.000Z",
       "lastSeen": "2026-12-18T18:30:00.000Z",
@@ -279,29 +279,29 @@
         "kubernetes",
         "cloud-native"
       ],
-      "score": 1301.6
+      "score": 1292.6
     },
     {
       "id": "rust-1d3fbd",
       "name": "Rust",
       "quadrant": "Languages & Frameworks",
       "ring": "Trial",
-      "description": "Built the Rime testnet in Rust and recorded block‑space consumption with the dual signatures enabled.",
-      "articleCount": 127,
-      "recentCount": 31,
+      "description": "Implemented the gateway in Rust, integrating USDT and USDC on the TRON network while handling signing and RPC reliability issues.",
+      "articleCount": 129,
+      "recentCount": 33,
       "previousCount": 45,
-      "trend": "down",
+      "trend": "steady",
       "firstSeen": "2020-01-15T00:22:16.000Z",
-      "lastSeen": "2026-12-19T08:10:03.000Z",
+      "lastSeen": "2026-12-20T06:36:19.000Z",
       "articleIds": [
+        "d2505704fa630bb8",
+        "5351cbed6d4225c5",
         "81475c4190253c55",
         "f814120de3b47d8f",
         "f333460f88ce49a8",
         "67da5c62bd70ee00",
         "2f65b8932453f5e9",
-        "20e02f70e79a0e7a",
-        "00ac59c5cecff2b2",
-        "1794067acdafbccd"
+        "20e02f70e79a0e7a"
       ],
       "tags": [
         "hackernews",
@@ -310,7 +310,7 @@
         "reading-list",
         "architecture"
       ],
-      "score": 1053.6
+      "score": 1085.6
     },
     {
       "id": "go-422077",
@@ -319,8 +319,8 @@
       "ring": "Adopt",
       "description": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
       "articleCount": 135,
-      "recentCount": 24,
-      "previousCount": 13,
+      "recentCount": 23,
+      "previousCount": 14,
       "trend": "up",
       "firstSeen": "2020-01-02T21:19:39.000Z",
       "lastSeen": "2026-12-19T10:47:16.114Z",
@@ -341,38 +341,7 @@
         "reading-list",
         "go"
       ],
-      "score": 1047.9
-    },
-    {
-      "id": "postgresql-2ee91e",
-      "name": "PostgreSQL",
-      "quadrant": "Platforms",
-      "ring": "Adopt",
-      "description": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
-      "articleCount": 107,
-      "recentCount": 23,
-      "previousCount": 24,
-      "trend": "steady",
-      "firstSeen": "2020-01-31T06:42:05.000Z",
-      "lastSeen": "2026-12-18T14:55:00.000Z",
-      "articleIds": [
-        "27f5d50d2dc5de09",
-        "17a555419ce7357f",
-        "8c03f549815849c9",
-        "63c9dbbac994f9a0",
-        "189d7ab0ef29b385",
-        "de4bce3d3d882a87",
-        "0bf4406dba3846ff",
-        "6b4129786e5237bc"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "reading-list",
-        "cloud",
-        "postgres"
-      ],
-      "score": 866.3
+      "score": 1038.9
     },
     {
       "id": "event-driven-architecture-e0d623",
@@ -410,22 +379,22 @@
       "name": "Claude Code",
       "quadrant": "Tools",
       "ring": "Assess",
-      "description": "They created a reusable skill library with discovery and selection mechanisms and exposed it through command‑line and plugin interfaces.",
-      "articleCount": 88,
+      "description": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar…",
+      "articleCount": 89,
       "recentCount": 35,
-      "previousCount": 40,
+      "previousCount": 41,
       "trend": "steady",
       "firstSeen": "2025-12-21T12:57:10.000Z",
-      "lastSeen": "2026-12-19T10:47:12.569Z",
+      "lastSeen": "2026-12-19T23:56:01.000Z",
       "articleIds": [
+        "b34e890b7dde0a76",
         "909786c7698d64c2",
         "51792dbb71571bf7",
         "5bb9cee4e8659bc1",
         "12842829d85799ce",
         "f9d7feb4f49c7cd4",
         "8898dc1fb352feb7",
-        "3efe82a58f9ea20f",
-        "549c497c3e04de00"
+        "3efe82a58f9ea20f"
       ],
       "tags": [
         "reading-list",
@@ -434,7 +403,38 @@
         "ai agents",
         "github-trending"
       ],
-      "score": 853
+      "score": 859
+    },
+    {
+      "id": "postgresql-2ee91e",
+      "name": "PostgreSQL",
+      "quadrant": "Platforms",
+      "ring": "Adopt",
+      "description": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
+      "articleCount": 107,
+      "recentCount": 22,
+      "previousCount": 25,
+      "trend": "steady",
+      "firstSeen": "2020-01-31T06:42:05.000Z",
+      "lastSeen": "2026-12-18T14:55:00.000Z",
+      "articleIds": [
+        "27f5d50d2dc5de09",
+        "17a555419ce7357f",
+        "8c03f549815849c9",
+        "63c9dbbac994f9a0",
+        "189d7ab0ef29b385",
+        "de4bce3d3d882a87",
+        "0bf4406dba3846ff",
+        "6b4129786e5237bc"
+      ],
+      "tags": [
+        "hackernews",
+        "archive",
+        "reading-list",
+        "cloud",
+        "postgres"
+      ],
+      "score": 857.3
     },
     {
       "id": "java-081fb5",
@@ -506,7 +506,7 @@
       "description": "Docker Hub is the world's largest container registry, serving more than 20 billion pulls a month. It is the default upstream source for teams building with containers, including those running…",
       "articleCount": 69,
       "recentCount": 13,
-      "previousCount": 17,
+      "previousCount": 16,
       "trend": "steady",
       "firstSeen": "2020-01-11T06:17:45.000Z",
       "lastSeen": "2026-12-18T17:00:00.000Z",
@@ -778,6 +778,37 @@
       "score": 371.2
     },
     {
+      "id": "typescript-19862f",
+      "name": "TypeScript",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Adopt",
+      "description": "The TypeScript team released the Content Mapper API, providing a standardized interface for content mapping operations.",
+      "articleCount": 41,
+      "recentCount": 10,
+      "previousCount": 16,
+      "trend": "down",
+      "firstSeen": "2021-05-07T12:42:22.000Z",
+      "lastSeen": "2026-12-20T07:48:49.000Z",
+      "articleIds": [
+        "6d89e8592c1df816",
+        "1093e2a2ea0b586a",
+        "fee95599b2c5dd6e",
+        "4b75fe4604ac4ef1",
+        "c4e5ea66b561e5e0",
+        "eb2a6e9eb271e5ad",
+        "ef6fe3c97296b823",
+        "a49d5883a10cfb8f"
+      ],
+      "tags": [
+        "typescript",
+        "hackernews",
+        "archive",
+        "devto",
+        "architecture"
+      ],
+      "score": 352.6
+    },
+    {
       "id": "graphql-c19cf2",
       "name": "GraphQL",
       "quadrant": "Languages & Frameworks",
@@ -838,37 +869,6 @@
         "grafana"
       ],
       "score": 338.1
-    },
-    {
-      "id": "typescript-19862f",
-      "name": "TypeScript",
-      "quadrant": "Languages & Frameworks",
-      "ring": "Adopt",
-      "description": "TypeScript 7 ships a native compiler with no JavaScript API. Here's the two-alias setup that keeps ESLint, ts-jest, and Volar working while tsc runs 10x faster.",
-      "articleCount": 40,
-      "recentCount": 9,
-      "previousCount": 16,
-      "trend": "down",
-      "firstSeen": "2021-05-07T12:42:22.000Z",
-      "lastSeen": "2026-12-17T16:30:00.000Z",
-      "articleIds": [
-        "1093e2a2ea0b586a",
-        "fee95599b2c5dd6e",
-        "4b75fe4604ac4ef1",
-        "c4e5ea66b561e5e0",
-        "eb2a6e9eb271e5ad",
-        "ef6fe3c97296b823",
-        "a49d5883a10cfb8f",
-        "03d0bc1becf83fc1"
-      ],
-      "tags": [
-        "typescript",
-        "hackernews",
-        "archive",
-        "devto",
-        "architecture"
-      ],
-      "score": 337.6
     },
     {
       "id": "opentelemetry-31e074",
@@ -964,37 +964,6 @@
       "score": 320.2
     },
     {
-      "id": "react-58fd63",
-      "name": "React",
-      "quadrant": "Languages & Frameworks",
-      "ring": "Adopt",
-      "description": "TanStack Start, a full-stack framework for React and Solid, reached a stable 1.0 release on 13 October 2026. It requires Vite 8 and includes breaking changes from the RC, such as the removal of…",
-      "articleCount": 34,
-      "recentCount": 10,
-      "previousCount": 6,
-      "trend": "up",
-      "firstSeen": "2020-02-11T08:28:41.000Z",
-      "lastSeen": "2026-12-17T13:21:00.000Z",
-      "articleIds": [
-        "3c8f872b2994afdc",
-        "fee95599b2c5dd6e",
-        "ed002ebfa7ceff86",
-        "2ec4fe86c1d0b755",
-        "aab102247bf57b86",
-        "dd282f09f6275815",
-        "a45ede5283084d58",
-        "d7b440e44031b2b4"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "react",
-        "devto",
-        "webdev"
-      ],
-      "score": 314.4
-    },
-    {
       "id": "webassembly-733ad6",
       "name": "WebAssembly",
       "quadrant": "Languages & Frameworks",
@@ -1024,6 +993,37 @@
         "architecture"
       ],
       "score": 307
+    },
+    {
+      "id": "react-58fd63",
+      "name": "React",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Adopt",
+      "description": "TanStack Start, a full-stack framework for React and Solid, reached a stable 1.0 release on 13 October 2026. It requires Vite 8 and includes breaking changes from the RC, such as the removal of…",
+      "articleCount": 34,
+      "recentCount": 9,
+      "previousCount": 7,
+      "trend": "up",
+      "firstSeen": "2020-02-11T08:28:41.000Z",
+      "lastSeen": "2026-12-17T13:21:00.000Z",
+      "articleIds": [
+        "3c8f872b2994afdc",
+        "fee95599b2c5dd6e",
+        "ed002ebfa7ceff86",
+        "2ec4fe86c1d0b755",
+        "aab102247bf57b86",
+        "dd282f09f6275815",
+        "a45ede5283084d58",
+        "d7b440e44031b2b4"
+      ],
+      "tags": [
+        "hackernews",
+        "archive",
+        "react",
+        "devto",
+        "webdev"
+      ],
+      "score": 305.4
     },
     {
       "id": "langchain-115483",
@@ -1125,8 +1125,8 @@
       "ring": "Trial",
       "description": "https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B",
       "articleCount": 18,
-      "recentCount": 15,
-      "previousCount": 2,
+      "recentCount": 14,
+      "previousCount": 3,
       "trend": "up",
       "firstSeen": "2023-08-12T00:08:13.000Z",
       "lastSeen": "2026-12-18T21:24:54.000Z",
@@ -1147,7 +1147,7 @@
         "llm",
         "python"
       ],
-      "score": 262
+      "score": 253
     },
     {
       "id": "spring-boot-b43dbc",
@@ -1181,37 +1181,6 @@
       "score": 248
     },
     {
-      "id": "php-5b44b8",
-      "name": "PHP",
-      "quadrant": "Languages & Frameworks",
-      "ring": "Trial",
-      "description": "A UPI payment link looks trivial: upi://pay?pa=someone@okbank&pn=Name&am=499.50&cu=INR....",
-      "articleCount": 21,
-      "recentCount": 11,
-      "previousCount": 8,
-      "trend": "up",
-      "firstSeen": "2021-01-22T09:03:06.000Z",
-      "lastSeen": "2026-12-19T10:05:53.000Z",
-      "articleIds": [
-        "422b514405bc6638",
-        "17ceb37de71bb183",
-        "e03273627dc8331a",
-        "007f5c92bfea618e",
-        "736f50b0b8f6e827",
-        "b68d7807ec4ac095",
-        "736718f54f34f57c",
-        "9734d793202d7ccc"
-      ],
-      "tags": [
-        "php",
-        "hackernews",
-        "reading-list",
-        "payments",
-        "fintech"
-      ],
-      "score": 242.6
-    },
-    {
       "id": "cursor-e33632",
       "name": "Cursor",
       "quadrant": "Tools",
@@ -1236,11 +1205,42 @@
       "tags": [
         "ai",
         "github-trending",
-        "reading-list",
         "open-source",
+        "reading-list",
         "cloud-native"
       ],
       "score": 240.1
+    },
+    {
+      "id": "php-5b44b8",
+      "name": "PHP",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Trial",
+      "description": "A UPI payment link looks trivial: upi://pay?pa=someone@okbank&pn=Name&am=499.50&cu=INR....",
+      "articleCount": 21,
+      "recentCount": 10,
+      "previousCount": 9,
+      "trend": "steady",
+      "firstSeen": "2021-01-22T09:03:06.000Z",
+      "lastSeen": "2026-12-19T10:05:53.000Z",
+      "articleIds": [
+        "422b514405bc6638",
+        "17ceb37de71bb183",
+        "e03273627dc8331a",
+        "007f5c92bfea618e",
+        "736f50b0b8f6e827",
+        "b68d7807ec4ac095",
+        "736718f54f34f57c",
+        "9734d793202d7ccc"
+      ],
+      "tags": [
+        "php",
+        "hackernews",
+        "reading-list",
+        "payments",
+        "fintech"
+      ],
+      "score": 229.6
     },
     {
       "id": "ruby-on-rails-9e1b81",
@@ -1388,9 +1388,9 @@
         "617c5fe853431a59"
       ],
       "tags": [
+        "reading-list",
         "ai",
         "cloud",
-        "reading-list",
         "ai & machine learning",
         "devtools"
       ],
@@ -1859,6 +1859,37 @@
       "score": 89.9
     },
     {
+      "id": "vault-45496b",
+      "name": "Vault",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "description": "In our previous posts on SEVAScan ($SEV), we covered how to build a Layer-1 Proof-of-Work blockchain...",
+      "articleCount": 8,
+      "recentCount": 3,
+      "previousCount": 4,
+      "trend": "steady",
+      "firstSeen": "2024-09-25T16:25:25.000Z",
+      "lastSeen": "2026-12-19T23:48:27.000Z",
+      "articleIds": [
+        "0d6c6b5aeacb70e2",
+        "046d01c054b86618",
+        "263072f4552755a0",
+        "06ba519e9e23cebb",
+        "7cc7177ed17b6141",
+        "ed0c5aec5852b43e",
+        "0345c8661011bd62",
+        "5d3487e909a32c94"
+      ],
+      "tags": [
+        "fintech",
+        "blockchain",
+        "reading-list",
+        "architecture",
+        "opensource"
+      ],
+      "score": 85.1
+    },
+    {
       "id": "prometheus-6c7ac5",
       "name": "Prometheus",
       "quadrant": "Tools",
@@ -1912,9 +1943,37 @@
         "ai",
         "catalog",
         "python",
-        "codex"
+        "open-source"
       ],
       "score": 83
+    },
+    {
+      "id": "sentry-ca9659",
+      "name": "Sentry",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "description": "This is a submission for the Sentry Agent Tracing Challenge What I Built This project is...",
+      "articleCount": 5,
+      "recentCount": 4,
+      "previousCount": 1,
+      "trend": "up",
+      "firstSeen": "2026-11-17T18:02:02.000Z",
+      "lastSeen": "2026-12-19T16:13:11.000Z",
+      "articleIds": [
+        "084a9c0c6bd2f969",
+        "80b1fd37a74963c5",
+        "dc4ea6f86437e6c3",
+        "225d7921a9073a9b",
+        "84256b4008a08ab2"
+      ],
+      "tags": [
+        "devchallenge",
+        "sentrychallenge",
+        "opensource",
+        "ai",
+        "devto"
+      ],
+      "score": 82.6
     },
     {
       "id": "cqrs-c7a9ee",
@@ -1975,35 +2034,6 @@
         "frontend"
       ],
       "score": 79
-    },
-    {
-      "id": "playwright-126a03",
-      "name": "Playwright",
-      "quadrant": "Tools",
-      "ring": "Trial",
-      "description": "A contact form can show \"Message sent!\", clear the fields, and throw the message away. The owner usually learns about it weeks later, from a customer who wrote and never heard back. From the outside…",
-      "articleCount": 6,
-      "recentCount": 3,
-      "previousCount": 2,
-      "trend": "up",
-      "firstSeen": "2025-11-17T23:01:23.000Z",
-      "lastSeen": "2026-12-14T16:00:00.000Z",
-      "articleIds": [
-        "acb870e283d7e3c4",
-        "a40762140b80652c",
-        "b463f59053c588c7",
-        "3eb31c5ac6150b8f",
-        "68c1dbf6fc467cbf",
-        "1379c23e3ce11479"
-      ],
-      "tags": [
-        "architecture",
-        "automated testing",
-        "development",
-        "reading-list",
-        "web development"
-      ],
-      "score": 77.1
     },
     {
       "id": "feature-flags-d5d028",
@@ -2180,36 +2210,6 @@
       "score": 68.1
     },
     {
-      "id": "vault-45496b",
-      "name": "Vault",
-      "quadrant": "Tools",
-      "ring": "Trial",
-      "description": "Stripe has run a vault for over a decade, helping you reduce the PCI burden by keeping sensitive card credentials in Stripe. Today, we’re introducing Stripe Vault for every transaction, human or…",
-      "articleCount": 7,
-      "recentCount": 2,
-      "previousCount": 4,
-      "trend": "down",
-      "firstSeen": "2024-09-25T16:25:25.000Z",
-      "lastSeen": "2026-12-18T00:00:00.000Z",
-      "articleIds": [
-        "046d01c054b86618",
-        "263072f4552755a0",
-        "06ba519e9e23cebb",
-        "7cc7177ed17b6141",
-        "ed0c5aec5852b43e",
-        "0345c8661011bd62",
-        "5d3487e909a32c94"
-      ],
-      "tags": [
-        "fintech",
-        "reading-list",
-        "architecture",
-        "payments",
-        "cryptocurrency"
-      ],
-      "score": 68.1
-    },
-    {
       "id": "duckdb-a42ae8",
       "name": "DuckDB",
       "quadrant": "Platforms",
@@ -2234,6 +2234,32 @@
         "sql"
       ],
       "score": 63.3
+    },
+    {
+      "id": "solana-226426",
+      "name": "Solana",
+      "quadrant": "Platforms",
+      "ring": "Adopt",
+      "description": "Mycelium Finance implements direct token pairs on a compact network, avoiding depth rental and reducing slippage.",
+      "articleCount": 3,
+      "recentCount": 3,
+      "previousCount": 0,
+      "trend": "up",
+      "firstSeen": "2026-12-14T21:25:03.000Z",
+      "lastSeen": "2026-12-20T07:56:38.000Z",
+      "articleIds": [
+        "06c72e5fab6e254e",
+        "02316b7d1ce275f5",
+        "37070662110cb6dd"
+      ],
+      "tags": [
+        "solana",
+        "blockchain",
+        "defi",
+        "liquidity",
+        "crypto"
+      ],
+      "score": 63
     },
     {
       "id": "bitcoin-55f742",
@@ -2346,32 +2372,6 @@
       "score": 58.8
     },
     {
-      "id": "hacker-news-3ea930",
-      "name": "Hacker News",
-      "quadrant": "Platforms",
-      "ring": "Assess",
-      "description": "Participants discussed the issue on Hacker News.",
-      "articleCount": 3,
-      "recentCount": 3,
-      "previousCount": 0,
-      "trend": "up",
-      "firstSeen": "2026-12-13T13:22:22.000Z",
-      "lastSeen": "2026-12-16T00:36:57.000Z",
-      "articleIds": [
-        "99279744a8b41a7f",
-        "7ee7c86e8640bd70",
-        "3b69687c43d87035"
-      ],
-      "tags": [
-        "hackernews",
-        "open-models",
-        "free-speech",
-        "innovation",
-        "performance"
-      ],
-      "score": 58.6
-    },
-    {
       "id": "artificial-intelligence-f0a96a",
       "name": "Artificial Intelligence",
       "quadrant": "Techniques",
@@ -2428,8 +2428,8 @@
     }
   ],
   "stats": {
-    "articles": 8550,
-    "sources": 227,
+    "articles": 8632,
+    "sources": 228,
     "technologies": 80
   }
 }
