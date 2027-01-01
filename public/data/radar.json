@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:09:39.733Z",
+  "generatedAt": "2027-01-01T13:41:52.791Z",
   "periodDays": 60,
   "items": [
     {
@@ -38,53 +38,53 @@
       "name": "AI agents",
       "quadrant": "Techniques",
       "ring": "Assess",
-      "description": "They created Hatchet, a platform‑level orchestration service that schedules and monitors tasks and agents across durable workflows.",
-      "articleCount": 482,
-      "recentCount": 191,
-      "previousCount": 260,
-      "trend": "steady",
+      "description": "The team created a component library that bundles animated and interactive React/Next.js components in a single package.",
+      "articleCount": 488,
+      "recentCount": 180,
+      "previousCount": 277,
+      "trend": "down",
       "firstSeen": "2024-01-29T18:28:18.000Z",
-      "lastSeen": "2026-12-31T13:07:20.356Z",
+      "lastSeen": "2027-01-01T13:40:02.653Z",
       "articleIds": [
+        "acc86ca587ec7607",
+        "d6060216a48836cf",
+        "08163d3f824894dd",
+        "2cc7e7a0e9cb574a",
+        "8cbfee5f65d6a510",
         "d512158a087cea98",
         "0e435bcfc75d5776",
-        "3ce04dc8a99eaa3f",
-        "4158bb311bc340f3",
-        "9203a6fdd96da508",
-        "24f592463e8d365a",
-        "c950269d3ac0a55b",
-        "8abd18d318e8ccc5"
+        "3ce04dc8a99eaa3f"
       ],
       "tags": [
         "reading-list",
         "ai",
         "cloud",
-        "architecture",
-        "cloud-native"
+        "cloud-native",
+        "architecture"
       ],
-      "score": 4620.8
+      "score": 4555.8
     },
     {
       "id": "anthropic-claude-cc3f96",
       "name": "Anthropic Claude",
       "quadrant": "Tools",
       "ring": "Trial",
-      "description": "Claude Opus generated the three.js scene code, which was then enhanced with weather simulation techniques.",
-      "articleCount": 396,
-      "recentCount": 155,
-      "previousCount": 204,
+      "description": "Users cannot change the email linked to their Anthropic account.",
+      "articleCount": 403,
+      "recentCount": 157,
+      "previousCount": 209,
       "trend": "steady",
       "firstSeen": "2023-08-12T00:08:13.000Z",
-      "lastSeen": "2026-12-31T11:12:50.000Z",
+      "lastSeen": "2027-01-01T12:02:37.000Z",
       "articleIds": [
-        "372165c9265ddc0a",
-        "30ad3e9051d1066c",
-        "0f09211740f49ea1",
-        "c6b54fbaf2c4b0a2",
-        "b50af89bc9533b9b",
-        "49c312667cd9e4e3",
-        "ccc3f01171d12229",
-        "6aaa6bb038d8ccd4"
+        "21f74f94fecf8faf",
+        "339c32c64d932e51",
+        "44ad8013e6c94502",
+        "289ee55cfadf77b7",
+        "8b75178096b7165c",
+        "a9aeabbf6af6f53f",
+        "ba74a8e8f40814a5",
+        "372165c9265ddc0a"
       ],
       "tags": [
         "hackernews",
@@ -93,29 +93,29 @@
         "cloud-native",
         "python"
       ],
-      "score": 3786.5
+      "score": 3846.5
     },
     {
       "id": "aws-1a683c",
       "name": "AWS",
       "quadrant": "Platforms",
       "ring": "Adopt",
-      "description": "Symantec reported \"Mooncrack,\" a campaign against LiteLLM proxies and MCP tool interfaces, observed on one honeypot from a single IP. The actor attempted credential spraying, SSRF to AWS metadata,…",
-      "articleCount": 204,
-      "recentCount": 71,
-      "previousCount": 90,
-      "trend": "steady",
+      "description": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space.…",
+      "articleCount": 205,
+      "recentCount": 65,
+      "previousCount": 97,
+      "trend": "down",
       "firstSeen": "2020-01-28T20:05:18.000Z",
-      "lastSeen": "2026-12-31T07:07:00.000Z",
+      "lastSeen": "2026-12-31T17:56:15.000Z",
       "articleIds": [
+        "409a095bc867a4de",
         "81d8034bead97029",
         "0f09211740f49ea1",
         "ac3c05af2ef8ff50",
         "eaefe5acd51a2eaa",
         "c950269d3ac0a55b",
         "bd38d24fa5c7dbf0",
-        "27e5dd0797f3d433",
-        "7c0707e78a316bb7"
+        "27e5dd0797f3d433"
       ],
       "tags": [
         "reading-list",
@@ -124,29 +124,29 @@
         "hackernews",
         "archive"
       ],
-      "score": 1881.4
+      "score": 1831.4
     },
     {
       "id": "python-0fceff",
       "name": "Python",
       "quadrant": "Languages & Frameworks",
       "ring": "Adopt",
-      "description": "Import SymPy and call its nextprime function on the value 2017.",
-      "articleCount": 176,
+      "description": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3…",
+      "articleCount": 179,
       "recentCount": 60,
-      "previousCount": 48,
+      "previousCount": 51,
       "trend": "steady",
       "firstSeen": "2020-01-13T16:40:35.000Z",
-      "lastSeen": "2026-12-31T10:11:24.000Z",
+      "lastSeen": "2026-12-31T23:47:39.000Z",
       "articleIds": [
+        "34469059a7d0684c",
+        "ad0c24da2a84f590",
+        "811d35c19de61040",
         "b261d60ae7cdc20c",
         "093a0859549fd3bc",
         "1bf2dabf245e184e",
         "c7a733668316f7c6",
-        "198f12d14ab0b24e",
-        "a18e74cec28e0832",
-        "acc56df69771d52b",
-        "865e9b7a17067edd"
+        "198f12d14ab0b24e"
       ],
       "tags": [
         "hackernews",
@@ -155,29 +155,29 @@
         "ai",
         "fintech"
       ],
-      "score": 1614.5
+      "score": 1632.5
     },
     {
       "id": "openai-api-a8a7c5",
       "name": "OpenAI API",
       "quadrant": "Tools",
       "ring": "Trial",
-      "description": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've…",
-      "articleCount": 156,
-      "recentCount": 65,
-      "previousCount": 65,
+      "description": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name…",
+      "articleCount": 160,
+      "recentCount": 67,
+      "previousCount": 67,
       "trend": "steady",
       "firstSeen": "2023-01-10T11:25:15.000Z",
-      "lastSeen": "2026-12-30T01:28:11.000Z",
+      "lastSeen": "2026-12-31T23:33:36.000Z",
       "articleIds": [
+        "8b75178096b7165c",
+        "08163d3f824894dd",
+        "4ec137916908a673",
         "fc18f52bc97fb6ff",
         "d0d2a4d8e3f3ddd7",
         "f3a465df8bd53ce8",
-        "4a3141e52198d5a2",
-        "b22f0f4dfc6cc722",
-        "b37816112f406033",
-        "22c048dda326a42b",
-        "e2820020cd6d32b2"
+        "fe5519906ba7b931",
+        "4a3141e52198d5a2"
       ],
       "tags": [
         "reading-list",
@@ -186,29 +186,29 @@
         "llm",
         "archive"
       ],
-      "score": 1536
+      "score": 1578
     },
     {
       "id": "gemini-90e14d",
       "name": "Gemini",
       "quadrant": "Tools",
       "ring": "Trial",
-      "description": "Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and…",
-      "articleCount": 161,
-      "recentCount": 58,
-      "previousCount": 92,
+      "description": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name…",
+      "articleCount": 163,
+      "recentCount": 56,
+      "previousCount": 96,
       "trend": "down",
       "firstSeen": "2024-12-05T07:03:29.000Z",
-      "lastSeen": "2026-12-31T09:58:59.000Z",
+      "lastSeen": "2026-12-31T23:33:36.000Z",
       "articleIds": [
+        "8b75178096b7165c",
+        "14e67aa12b7b532c",
         "734c8aa3dd4ace2c",
         "e0e2f0409e9ffb4d",
         "4a05a257f6c32092",
         "9d15aef37943da9f",
         "098198d513f94b35",
-        "0f1ee0be9447fd03",
-        "8ce43c5a1e76e11b",
-        "4ae52d18da27dad7"
+        "0f1ee0be9447fd03"
       ],
       "tags": [
         "cloud",
@@ -217,29 +217,29 @@
         "hackernews",
         "ai & machine learning"
       ],
-      "score": 1500.8
+      "score": 1494.8
     },
     {
       "id": "kubernetes-74afb9",
       "name": "Kubernetes",
       "quadrant": "Platforms",
       "ring": "Adopt",
-      "description": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster,…",
-      "articleCount": 166,
-      "recentCount": 37,
-      "previousCount": 66,
+      "description": "When a Kubernetes administrator runs kubectl drain on a Node, the operation is visible through the command's output. There are also signs that the Node is cordoned and that Pods are being evicted,…",
+      "articleCount": 167,
+      "recentCount": 34,
+      "previousCount": 70,
       "trend": "down",
       "firstSeen": "2020-01-11T13:41:19.000Z",
-      "lastSeen": "2026-12-30T23:30:18.000Z",
+      "lastSeen": "2026-12-31T18:30:00.000Z",
       "articleIds": [
+        "4efc5e00872644f1",
         "d7759425874d92b5",
         "54807b6c8dd400c8",
         "73ed51de886e871e",
         "e0b3986510e5877b",
         "c44d4e0b029fa3d6",
         "7c0707e78a316bb7",
-        "88f9044e1d8e4289",
-        "531e17f779962652"
+        "88f9044e1d8e4289"
       ],
       "tags": [
         "hackernews",
@@ -248,29 +248,29 @@
         "kubernetes",
         "cloud-native"
       ],
-      "score": 1344.6
+      "score": 1323.6
     },
     {
       "id": "rust-1d3fbd",
       "name": "Rust",
       "quadrant": "Languages & Frameworks",
       "ring": "Trial",
-      "description": "nvdriver, a clean-room Rust kernel driver, served Gemma 4 E2B at the same speed as NVIDIA's own driver on an RTX 3050, with identical answers. One llama.cpp flag added 12% on both. A memory clock…",
-      "articleCount": 150,
+      "description": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3…",
+      "articleCount": 151,
       "recentCount": 44,
-      "previousCount": 55,
+      "previousCount": 56,
       "trend": "steady",
       "firstSeen": "2020-01-15T00:22:16.000Z",
-      "lastSeen": "2026-12-30T14:03:27.000Z",
+      "lastSeen": "2026-12-31T23:47:39.000Z",
       "articleIds": [
+        "34469059a7d0684c",
         "8b4390361858e291",
         "197dc74763208fd1",
         "ae5786477764f724",
         "98fff67bdb3fa8ad",
         "8b9c66e00bd03bc2",
         "af5f3bf2a6917df6",
-        "865e9b7a17067edd",
-        "02fa8c87bb6b66e6"
+        "865e9b7a17067edd"
       ],
       "tags": [
         "hackernews",
@@ -279,29 +279,29 @@
         "reading-list",
         "architecture"
       ],
-      "score": 1310.6
+      "score": 1316.6
     },
     {
       "id": "go-422077",
       "name": "Go",
       "quadrant": "Languages & Frameworks",
       "ring": "Adopt",
-      "description": "Closing this gap exposed a very different bottleneck.",
-      "articleCount": 146,
-      "recentCount": 27,
-      "previousCount": 21,
-      "trend": "up",
+      "description": "The project implements these capabilities in a Go desktop app using the Viva UI stack and packages it for Docker to run in browsers.",
+      "articleCount": 149,
+      "recentCount": 28,
+      "previousCount": 23,
+      "trend": "steady",
       "firstSeen": "2020-01-02T21:19:39.000Z",
-      "lastSeen": "2026-12-29T18:30:00.000Z",
+      "lastSeen": "2027-01-01T13:40:02.653Z",
       "articleIds": [
+        "da12b857cd5b1f4f",
+        "84b5d8495d13b75e",
+        "6a55820576dfe5f2",
         "e0b3986510e5877b",
         "afa079acf892a50b",
         "ce591c01cd79b8ed",
         "d7ec831e1e400db3",
-        "97c28dfefe84e078",
-        "5cf87b760410f6ed",
-        "970820e9e0a269fd",
-        "1d9714cc59c3b830"
+        "97c28dfefe84e078"
       ],
       "tags": [
         "hackernews",
@@ -310,7 +310,7 @@
         "fintech",
         "devtools"
       ],
-      "score": 1141.8
+      "score": 1164.8
     },
     {
       "id": "google-cloud-c47ea8",
@@ -319,8 +319,8 @@
       "ring": "Adopt",
       "description": "Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operations throughout the process. A key…",
       "articleCount": 133,
-      "recentCount": 31,
-      "previousCount": 90,
+      "recentCount": 25,
+      "previousCount": 96,
       "trend": "down",
       "firstSeen": "2020-02-23T15:07:24.000Z",
       "lastSeen": "2026-12-30T17:00:00.000Z",
@@ -341,7 +341,7 @@
         "security & identity",
         "data analytics"
       ],
-      "score": 1093.2
+      "score": 1039.2
     },
     {
       "id": "claude-code-dfaa85",
@@ -350,8 +350,8 @@
       "ring": "Assess",
       "description": "A look inside the Claude Code hooks behind an engineering observability platform. As engineers increasingly use AI coding assistants in their day-to-day work, two questions naturally come up: How…",
       "articleCount": 114,
-      "recentCount": 38,
-      "previousCount": 63,
+      "recentCount": 36,
+      "previousCount": 65,
       "trend": "down",
       "firstSeen": "2025-12-21T12:57:10.000Z",
       "lastSeen": "2026-12-30T16:30:01.000Z",
@@ -372,7 +372,7 @@
         "github-trending",
         "cloud-native"
       ],
-      "score": 1034
+      "score": 1016
     },
     {
       "id": "event-driven-architecture-e0d623",
@@ -381,8 +381,8 @@
       "ring": "Trial",
       "description": "Kestra is an open-source workflow orchestration platform: declarative, event-driven, language-agnostic, and licensed under Apache 2.0. It coordinates data pipelines, infrastructure automation,…",
       "articleCount": 133,
-      "recentCount": 9,
-      "previousCount": 2,
+      "recentCount": 8,
+      "previousCount": 3,
       "trend": "up",
       "firstSeen": "2020-01-13T15:27:07.000Z",
       "lastSeen": "2026-12-29T14:00:01.000Z",
@@ -403,29 +403,29 @@
         "reading-list",
         "fintech"
       ],
-      "score": 896.6
+      "score": 887.6
     },
     {
       "id": "postgresql-2ee91e",
       "name": "PostgreSQL",
       "quadrant": "Platforms",
       "ring": "Adopt",
-      "description": "These components must be designed and operated as one platform.",
-      "articleCount": 115,
-      "recentCount": 18,
+      "description": "DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried…",
+      "articleCount": 116,
+      "recentCount": 19,
       "previousCount": 37,
       "trend": "down",
       "firstSeen": "2020-01-31T06:42:05.000Z",
-      "lastSeen": "2026-12-29T19:30:00.000Z",
+      "lastSeen": "2026-12-31T19:52:00.000Z",
       "articleIds": [
+        "76c190bbbf80702f",
         "73ed51de886e871e",
         "a1daa885f5f39b5b",
         "78ef6f1c74a99c26",
         "b1f7838cdbd9b2eb",
         "2cfa92005a6db84f",
         "8448a789108dd154",
-        "a1e55d2cadf6aab4",
-        "7c477dc9f2101519"
+        "a1e55d2cadf6aab4"
       ],
       "tags": [
         "hackernews",
@@ -434,29 +434,29 @@
         "cloud",
         "postgres"
       ],
-      "score": 867.3
+      "score": 882.3
     },
     {
       "id": "java-081fb5",
       "name": "Java",
       "quadrant": "Languages & Frameworks",
       "ring": "Adopt",
-      "description": "Modern enterprise applications often use polyglot persistence, combining multiple database technologies to meet specific business needs. Each database brings its own data model, query language, and…",
-      "articleCount": 92,
-      "recentCount": 24,
+      "description": "The key challenge is to simplify these tasks while maintaining security, maintainability, and clear architectural boundaries.",
+      "articleCount": 93,
+      "recentCount": 25,
       "previousCount": 34,
       "trend": "steady",
       "firstSeen": "2020-01-13T20:39:08.000Z",
-      "lastSeen": "2026-12-30T19:00:01.000Z",
+      "lastSeen": "2026-12-31T18:00:01.000Z",
       "articleIds": [
+        "1fb2eb7dd17a8d58",
         "2a8dcdb354ad0934",
         "1e7853e77f043ffe",
         "86027f2fd735b858",
         "c3a9e0c0f7410d6c",
         "a1daa885f5f39b5b",
         "1c7dd72127aee1bd",
-        "1b33d961796c57cc",
-        "9eef81f92ad4e812"
+        "1b33d961796c57cc"
       ],
       "tags": [
         "reading-list",
@@ -465,7 +465,7 @@
         "engineering",
         "java"
       ],
-      "score": 785.2
+      "score": 800.2
     },
     {
       "id": "observability-3f4219",
@@ -474,9 +474,9 @@
       "ring": "Adopt",
       "description": "A look inside the Claude Code hooks behind an engineering observability platform. As engineers increasingly use AI coding assistants in their day-to-day work, two questions naturally come up: How…",
       "articleCount": 76,
-      "recentCount": 25,
-      "previousCount": 35,
-      "trend": "steady",
+      "recentCount": 20,
+      "previousCount": 40,
+      "trend": "down",
       "firstSeen": "2020-10-08T12:32:56.000Z",
       "lastSeen": "2026-12-30T16:30:01.000Z",
       "articleIds": [
@@ -496,69 +496,131 @@
         "archive",
         "cloud"
       ],
-      "score": 696.5
+      "score": 649.5
     },
     {
       "id": "javascript-818045",
       "name": "JavaScript",
       "quadrant": "Languages & Frameworks",
       "ring": "Adopt",
-      "description": "The author implements the encoding logic in JavaScript to produce compliant files.",
-      "articleCount": 62,
-      "recentCount": 25,
+      "description": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely…",
+      "articleCount": 63,
+      "recentCount": 26,
       "previousCount": 18,
       "trend": "up",
       "firstSeen": "2020-02-25T20:20:24.000Z",
-      "lastSeen": "2026-12-31T12:26:58.000Z",
+      "lastSeen": "2026-12-31T21:37:40.000Z",
       "articleIds": [
+        "36bb13ccfdd566d1",
         "b2d921c057d98e74",
         "5043a33fa74c1c10",
         "e3803d09f9d11b21",
         "ae5786477764f724",
         "41fc12d059b33495",
         "9031be69d1e488de",
-        "865e9b7a17067edd",
-        "b1d0282b71e166d3"
+        "865e9b7a17067edd"
       ],
       "tags": [
         "hackernews",
         "javascript",
         "archive",
-        "fintech",
-        "ai"
+        "ai",
+        "fintech"
       ],
-      "score": 618.7
+      "score": 633.7
     },
     {
       "id": "apache-kafka-0d516b",
       "name": "Apache Kafka",
       "quadrant": "Platforms",
       "ring": "Trial",
-      "description": "Most crypto analytics dashboards glue together Postgres, ClickHouse, Kafka, and a heavy web...",
-      "articleCount": 70,
-      "recentCount": 19,
+      "description": "Every year I publish the data streaming trends after the landscape. This edition is different in two ways. It comes earlier than usual, because the market moved faster in the first half of 2026 than…",
+      "articleCount": 71,
+      "recentCount": 20,
       "previousCount": 10,
       "trend": "up",
       "firstSeen": "2020-01-08T21:09:20.000Z",
-      "lastSeen": "2026-12-29T19:29:55.000Z",
+      "lastSeen": "2026-12-31T15:00:01.000Z",
       "articleIds": [
+        "2fdf68bb2738a50c",
         "a1daa885f5f39b5b",
         "bd38d24fa5c7dbf0",
         "7c0707e78a316bb7",
         "76398aa0629df1db",
         "214904e7fc6fdaf3",
         "a56fcc9ba078b7eb",
-        "226c9e912d1d66af",
-        "a99ad5ee58e96d3d"
+        "226c9e912d1d66af"
       ],
       "tags": [
         "hackernews",
         "archive",
         "reading-list",
-        "fintech",
-        "engineering"
+        "engineering",
+        "fintech"
       ],
-      "score": 608.2
+      "score": 623.2
+    },
+    {
+      "id": "docker-0be35d",
+      "name": "Docker",
+      "quadrant": "Platforms",
+      "ring": "Adopt",
+      "description": "The project implements these capabilities in a Go desktop app using the Viva UI stack and packages it for Docker to run in browsers.",
+      "articleCount": 75,
+      "recentCount": 12,
+      "previousCount": 23,
+      "trend": "down",
+      "firstSeen": "2020-01-11T06:17:45.000Z",
+      "lastSeen": "2027-01-01T13:40:02.653Z",
+      "articleIds": [
+        "da12b857cd5b1f4f",
+        "fb86f97e06ff59e6",
+        "e89c5deaedfcbd43",
+        "6ced520db306a38a",
+        "ac9052cd1a782b10",
+        "768dc52318e6a5ec",
+        "1eee014080f867cb",
+        "1fed39f6a545e1d6"
+      ],
+      "tags": [
+        "hackernews",
+        "archive",
+        "containers",
+        "security",
+        "community"
+      ],
+      "score": 574.1
+    },
+    {
+      "id": "cloudflare-a187f4",
+      "name": "Cloudflare",
+      "quadrant": "Platforms",
+      "ring": "Trial",
+      "description": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3…",
+      "articleCount": 62,
+      "recentCount": 18,
+      "previousCount": 35,
+      "trend": "down",
+      "firstSeen": "2020-09-17T13:10:26.000Z",
+      "lastSeen": "2026-12-31T23:47:39.000Z",
+      "articleIds": [
+        "34469059a7d0684c",
+        "f3a465df8bd53ce8",
+        "da26f317f9e34a73",
+        "277414a50300c91b",
+        "25284ec1e0a591b8",
+        "1f2a872a86babf6f",
+        "4797b5d605100688",
+        "79405cc53c1a7f18"
+      ],
+      "tags": [
+        "reading-list",
+        "security",
+        "infra",
+        "hackernews",
+        "architecture"
+      ],
+      "score": 546.9
     },
     {
       "id": "redis-b60889",
@@ -567,8 +629,8 @@
       "ring": "Adopt",
       "description": "An AI agent that forgets everything when the conversation ends is frustrating. But the fix isn't to save every conversation. Send all of it back and the prompt bloats. Throw it away and nothing…",
       "articleCount": 74,
-      "recentCount": 12,
-      "previousCount": 3,
+      "recentCount": 9,
+      "previousCount": 6,
       "trend": "up",
       "firstSeen": "2020-01-06T01:24:19.000Z",
       "lastSeen": "2026-12-29T00:00:00.000Z",
@@ -589,69 +651,7 @@
         "data-platform",
         "engineering & ai"
       ],
-      "score": 573.5
-    },
-    {
-      "id": "cloudflare-a187f4",
-      "name": "Cloudflare",
-      "quadrant": "Platforms",
-      "ring": "Trial",
-      "description": "GitHub is struggling to deal with agentic load.",
-      "articleCount": 61,
-      "recentCount": 21,
-      "previousCount": 31,
-      "trend": "down",
-      "firstSeen": "2020-09-17T13:10:26.000Z",
-      "lastSeen": "2026-12-29T14:32:47.000Z",
-      "articleIds": [
-        "f3a465df8bd53ce8",
-        "da26f317f9e34a73",
-        "277414a50300c91b",
-        "25284ec1e0a591b8",
-        "1f2a872a86babf6f",
-        "4797b5d605100688",
-        "79405cc53c1a7f18",
-        "1ad1d7163ec89565"
-      ],
-      "tags": [
-        "reading-list",
-        "security",
-        "infra",
-        "hackernews",
-        "architecture"
-      ],
-      "score": 567.9
-    },
-    {
-      "id": "docker-0be35d",
-      "name": "Docker",
-      "quadrant": "Platforms",
-      "ring": "Adopt",
-      "description": "Six tools that make Claude Code safer and more effective, with install commands: Docker Sandboxes, Context7, LSP plugins, Playwright MCP, gh, and ccusage.",
-      "articleCount": 74,
-      "recentCount": 11,
-      "previousCount": 23,
-      "trend": "down",
-      "firstSeen": "2020-01-11T06:17:45.000Z",
-      "lastSeen": "2026-12-30T16:00:00.000Z",
-      "articleIds": [
-        "fb86f97e06ff59e6",
-        "e89c5deaedfcbd43",
-        "6ced520db306a38a",
-        "ac9052cd1a782b10",
-        "768dc52318e6a5ec",
-        "1eee014080f867cb",
-        "1fed39f6a545e1d6",
-        "c386163955568924"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "containers",
-        "security",
-        "community"
-      ],
-      "score": 559.1
+      "score": 546.5
     },
     {
       "id": "sre-d53ce4",
@@ -689,22 +689,22 @@
       "name": "TypeScript",
       "quadrant": "Languages & Frameworks",
       "ring": "Adopt",
-      "description": "Consumer retail bank exports are usually messy CSVs or OFX/QBO files. Once you touch multi-entity...",
-      "articleCount": 49,
-      "recentCount": 17,
-      "previousCount": 17,
+      "description": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely…",
+      "articleCount": 50,
+      "recentCount": 16,
+      "previousCount": 18,
       "trend": "steady",
       "firstSeen": "2021-05-07T12:42:22.000Z",
-      "lastSeen": "2026-12-31T01:24:21.000Z",
+      "lastSeen": "2026-12-31T21:37:40.000Z",
       "articleIds": [
+        "36bb13ccfdd566d1",
         "fd4afa78c7b36c45",
         "8b9c66e00bd03bc2",
         "096cf9e1ed85aea9",
         "42c8d8adf39ef92a",
         "7773ad4116183320",
         "25284ec1e0a591b8",
-        "5d53eb9b1b4f2645",
-        "32219434614e0aa4"
+        "5d53eb9b1b4f2645"
       ],
       "tags": [
         "typescript",
@@ -713,7 +713,38 @@
         "devto",
         "architecture"
       ],
-      "score": 465.6
+      "score": 462.6
+    },
+    {
+      "id": "react-58fd63",
+      "name": "React",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Adopt",
+      "description": "The team created a component library that bundles animated and interactive React/Next.js components in a single package.",
+      "articleCount": 43,
+      "recentCount": 14,
+      "previousCount": 9,
+      "trend": "up",
+      "firstSeen": "2020-02-11T08:28:41.000Z",
+      "lastSeen": "2027-01-01T13:40:02.653Z",
+      "articleIds": [
+        "acc86ca587ec7607",
+        "36bb13ccfdd566d1",
+        "8b9c66e00bd03bc2",
+        "f61de4f2e74dbcef",
+        "f13efa3cba8eec07",
+        "aa46ab85f3742c2d",
+        "55802f9e75dab1bd",
+        "a0865221fcdfb9dd"
+      ],
+      "tags": [
+        "react",
+        "hackernews",
+        "archive",
+        "devto",
+        "typescript"
+      ],
+      "score": 406.4
     },
     {
       "id": "serverless-d08ae9",
@@ -722,8 +753,8 @@
       "ring": "Trial",
       "description": "Running Confluent Platform on Kubernetes looks straightforward on paper. Both ecosystems are mature, well-documented, and widely adopted. But the integration surface hides a set of deployment…",
       "articleCount": 52,
-      "recentCount": 11,
-      "previousCount": 9,
+      "recentCount": 9,
+      "previousCount": 11,
       "trend": "steady",
       "firstSeen": "2020-01-02T21:19:39.000Z",
       "lastSeen": "2026-12-28T17:30:00.000Z",
@@ -744,7 +775,7 @@
         "cloud",
         "data analytics"
       ],
-      "score": 423
+      "score": 405
     },
     {
       "id": "rag-53ff2c",
@@ -778,57 +809,26 @@
       "score": 392.6
     },
     {
-      "id": "react-58fd63",
-      "name": "React",
-      "quadrant": "Languages & Frameworks",
-      "ring": "Adopt",
-      "description": "They built an engine combining Rust/Bevy for GPU rendering with a React/TypeScript front‑end to let AI generate and render assets locally.",
-      "articleCount": 41,
-      "recentCount": 12,
-      "previousCount": 11,
-      "trend": "steady",
-      "firstSeen": "2020-02-11T08:28:41.000Z",
-      "lastSeen": "2026-12-29T13:32:02.895Z",
-      "articleIds": [
-        "8b9c66e00bd03bc2",
-        "f61de4f2e74dbcef",
-        "f13efa3cba8eec07",
-        "aa46ab85f3742c2d",
-        "55802f9e75dab1bd",
-        "a0865221fcdfb9dd",
-        "5bf72f6a73e3664b",
-        "3c8f872b2994afdc"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "react",
-        "devto",
-        "typescript"
-      ],
-      "score": 372.4
-    },
-    {
       "id": "webassembly-733ad6",
       "name": "WebAssembly",
       "quadrant": "Languages & Frameworks",
       "ring": "Assess",
-      "description": "Blood, Anomaly’s new programming language, now has an experimental web framework that compiles to WebAssembly. The post Meet Blood, the new programming language from the company behind OpenCode…",
-      "articleCount": 38,
-      "recentCount": 14,
+      "description": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3…",
+      "articleCount": 39,
+      "recentCount": 15,
       "previousCount": 14,
       "trend": "steady",
       "firstSeen": "2020-10-30T17:11:50.000Z",
-      "lastSeen": "2026-12-30T07:55:12.000Z",
+      "lastSeen": "2026-12-31T23:47:39.000Z",
       "articleIds": [
+        "34469059a7d0684c",
         "7d4fd351974252ae",
         "e539e505f7e72d21",
         "7b54f449db29b6b8",
         "0ab801a7b36f8451",
         "26ceb9041f3a1225",
         "33874a928291e64d",
-        "d1d09a2cb41da4c1",
-        "545cacf34dc7e4c1"
+        "d1d09a2cb41da4c1"
       ],
       "tags": [
         "hackernews",
@@ -837,38 +837,7 @@
         "archive",
         "architecture"
       ],
-      "score": 363
-    },
-    {
-      "id": "azure-3758c2",
-      "name": "Azure",
-      "quadrant": "Platforms",
-      "ring": "Trial",
-      "description": "These components must be designed and operated as one platform.",
-      "articleCount": 42,
-      "recentCount": 9,
-      "previousCount": 20,
-      "trend": "down",
-      "firstSeen": "2020-02-21T06:36:14.000Z",
-      "lastSeen": "2026-12-29T19:30:00.000Z",
-      "articleIds": [
-        "73ed51de886e871e",
-        "e2820020cd6d32b2",
-        "a7f09c4d9a86ae8a",
-        "4037fcba0cb3127b",
-        "5df353b4c3a1e5f1",
-        "d537c26dfeb1c6c9",
-        "5f616ae346fa3248",
-        "7e226d548a510bc4"
-      ],
-      "tags": [
-        "azure",
-        "hackernews",
-        "archive",
-        "reading-list",
-        "devto"
-      ],
-      "score": 344.2
+      "score": 378
     },
     {
       "id": "langchain-115483",
@@ -902,6 +871,99 @@
       "score": 336.3
     },
     {
+      "id": "azure-3758c2",
+      "name": "Azure",
+      "quadrant": "Platforms",
+      "ring": "Trial",
+      "description": "These components must be designed and operated as one platform.",
+      "articleCount": 42,
+      "recentCount": 7,
+      "previousCount": 22,
+      "trend": "down",
+      "firstSeen": "2020-02-21T06:36:14.000Z",
+      "lastSeen": "2026-12-29T19:30:00.000Z",
+      "articleIds": [
+        "73ed51de886e871e",
+        "e2820020cd6d32b2",
+        "a7f09c4d9a86ae8a",
+        "4037fcba0cb3127b",
+        "5df353b4c3a1e5f1",
+        "d537c26dfeb1c6c9",
+        "5f616ae346fa3248",
+        "7e226d548a510bc4"
+      ],
+      "tags": [
+        "azure",
+        "hackernews",
+        "archive",
+        "reading-list",
+        "devto"
+      ],
+      "score": 326.2
+    },
+    {
+      "id": "spring-boot-b43dbc",
+      "name": "Spring Boot",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Adopt",
+      "description": "A patient journey starts with scheduling an appointment through a mobile/web application. On the day of the appointment, the patient arrives at the hospital, completes registration/check-in, waits…",
+      "articleCount": 36,
+      "recentCount": 10,
+      "previousCount": 6,
+      "trend": "up",
+      "firstSeen": "2020-01-20T20:22:24.000Z",
+      "lastSeen": "2026-12-31T19:00:01.000Z",
+      "articleIds": [
+        "4608d3fb655e0328",
+        "c3a9e0c0f7410d6c",
+        "de210653bf44aabe",
+        "593d975d70aac3e8",
+        "af8e33ac1772ce44",
+        "2cfa92005a6db84f",
+        "0ed4f6119e25936a",
+        "7a8a50650d6680a6"
+      ],
+      "tags": [
+        "hackernews",
+        "archive",
+        "reading-list",
+        "engineering",
+        "java"
+      ],
+      "score": 326
+    },
+    {
+      "id": "opentelemetry-31e074",
+      "name": "OpenTelemetry",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "description": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls, and linked subagent histories.…",
+      "articleCount": 39,
+      "recentCount": 9,
+      "previousCount": 16,
+      "trend": "down",
+      "firstSeen": "2022-02-24T16:43:59.000Z",
+      "lastSeen": "2026-12-31T15:00:00.000Z",
+      "articleIds": [
+        "1aa630c9445b9d89",
+        "119047782ee78ce4",
+        "226c9e912d1d66af",
+        "1dac97d618adde2e",
+        "90ff7074645577bb",
+        "112f29f7f6b616fa",
+        "12842829d85799ce",
+        "c727b4ff951e3db9"
+      ],
+      "tags": [
+        "reading-list",
+        "hackernews",
+        "archive",
+        "engineering",
+        "observability"
+      ],
+      "score": 325.9
+    },
+    {
       "id": "graphql-c19cf2",
       "name": "GraphQL",
       "quadrant": "Languages & Frameworks",
@@ -931,99 +993,6 @@
         "architecture"
       ],
       "score": 325.2
-    },
-    {
-      "id": "opentelemetry-31e074",
-      "name": "OpenTelemetry",
-      "quadrant": "Tools",
-      "ring": "Trial",
-      "description": "Anthropic's new OpenTelemetry export for the Claude Platform is vendor neutral, so Bronto supports it from day one, with the same data as Anthropic's design partners and no integration to build.…",
-      "articleCount": 38,
-      "recentCount": 9,
-      "previousCount": 15,
-      "trend": "down",
-      "firstSeen": "2022-02-24T16:43:59.000Z",
-      "lastSeen": "2026-12-28T14:43:38.000Z",
-      "articleIds": [
-        "119047782ee78ce4",
-        "226c9e912d1d66af",
-        "1dac97d618adde2e",
-        "90ff7074645577bb",
-        "112f29f7f6b616fa",
-        "12842829d85799ce",
-        "c727b4ff951e3db9",
-        "1a4615a268de4da7"
-      ],
-      "tags": [
-        "reading-list",
-        "hackernews",
-        "archive",
-        "engineering",
-        "observability"
-      ],
-      "score": 319.9
-    },
-    {
-      "id": "grafana-418c13",
-      "name": "Grafana",
-      "quadrant": "Tools",
-      "ring": "Adopt",
-      "description": "What didn't change in 2026? \"The pace of change both internally within the company and externally around the world has just been staggering, breathtaking even,\" Raj Dutt, Grafana Labs co-founder and…",
-      "articleCount": 33,
-      "recentCount": 11,
-      "previousCount": 21,
-      "trend": "down",
-      "firstSeen": "2020-10-28T14:57:10.000Z",
-      "lastSeen": "2026-12-28T17:06:02.000Z",
-      "articleIds": [
-        "ab87e2d72c48c9c8",
-        "f1e195aa3745635d",
-        "de99ac6f663767ff",
-        "c727b4ff951e3db9",
-        "87761110d687c380",
-        "4cdb06bcd6fe1ada",
-        "5aeb44e46a6c0b4c",
-        "5912efee0aac1a46"
-      ],
-      "tags": [
-        "observability",
-        "reading-list",
-        "architecture",
-        "devops",
-        "grafana"
-      ],
-      "score": 312.1
-    },
-    {
-      "id": "spring-boot-b43dbc",
-      "name": "Spring Boot",
-      "quadrant": "Languages & Frameworks",
-      "ring": "Adopt",
-      "description": "This is Part 1 of a 4-Part series. In December 2026, the Spring team published Spring AI Agent 0.8.0, the first agent API of the Spring AI project. LangChain4j has offered an agent module…",
-      "articleCount": 35,
-      "recentCount": 9,
-      "previousCount": 6,
-      "trend": "up",
-      "firstSeen": "2020-01-20T20:22:24.000Z",
-      "lastSeen": "2026-12-29T20:00:01.000Z",
-      "articleIds": [
-        "c3a9e0c0f7410d6c",
-        "de210653bf44aabe",
-        "593d975d70aac3e8",
-        "af8e33ac1772ce44",
-        "2cfa92005a6db84f",
-        "0ed4f6119e25936a",
-        "7a8a50650d6680a6",
-        "1a4615a268de4da7"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "reading-list",
-        "engineering",
-        "java"
-      ],
-      "score": 311
     },
     {
       "id": "github-copilot-507317",
@@ -1125,8 +1094,8 @@
       "ring": "Adopt",
       "description": "got tired of apple&#x27;s native screen sharing and I already had a helper app I built for running local ci&#x2F;cd over Tailscale so I added screen sharing to it. For context - I have a few Macs…",
       "articleCount": 31,
-      "recentCount": 9,
-      "previousCount": 14,
+      "recentCount": 8,
+      "previousCount": 15,
       "trend": "down",
       "firstSeen": "2020-01-11T13:41:19.000Z",
       "lastSeen": "2026-12-30T19:16:35.000Z",
@@ -1147,7 +1116,38 @@
         "devtools",
         "engineering"
       ],
-      "score": 282.4
+      "score": 273.4
+    },
+    {
+      "id": "grafana-418c13",
+      "name": "Grafana",
+      "quadrant": "Tools",
+      "ring": "Adopt",
+      "description": "What didn't change in 2026? \"The pace of change both internally within the company and externally around the world has just been staggering, breathtaking even,\" Raj Dutt, Grafana Labs co-founder and…",
+      "articleCount": 33,
+      "recentCount": 6,
+      "previousCount": 26,
+      "trend": "down",
+      "firstSeen": "2020-10-28T14:57:10.000Z",
+      "lastSeen": "2026-12-28T17:06:02.000Z",
+      "articleIds": [
+        "ab87e2d72c48c9c8",
+        "f1e195aa3745635d",
+        "de99ac6f663767ff",
+        "c727b4ff951e3db9",
+        "87761110d687c380",
+        "4cdb06bcd6fe1ada",
+        "5aeb44e46a6c0b4c",
+        "5912efee0aac1a46"
+      ],
+      "tags": [
+        "observability",
+        "reading-list",
+        "architecture",
+        "devops",
+        "grafana"
+      ],
+      "score": 267.1
     },
     {
       "id": "bigquery-ee620c",
@@ -1156,8 +1156,8 @@
       "ring": "Trial",
       "description": "They created a unified ADK and Remote MCP platform that leverages Spanner, BigQuery, and Gemini, routing all requests through one IAM boundary and a concept‑first semantic router.",
       "articleCount": 29,
-      "recentCount": 10,
-      "previousCount": 16,
+      "recentCount": 9,
+      "previousCount": 17,
       "trend": "down",
       "firstSeen": "2020-10-13T06:08:18.000Z",
       "lastSeen": "2026-12-23T12:19:22.673Z",
@@ -1178,7 +1178,38 @@
         "ai & machine learning",
         "databases"
       ],
-      "score": 275.2
+      "score": 266.2
+    },
+    {
+      "id": "php-5b44b8",
+      "name": "PHP",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Trial",
+      "description": "Handle pre_checkout_query and successful_payment in PHP with strict database transactions to prevent double delivery and silent timeouts.",
+      "articleCount": 24,
+      "recentCount": 10,
+      "previousCount": 12,
+      "trend": "steady",
+      "firstSeen": "2021-01-22T09:03:06.000Z",
+      "lastSeen": "2026-12-31T18:11:25.000Z",
+      "articleIds": [
+        "c487425601f19044",
+        "df76609f0af4448f",
+        "70f98843b528c4d0",
+        "422b514405bc6638",
+        "17ceb37de71bb183",
+        "e03273627dc8331a",
+        "007f5c92bfea618e",
+        "736f50b0b8f6e827"
+      ],
+      "tags": [
+        "php",
+        "payments",
+        "fintech",
+        "hackernews",
+        "reading-list"
+      ],
+      "score": 247.6
     },
     {
       "id": "ruby-on-rails-9e1b81",
@@ -1187,8 +1218,8 @@
       "ring": "Trial",
       "description": "Every cross-border fintech founder eventually asks the same question: \"Should we keep building on...",
       "articleCount": 34,
-      "recentCount": 4,
-      "previousCount": 7,
+      "recentCount": 3,
+      "previousCount": 8,
       "trend": "down",
       "firstSeen": "2020-03-27T15:28:09.000Z",
       "lastSeen": "2026-12-26T18:45:35.000Z",
@@ -1209,69 +1240,7 @@
         "fintech",
         "security"
       ],
-      "score": 251.8
-    },
-    {
-      "id": "php-5b44b8",
-      "name": "PHP",
-      "quadrant": "Languages & Frameworks",
-      "ring": "Trial",
-      "description": "PayTR iFrame API ile ödeme almak üç adımdan oluşur: sunucuda token almak, kullanıcıya iframe...",
-      "articleCount": 23,
-      "recentCount": 9,
-      "previousCount": 12,
-      "trend": "steady",
-      "firstSeen": "2021-01-22T09:03:06.000Z",
-      "lastSeen": "2026-12-28T12:32:27.000Z",
-      "articleIds": [
-        "df76609f0af4448f",
-        "70f98843b528c4d0",
-        "422b514405bc6638",
-        "17ceb37de71bb183",
-        "e03273627dc8331a",
-        "007f5c92bfea618e",
-        "736f50b0b8f6e827",
-        "b68d7807ec4ac095"
-      ],
-      "tags": [
-        "php",
-        "hackernews",
-        "payments",
-        "fintech",
-        "reading-list"
-      ],
-      "score": 232.6
-    },
-    {
-      "id": "hugging-face-cb5e90",
-      "name": "Hugging Face",
-      "quadrant": "Languages & Frameworks",
-      "ring": "Trial",
-      "description": "It is one of the most common startup bottlenecks in self-hosted inference: the weights of a...",
-      "articleCount": 20,
-      "recentCount": 10,
-      "previousCount": 9,
-      "trend": "steady",
-      "firstSeen": "2023-08-12T00:08:13.000Z",
-      "lastSeen": "2026-12-30T21:45:28.000Z",
-      "articleIds": [
-        "a1a57aa9281fa4c2",
-        "0d575e3dae512b7b",
-        "c0c7f0abf1ca077f",
-        "2955448204d96171",
-        "fb25d01bd76590b2",
-        "19e31c1d63ba9b9d",
-        "cb4355d7a4e316fe",
-        "b9789c552a0a783e"
-      ],
-      "tags": [
-        "reading-list",
-        "ai",
-        "hackernews",
-        "cloud-native",
-        "llm"
-      ],
-      "score": 225
+      "score": 242.8
     },
     {
       "id": "terraform-9acce5",
@@ -1305,15 +1274,46 @@
       "score": 223.4
     },
     {
+      "id": "hugging-face-cb5e90",
+      "name": "Hugging Face",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Trial",
+      "description": "The team releases open‑source speech‑to‑speech models that can be integrated into applications.",
+      "articleCount": 21,
+      "recentCount": 9,
+      "previousCount": 11,
+      "trend": "steady",
+      "firstSeen": "2023-08-12T00:08:13.000Z",
+      "lastSeen": "2027-01-01T13:40:02.653Z",
+      "articleIds": [
+        "3e5eebb5cae40eab",
+        "a1a57aa9281fa4c2",
+        "0d575e3dae512b7b",
+        "c0c7f0abf1ca077f",
+        "2955448204d96171",
+        "fb25d01bd76590b2",
+        "19e31c1d63ba9b9d",
+        "cb4355d7a4e316fe"
+      ],
+      "tags": [
+        "reading-list",
+        "ai",
+        "hackernews",
+        "python",
+        "cloud-native"
+      ],
+      "score": 222
+    },
+    {
       "id": "vllm-e33a0a",
       "name": "vLLM",
       "quadrant": "Tools",
       "ring": "Assess",
       "description": "It is one of the most common startup bottlenecks in self-hosted inference: the weights of a...",
       "articleCount": 21,
-      "recentCount": 8,
-      "previousCount": 10,
-      "trend": "steady",
+      "recentCount": 7,
+      "previousCount": 11,
+      "trend": "down",
       "firstSeen": "2024-08-25T18:50:53.000Z",
       "lastSeen": "2026-12-30T21:45:28.000Z",
       "articleIds": [
@@ -1333,7 +1333,7 @@
         "architecture",
         "gemma"
       ],
-      "score": 205.3
+      "score": 194.3
     },
     {
       "id": "fine-tuning-3afd1a",
@@ -1342,8 +1342,8 @@
       "ring": "Assess",
       "description": "We've just released a new version of our Hyperlambda Generator. Beyond going toe-to-toe with GPT-6-Luna on backend code, it has some pretty amazing traits. But first, let's discuss the evals. On Par…",
       "articleCount": 16,
-      "recentCount": 10,
-      "previousCount": 5,
+      "recentCount": 9,
+      "previousCount": 6,
       "trend": "up",
       "firstSeen": "2024-10-01T21:44:57.000Z",
       "lastSeen": "2026-12-28T17:00:01.000Z",
@@ -1364,7 +1364,7 @@
         "advanced (300)",
         "ai & machine learning"
       ],
-      "score": 197.7
+      "score": 188.7
     },
     {
       "id": "codex-d4cde0",
@@ -1396,37 +1396,6 @@
         "typescript"
       ],
       "score": 169
-    },
-    {
-      "id": "github-actions-1c2ae8",
-      "name": "GitHub Actions",
-      "quadrant": "Tools",
-      "ring": "Adopt",
-      "description": "They leveraged the datasette‑plugin cookiecutter template, automated builds/tests with GitHub Actions, and used Claude for code generation.",
-      "articleCount": 21,
-      "recentCount": 3,
-      "previousCount": 8,
-      "trend": "down",
-      "firstSeen": "2020-05-30T08:08:26.000Z",
-      "lastSeen": "2026-12-26T11:41:36.418Z",
-      "articleIds": [
-        "7773ad4116183320",
-        "ed83923066fc78e7",
-        "377754309bd1080b",
-        "343fb63db94101dd",
-        "edd5aaa8e830aea5",
-        "3e72391ba79d2c26",
-        "7cc7177ed17b6141",
-        "2f1463e50ee923f0"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "devtools",
-        "devops",
-        "ai"
-      ],
-      "score": 168.4
     },
     {
       "id": "grpc-a0713c",
@@ -1521,6 +1490,37 @@
       "score": 163.3
     },
     {
+      "id": "github-actions-1c2ae8",
+      "name": "GitHub Actions",
+      "quadrant": "Tools",
+      "ring": "Adopt",
+      "description": "They leveraged the datasette‑plugin cookiecutter template, automated builds/tests with GitHub Actions, and used Claude for code generation.",
+      "articleCount": 21,
+      "recentCount": 2,
+      "previousCount": 9,
+      "trend": "down",
+      "firstSeen": "2020-05-30T08:08:26.000Z",
+      "lastSeen": "2026-12-26T11:41:36.418Z",
+      "articleIds": [
+        "7773ad4116183320",
+        "ed83923066fc78e7",
+        "377754309bd1080b",
+        "343fb63db94101dd",
+        "edd5aaa8e830aea5",
+        "3e72391ba79d2c26",
+        "7cc7177ed17b6141",
+        "2f1463e50ee923f0"
+      ],
+      "tags": [
+        "hackernews",
+        "archive",
+        "devtools",
+        "devops",
+        "ai"
+      ],
+      "score": 159.4
+    },
+    {
       "id": "vault-45496b",
       "name": "Vault",
       "quadrant": "Tools",
@@ -1552,68 +1552,6 @@
       "score": 151.3
     },
     {
-      "id": "ruby-1c14db",
-      "name": "Ruby",
-      "quadrant": "Languages & Frameworks",
-      "ring": "Trial",
-      "description": "The team used an AI coding agent together with a shell‑tool integration to locate and fix the failing test.",
-      "articleCount": 14,
-      "recentCount": 5,
-      "previousCount": 2,
-      "trend": "up",
-      "firstSeen": "2021-06-07T16:56:34.000Z",
-      "lastSeen": "2026-12-25T20:09:27.000Z",
-      "articleIds": [
-        "c13d0ef006cca052",
-        "f620fcba7fd7723a",
-        "be3e9ff74ff179ad",
-        "fb3a44555b3fd0a3",
-        "e2d93288fe845d87",
-        "f93ea93941f60201",
-        "da2a962c46f1dd4a",
-        "69002883c0918fe0"
-      ],
-      "tags": [
-        "hackernews",
-        "archive",
-        "reading-list",
-        "ruby",
-        "ai"
-      ],
-      "score": 146.5
-    },
-    {
-      "id": "gitlab-ci-11e4cb",
-      "name": "GitLab CI",
-      "quadrant": "Tools",
-      "ring": "Trial",
-      "description": "Our company's self-hosted GitLab runs on a single host. The version is 16.11 CE in Docker. A bash script backs it up. Cron runs the script with root privileges at 00:00 UTC on odd-numbered days of…",
-      "articleCount": 12,
-      "recentCount": 6,
-      "previousCount": 3,
-      "trend": "up",
-      "firstSeen": "2022-01-01T21:55:00.000Z",
-      "lastSeen": "2026-12-21T13:00:01.000Z",
-      "articleIds": [
-        "768dc52318e6a5ec",
-        "6fd4ea6546868331",
-        "366caf673772f53b",
-        "c82d6cbab92ada49",
-        "36ec871971bd65f7",
-        "a11d57f90ec8f0be",
-        "95ee2054ec802b5c",
-        "5c4fbe651718d4da"
-      ],
-      "tags": [
-        "hackernews",
-        "reading-list",
-        "architecture",
-        "gitlab",
-        "archive"
-      ],
-      "score": 144.4
-    },
-    {
       "id": "mysql-6a6a63",
       "name": "MySQL",
       "quadrant": "Platforms",
@@ -1643,6 +1581,68 @@
         "reading-list"
       ],
       "score": 143
+    },
+    {
+      "id": "solana-226426",
+      "name": "Solana",
+      "quadrant": "Platforms",
+      "ring": "Adopt",
+      "description": "Publishes regular updates, code snippets, and bounty participation details on a public platform.",
+      "articleCount": 8,
+      "recentCount": 8,
+      "previousCount": 0,
+      "trend": "up",
+      "firstSeen": "2026-12-14T21:25:03.000Z",
+      "lastSeen": "2027-01-01T10:07:09.000Z",
+      "articleIds": [
+        "c6b357a82e6295d1",
+        "ace803fba7073e48",
+        "8aed2dfb6cf1e9ea",
+        "4a191f4a69eff63a",
+        "6123939a3b3ed4aa",
+        "06c72e5fab6e254e",
+        "02316b7d1ce275f5",
+        "37070662110cb6dd"
+      ],
+      "tags": [
+        "solana",
+        "blockchain",
+        "opensource",
+        "security",
+        "web3"
+      ],
+      "score": 138
+    },
+    {
+      "id": "ruby-1c14db",
+      "name": "Ruby",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Trial",
+      "description": "The team used an AI coding agent together with a shell‑tool integration to locate and fix the failing test.",
+      "articleCount": 14,
+      "recentCount": 4,
+      "previousCount": 3,
+      "trend": "up",
+      "firstSeen": "2021-06-07T16:56:34.000Z",
+      "lastSeen": "2026-12-25T20:09:27.000Z",
+      "articleIds": [
+        "c13d0ef006cca052",
+        "f620fcba7fd7723a",
+        "be3e9ff74ff179ad",
+        "fb3a44555b3fd0a3",
+        "e2d93288fe845d87",
+        "f93ea93941f60201",
+        "da2a962c46f1dd4a",
+        "69002883c0918fe0"
+      ],
+      "tags": [
+        "hackernews",
+        "archive",
+        "reading-list",
+        "ruby",
+        "ai"
+      ],
+      "score": 137.5
     },
     {
       "id": "c-9629f5",
@@ -1768,36 +1768,6 @@
       "score": 123.1
     },
     {
-      "id": "solana-226426",
-      "name": "Solana",
-      "quadrant": "Platforms",
-      "ring": "Adopt",
-      "description": "By analyzing transaction patterns and bot behavior, the author identified the rent‑reclaim bot as the source of the drain and tracked the flow of the stolen funds.",
-      "articleCount": 7,
-      "recentCount": 7,
-      "previousCount": 0,
-      "trend": "up",
-      "firstSeen": "2026-12-14T21:25:03.000Z",
-      "lastSeen": "2026-12-29T12:23:00.000Z",
-      "articleIds": [
-        "ace803fba7073e48",
-        "8aed2dfb6cf1e9ea",
-        "4a191f4a69eff63a",
-        "6123939a3b3ed4aa",
-        "06c72e5fab6e254e",
-        "02316b7d1ce275f5",
-        "37070662110cb6dd"
-      ],
-      "tags": [
-        "solana",
-        "blockchain",
-        "opensource",
-        "security",
-        "web3"
-      ],
-      "score": 123
-    },
-    {
       "id": "ethereum-99f078",
       "name": "Ethereum",
       "quadrant": "Platforms",
@@ -1826,6 +1796,37 @@
         "debugging"
       ],
       "score": 123
+    },
+    {
+      "id": "gitlab-ci-11e4cb",
+      "name": "GitLab CI",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "description": "Our company's self-hosted GitLab runs on a single host. The version is 16.11 CE in Docker. A bash script backs it up. Cron runs the script with root privileges at 00:00 UTC on odd-numbered days of…",
+      "articleCount": 12,
+      "recentCount": 4,
+      "previousCount": 5,
+      "trend": "steady",
+      "firstSeen": "2022-01-01T21:55:00.000Z",
+      "lastSeen": "2026-12-21T13:00:01.000Z",
+      "articleIds": [
+        "768dc52318e6a5ec",
+        "6fd4ea6546868331",
+        "366caf673772f53b",
+        "c82d6cbab92ada49",
+        "36ec871971bd65f7",
+        "a11d57f90ec8f0be",
+        "95ee2054ec802b5c",
+        "5c4fbe651718d4da"
+      ],
+      "tags": [
+        "hackernews",
+        "reading-list",
+        "architecture",
+        "gitlab",
+        "archive"
+      ],
+      "score": 122.4
     },
     {
       "id": "domain-driven-design-da83b7",
@@ -1887,6 +1888,37 @@
         "github-trending"
       ],
       "score": 118.5
+    },
+    {
+      "id": "vercel-940045",
+      "name": "Vercel",
+      "quadrant": "Platforms",
+      "ring": "Trial",
+      "description": "Researchers analyzed the package indexing process, identified the malicious skill scripts, and advised users to audit skill folders and rotate credentials.",
+      "articleCount": 13,
+      "recentCount": 3,
+      "previousCount": 9,
+      "trend": "down",
+      "firstSeen": "2024-02-13T16:51:42.000Z",
+      "lastSeen": "2027-01-01T08:08:00.000Z",
+      "articleIds": [
+        "acfafd3e0b8827c6",
+        "ec69a2bf50504db9",
+        "acd2a1d935b86d58",
+        "35907cd958f547f5",
+        "cf363ed4c4f8188c",
+        "78f3a567f630c37b",
+        "904cf8129833bc5d",
+        "ce33390feaad5122"
+      ],
+      "tags": [
+        "reading-list",
+        "cloud-native",
+        "ai agents",
+        "ai infrastructure",
+        "security"
+      ],
+      "score": 116.9
     },
     {
       "id": "stripe-25a7e3",
@@ -1979,37 +2011,6 @@
         "releases"
       ],
       "score": 104
-    },
-    {
-      "id": "vercel-940045",
-      "name": "Vercel",
-      "quadrant": "Platforms",
-      "ring": "Trial",
-      "description": "Shawn “swyx” Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic…",
-      "articleCount": 12,
-      "recentCount": 2,
-      "previousCount": 9,
-      "trend": "down",
-      "firstSeen": "2024-02-13T16:51:42.000Z",
-      "lastSeen": "2026-12-30T16:11:37.000Z",
-      "articleIds": [
-        "ec69a2bf50504db9",
-        "acd2a1d935b86d58",
-        "35907cd958f547f5",
-        "cf363ed4c4f8188c",
-        "78f3a567f630c37b",
-        "904cf8129833bc5d",
-        "ce33390feaad5122",
-        "87ef0774c1e38e16"
-      ],
-      "tags": [
-        "reading-list",
-        "cloud-native",
-        "ai agents",
-        "ai infrastructure",
-        "developer tools"
-      ],
-      "score": 101.9
     },
     {
       "id": "rabbitmq-a9b283",
@@ -2393,9 +2394,9 @@
       "tags": [
         "ai",
         "architecture",
+        "reading-list",
         "fintech",
-        "hackernews",
-        "linux"
+        "hackernews"
       ],
       "score": 78.9
     },
@@ -2456,7 +2457,7 @@
     }
   ],
   "stats": {
-    "articles": 10013,
+    "articles": 10135,
     "sources": 229,
     "technologies": 80
   }
